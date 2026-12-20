@@ -1,16 +1,16 @@
-# Part E deliverables checklist — status on 2026-12-20
+# Part E deliverables checklist — status on 2026-12-20 (updated after commit b403ffb)
 
 **Release status: NOT READY FOR SIMULATED DEMONSTRATION** (no program exists).
 
 ## 1. Blockers
 
-| # | Blocker | Why it blocks | Owner |
+| # | Blocker | Why it blocks | Status |
 |---|---|---|---|
-| B1 | No H0 LadderLab project in `03_PLC/` | Book 4.8: H0 must be frozen before any AI assistance | Group |
-| B2 | No test suite in `04_Validation/` | Book 4.8: test suite must be frozen with H0 | Group |
-| B3 | No `h0-freeze` git tag | EVALUATION.md 4.4 checks the tag date against the first AI prompt | Group |
-| B4 | No approved specification in `02_Specification/` | E1 prompt must contain the group's I/O map, sequence, priorities | Group |
-| B5 | No quality matrix / annotated assembly in `01_Assembly/` | E1 prompt must contain the assembly or quality matrix | Group |
+| B1 | No H0 LadderLab project in `03_PLC/` | Book 4.8: H0 must be frozen before any AI assistance | OPEN |
+| B2 | No test suite in `04_Validation/` | Book 4.8: test suite must be frozen with H0 | OPEN |
+| B3 | No `h0-freeze` git tag | EVALUATION.md 4.4 checks the tag date against the first AI prompt | OPEN |
+| B4 | Approved specification for the E1 prompt | E1 prompt must contain the group's I/O map, sequence, priorities | PARTLY RESOLVED: `02_Specification/APSD-PLC-Specification.pdf` exists. Some Boolean expressions are missing (Input_Inventory IN-08), and no approval is recorded. |
+| B5 | Quality matrix / annotated assembly for the E1 prompt | E1 prompt must contain the assembly or quality matrix | RESOLVED: `01_Assembly/APSD-Quality-Characteristics-Matrix.pdf`, `APSD-Assembly-PLC.pdf`. Proposed limits still need instructor approval. |
 
 ## 2. Phase status (master prompt §28)
 
@@ -53,7 +53,7 @@
 
 ## 5. Next human actions, in order
 
-1. Finish Part A and Part B and record the specification approval (AP-01).
+1. Complete the missing Boolean expressions in the specification (Input_Inventory IN-08). Then record the specification approval with a named student (AP-01).
 2. Run the C1 trial rung and TON check in LadderLab. Record the scan period, addresses and tag types, and fill in the platform column of `05_LadderLab_Compatibility.csv`.
 3. Build H0 and write the T01–T16 test cases. Commit both, then tag: `git tag h0-freeze && git push origin h0-freeze`.
 4. Write the final E1 prompt: the cell description, the group's quality matrix, I/O map, state sequence, timer limits, priority rules and the simulator constraints from step 2. Keep it to the AI0 request (rung-by-rung LD, assumptions, uncertainties). Don't use the full master prompt: it also asks for HAI, Q9/Q10 and packaging.
@@ -63,4 +63,5 @@
 
 - Task B3 mentions "the four properties below", but Release 4.0 prints none.
 - The drawings give no tolerances for the mating features, so any inspection threshold needs approval.
-- The Chapter 3 Onshape link is a workspace link (`/w/`), not a named version (`/v/`).
+- The Onshape link in `01_Assembly/APSD-Assembly-Analysis.pdf` is a workspace link (`/w/`), not a named version (`/v/`).
+- The quality matrix limits QC2–QC4 are labelled as proposed and still need instructor approval.
