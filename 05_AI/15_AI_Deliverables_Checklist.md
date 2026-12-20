@@ -9,7 +9,7 @@
 | B1 | No H0 LadderLab project in `03_PLC/` | Book 4.8: H0 must be frozen before any AI assistance | OPEN |
 | B2 | No test suite in `04_Validation/` | Book 4.8: test suite must be frozen with H0 | OPEN |
 | B3 | No `h0-freeze` git tag | EVALUATION.md 4.4 checks the tag date against the first AI prompt | OPEN |
-| B4 | Approved specification for the E1 prompt | E1 prompt must contain the group's I/O map, sequence, priorities | PARTLY RESOLVED: `02_Specification/APSD-PLC-Specification.pdf` exists. Some Boolean expressions are missing (Input_Inventory IN-08), and no approval is recorded. |
+| B4 | Approved specification for the E1 prompt | E1 prompt must contain the group's I/O map, sequence, priorities | RESOLVED: `02_Specification/APSD-PLC-Specification.pdf` spec-v1.0 (commit fb9e77f), complete expressions, approved in section 11 |
 | B5 | Quality matrix / annotated assembly for the E1 prompt | E1 prompt must contain the assembly or quality matrix | RESOLVED: `01_Assembly/APSD-Quality-Characteristics-Matrix.pdf`, `APSD-Assembly-PLC.pdf`. Proposed limits still need instructor approval. |
 
 ## 2. Phase status (master prompt §28)
@@ -53,7 +53,7 @@
 
 ## 5. Next human actions, in order
 
-1. Complete the missing Boolean expressions in the specification (Input_Inventory IN-08). Then record the specification approval with a named student (AP-01).
+1. ~~Complete the specification and record its approval~~: done in spec-v1.0 (commit fb9e77f).
 2. Run the C1 trial rung and TON check in LadderLab. Record the scan period, addresses and tag types, and fill in the platform column of `05_LadderLab_Compatibility.csv`.
 3. Build H0 and write the T01–T16 test cases. Commit both, then tag: `git tag h0-freeze && git push origin h0-freeze`.
 4. Write the final E1 prompt: the cell description, the group's quality matrix, I/O map, state sequence, timer limits, priority rules and the simulator constraints from step 2. Keep it to the AI0 request (rung-by-rung LD, assumptions, uncertainties). Don't use the full master prompt: it also asks for HAI, Q9/Q10 and packaging.
