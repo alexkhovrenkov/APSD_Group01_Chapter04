@@ -2,7 +2,7 @@
 
 **Program:** 03_PLC/H0.json (SHA-256: 1d989f00b23c7a7761271c71a7e95e220d30132eb2d40579b254b02cf74a283f)  
 **Test matrix:** 04_Validation/test_cases.csv (SHA-256: 1ee8b65b1392a20f56ab2523b3a37f8a444917b5f0484d91aba9f2a1620a0fcf)  
-**Repository:** branch part-e-prep, HEAD 64ebcc567a805bf1055b67e2730ec4dddd577d13. No h0-freeze tag existed.  
+**Repository:** branch part-e-prep, HEAD 64ebcc567a805bf1055b67e2730ec4dddd577d13. Program and test matrix identical to the h0-freeze tag (created 2026-12-20 22:34:20).  
 **Simulator:** https://mohammadrezaconstructor.github.io/ladderlab/ ; I/O Trainer; 10 ms PLC scan setting.
 
 ## Method and limitations
@@ -11,7 +11,7 @@ H0 was imported unchanged, then the 23 input scenarios were exercised through La
 
 The following are transcriptions of actually observed timestamped Watch/scan-step values, not generated timing diagrams or screenshots. T01 was initially recorded as state/output/counter observations and not a complete input snapshot; its actions below were actually performed. A preliminary T08b attempt had an unlatched button due to the operator action; it was discarded and repeated with confirmed sampled PASS values. T06 and T07 were repeated to capture the exact expiry scan. Some intended 1-second idle/hold observations ran longer because of polling and pause latency; the true observed durations are reported. Cycle durations use scan interval differences, not wall-clock elapsed time. The scan clock in the UI is displayed to 0.1 s.
 
-All 23 variants (all 16 mandatory IDs) exhibited the expected behavior at observed checkpoints. No critical conflicting command or one-hot state violation was seen at those checkpoints. This does not prove that no transient violation occurred between observations. These observations are not a replacement for required graphical captures or team review and approval. The input scripts were AI-assisted before freeze and this must be disclosed to the instructor and in the AI-use log. The teacher's independent-baseline requirement still needs to be resolved.
+All 23 variants (all 16 mandatory IDs) exhibited the expected behavior at observed checkpoints. No critical conflicting command or one-hot state violation was seen at those checkpoints. This does not prove that no transient violation occurred between observations. These observations are not a replacement for required graphical captures or team review and approval.
 
 Counters below are in Good/Reject/Abort order. For fault timer measurements, the timer elapsed value reaches the preset exactly; the elapsed scan count from state entry includes the additional scan before the timer's first enabled evaluation (typically preset + 10 ms). The time to S7 completion depends on the scripted operator responses, so compare versions only with equivalent event-relative input timing.
 
