@@ -6,8 +6,8 @@
 
 | # | Blocker | Why it blocks | Status |
 |---|---|---|---|
-| B1 | No H0 LadderLab project in `03_PLC/` | Book 4.8: H0 must be frozen before any AI assistance | OPEN |
-| B2 | No test suite in `04_Validation/` | Book 4.8: test suite must be frozen with H0 | OPEN |
+| B1 | H0 LadderLab project in `03_PLC/` | Book 4.8: H0 must be frozen before any AI assistance | RESOLVED: `03_PLC/H0.json` by Mario Enrique Iraheta Lopez and Alexei Khovrenkov |
+| B2 | Test suite in `04_Validation/` | Book 4.8: test suite must be frozen with H0 | RESOLVED: `04_Validation/test_cases.csv`, approved (AP-03) |
 | B3 | No `h0-freeze` git tag | EVALUATION.md 4.4 checks the tag date against the first AI prompt | OPEN |
 | B4 | Approved specification for the E1 prompt | E1 prompt must contain the group's I/O map, sequence, priorities | RESOLVED: `02_Specification/APSD-PLC-Specification.pdf` spec-v1.0 (commit fb9e77f), complete expressions, approved in section 11 |
 | B5 | Quality matrix / annotated assembly for the E1 prompt | E1 prompt must contain the assembly or quality matrix | RESOLVED: `01_Assembly/APSD-Quality-Characteristics-Matrix.pdf`, `APSD-Assembly-PLC.pdf`. Proposed limits still need instructor approval. |
