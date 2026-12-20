@@ -63,5 +63,5 @@
 
 - Task B3 mentions "the four properties below", but Release 4.0 prints none.
 - The drawings give no tolerances for the mating features, so any inspection threshold needs approval.
-- The Onshape link in `01_Assembly/APSD-Assembly-Analysis.pdf` is a workspace link (`/w/`), not a named version (`/v/`).
+- ~~Onshape workspace link instead of named version~~: resolved in commit 09ef6e0 (named version `APSD_Group01_Chapter04_final`).
 - The quality matrix limits QC2–QC4 are labelled as proposed and still need instructor approval.
