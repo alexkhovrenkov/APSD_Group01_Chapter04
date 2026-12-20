@@ -8,7 +8,7 @@
 |---|---|---|---|
 | B1 | H0 LadderLab project in `03_PLC/` | Book 4.8: H0 must be frozen before any AI assistance | RESOLVED: `03_PLC/H0.json` by Mario Enrique Iraheta Lopez and Alexei Khovrenkov |
 | B2 | Test suite in `04_Validation/` | Book 4.8: test suite must be frozen with H0 | RESOLVED: `04_Validation/test_cases.csv`, approved (AP-03) |
-| B3 | No `h0-freeze` git tag | EVALUATION.md 4.4 checks the tag date against the first AI prompt | OPEN |
+| B3 | `h0-freeze` git tag | EVALUATION.md 4.4 checks the tag date against the first AI prompt | RESOLVED: annotated tag `h0-freeze` on commit 1338c20, pushed 20.12.2026. Git blob ids at the tag: H0.json c54d083, test_cases.csv f4addff |
 | B4 | Approved specification for the E1 prompt | E1 prompt must contain the group's I/O map, sequence, priorities | RESOLVED: `02_Specification/APSD-PLC-Specification.pdf` spec-v1.0 (commit fb9e77f), complete expressions, approved in section 11 |
 | B5 | Quality matrix / annotated assembly for the E1 prompt | E1 prompt must contain the assembly or quality matrix | RESOLVED: `01_Assembly/APSD-Quality-Characteristics-Matrix.pdf`, `APSD-Assembly-PLC.pdf`. Proposed limits still need instructor approval. |
 
@@ -17,7 +17,7 @@
 | Phase | Status |
 |---|---|
 | 1 Source and project audit | DONE: see `03_Input_Specification/Input_Inventory.csv` |
-| 2 Freeze experimental inputs | **BLOCKED** (B1–B3) |
+| 2 Freeze experimental inputs | DONE: tag `h0-freeze` |
 | 3 Generate AI0 | NOT STARTED |
 | 4 Engineering review | NOT STARTED; compatibility checklist prepared |
 | 5 Implementation and testing | NOT STARTED |
