@@ -1,7 +1,7 @@
 Approval ID,Approval stage,Book approval (Sec. 4.8.1),Responsible student,Version,Evidence reference,Decision,Date,Signature or acknowledgement
 AP-01,Engineering specification,Specification,Ezgi Ceren Kutlu; Mario Enrique Iraheta Lopez,spec-v1.0 (commit fb9e77f),02_Specification/APSD-PLC-Specification.pdf section 11,Approved,20.12.2026,Recorded in specification section 11 (no signature)
 AP-02,Frozen H0 baseline,-,PENDING,PENDING,git tag h0-freeze (not yet created),PENDING,PENDING,PENDING
-AP-03,Frozen test suite,-,PENDING,PENDING,git tag h0-freeze (not yet created),PENDING,PENDING,PENDING
+AP-03,Frozen test suite,-,Julissa Barahona; Ezgi Ceren Kutlu,04_Validation/test_cases.csv at commit 46ba4da (before h0-freeze),"04_Validation/test_cases.csv (23 rows: T01-T16 with sub-rows T08a/b, T14a/b, T16a-f)",Approved,20.12.2026,Reported to Claude Code by a team member on 20.12.2026 (no signature)
 AP-04,AI0 proposal review,Proposed logic,PENDING,AI0,PENDING,PENDING,PENDING,PENDING
 AP-05,LadderLab implementation review,Proposed logic,PENDING,AI0,PENDING,PENDING,PENDING,PENDING
 AP-06,Defect analysis,Simulation results,PENDING,AI0,PENDING,PENDING,PENDING,PENDING
