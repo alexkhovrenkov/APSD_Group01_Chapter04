@@ -1,0 +1,90 @@
+Name,Kind,Type,Address,Initial value,Preset,Written in rung,Read in rungs,Comment
+PermitOK,Input,BOOL,%IX0.0,from I/O Trainer,,,15 30 35 57,Operation allowed
+BasePresent,Input,BOOL,%IX0.1,from I/O Trainer,,,16 21 22 26 28 37 38 39 58 59 60 61 62,Milled part detected
+LatheReady,Input,BOOL,%IX0.2,from I/O Trainer,,,17 28 38 39,Turned part available
+SteppeReady,Input,BOOL,%IX0.3,from I/O Trainer,,,17 28 39 40,Printed part available
+ClampFB,Input,BOOL,%IX0.4,from I/O Trainer,,,16 21 22 26 28 38 39 42 43 60 61 62 63 64,Clamp closed
+LatheSeated,Input,BOOL,%IX0.5,from I/O Trainer,,,10 11 16 19 21 22 26 27 28 38 39 61 62 79,Turned part seated
+SteppeSeated,Input,BOOL,%IX0.6,from I/O Trainer,,,12 13 16 20 21 22 26 27 28 39 40 62 80,Printed part seated
+HomeClear,Input,BOOL,%IX0.7,from I/O Trainer,,,16,Assembly cell clear
+StartPB,Input,BOOL,%IX1.0,from I/O Trainer,,,18 35 74,Start button
+StopPB,Input,BOOL,%IX1.1,from I/O Trainer,,,15 30 35 57,"Stop button, active TRUE"
+ResetPB,Input,BOOL,%IX1.2,from I/O Trainer,,,36 44 75,Reset button
+PassPB,Input,BOOL,%IX1.3,from I/O Trainer,,,21 22 29 35 76,Inspection passed
+FailPB,Input,BOOL,%IX1.4,from I/O Trainer,,,21 22 29 35 77,Inspection failed
+ExitPB,Input,BOOL,%IX1.5,from I/O Trainer,,,14 32 35 78,Product has left the cell
+FeedBase,Output,BOOL,%QX0.0,FALSE,,58,,Load milled part
+ClampCmd,Output,BOOL,%QX0.1,FALSE,,59,,Close clamp
+InsertLathe,Output,BOOL,%QX0.2,FALSE,,60,,Insert turned part
+InsertSteppe,Output,BOOL,%QX0.3,FALSE,,61,,Insert printed part
+InspectCmd,Output,BOOL,%QX0.4,FALSE,,62,,Start inspection
+GoodRoute,Output,BOOL,%QX0.5,FALSE,,63,,Transfer accepted product
+RejectRoute,Output,BOOL,%QX0.6,FALSE,,64,,Transfer rejected product
+Alarm,Output,BOOL,%QX0.7,FALSE,,65,,Fault indicator
+ReadyLamp,Output,BOOL,%QX1.0,FALSE,,66,,Cell ready
+BusyLamp,Output,BOOL,%QX1.1,FALSE,,67,,Assembly in progress
+S0,Memory,BOOL,,TRUE,,48,17 36 66,Ready
+S1,Memory,BOOL,,FALSE,,49,1 24 25 27 37 38 58 67,Load
+S2,Memory,BOOL,,FALSE,,50,2 24 25 26 27 28 38 39 59 67,Clamp
+S3,Memory,BOOL,,FALSE,,51,3 8 10 11 19 24 25 26 27 39 59 60 67,Insert Lathe
+S4,Memory,BOOL,,FALSE,,52,4 9 12 13 20 24 25 26 40 59 61 67,Insert Steppe
+S5,Memory,BOOL,,FALSE,,53,5 21 22 24 25 26 29 41 59 62 67,Inspect
+S6,Memory,BOOL,,FALSE,,54,6 24 25 29 42 43 45 67,Release
+S7,Memory,BOOL,,FALSE,,55,7 14 24 25 29 32 43 63 64 67,Route
+SF,Memory,BOOL,,FALSE,,56,36 44 47,Fault
+NextS0,Memory,BOOL,,FALSE,,36,47 48 73,Next state
+NextS1,Memory,BOOL,,FALSE,,37,49,Next state
+NextS2,Memory,BOOL,,FALSE,,38,50,Next state
+NextS3,Memory,BOOL,,FALSE,,39,51,Next state
+NextS4,Memory,BOOL,,FALSE,,40,52,Next state
+NextS5,Memory,BOOL,,FALSE,,41,53,Next state
+NextS6,Memory,BOOL,,FALSE,,42,54 68 69,Next state
+NextS7,Memory,BOOL,,FALSE,,43,45 55,Next state
+NextSF,Memory,BOOL,,FALSE,,44,46 56 73,Next state
+FaultLatched,Memory,BOOL,,FALSE,,46 47,15 57 65,Stored fault
+ValidPass,Memory,BOOL,,FALSE,,68 73,23 29 33 34 63 64,Stored PASS
+ValidFail,Memory,BOOL,,FALSE,,69 73,23 29 33 34 63 64,Stored FAIL
+LatheSeen,Memory,BOOL,,FALSE,,10 11 73,19,Fresh signal stored
+SteppeSeen,Memory,BOOL,,FALSE,,12 13 73,20,Fresh signal stored
+ExitSeen,Memory,BOOL,,FALSE,,14 45 73,32,Fresh signal stored
+PrevStart,Memory,BOOL,,TRUE,,74,18,Value from the previous scan
+PrevReset,Memory,BOOL,,TRUE,,75,36 44,Value from the previous scan
+PrevPass,Memory,BOOL,,TRUE,,76,21,Value from the previous scan
+PrevFail,Memory,BOOL,,TRUE,,77,22,Value from the previous scan
+PrevExit,Memory,BOOL,,TRUE,,78,14 32,Value from the previous scan
+PrevLatheSeat,Memory,BOOL,,TRUE,,79,10,Value from the previous scan
+PrevSteppeSeat,Memory,BOOL,,TRUE,,80,12,Value from the previous scan
+RunPermission,Memory,BOOL,,FALSE,,15,17 21 22 32,"Operation allowed, Stop not pressed, no fault (Section 5.1)"
+ClearCell,Memory,BOOL,,FALSE,,16,17 32 35,Cell empty and mechanisms home (Section 5.1)
+Ready,Memory,BOOL,,FALSE,,17,18 66,Cell ready for a fresh Start (Section 5.1)
+StartOK,Memory,BOOL,,FALSE,,18,36 37 73,Start accepted (Section 5.1)
+LatheDone,Memory,BOOL,,FALSE,,19,28 39 40,First insertion complete (Section 5.2)
+SteppeDone,Memory,BOOL,,FALSE,,20,40 41,Second insertion complete (Section 5.2)
+PassEvent,Memory,BOOL,,FALSE,,21,41 42 68,Fresh PASS accepted (Section 5.3)
+FailEvent,Memory,BOOL,,FALSE,,22,41 42 69,Fresh FAIL accepted (Section 5.3)
+ValidDecision,Memory,BOOL,,FALSE,,23,29 42 43,Exactly one inspection result stored (Section 5.4)
+CompleteGood,Memory,BOOL,,FALSE,,33,36 43 70,"Accepted product completed, single scan (Section 5.4)"
+CompleteReject,Memory,BOOL,,FALSE,,34,36 43 71,"Rejected product completed, single scan (Section 5.4)"
+FaultRequest,Memory,BOOL,,FALSE,,30,31 32 36 37 38 39 40 41 42 43 44 57,Any fault condition present (Section 6.2.1)
+AbortEvent,Memory,BOOL,,FALSE,,31,72,"Cycle aborted, single scan (Section 5.4)"
+ResetOK,Memory,BOOL,,FALSE,,35,36 44,Reset conditions fulfilled (Section 6.3)
+CycleActive,Memory,BOOL,,FALSE,,24,30 31,"A in Section 5.4: active cycle, S1-S7"
+ExitOK,Memory,BOOL,,FALSE,,32,33 34,E in Section 5.4: product departure confirmed
+CommandsOK,Memory,BOOL,,FALSE,,57,58 59 60 61 62 63 64,G in Section 6.1: process commands allowed
+TimeoutFault,Memory,BOOL,,FALSE,,25,30,W in Section 6.2.1: watchdog timeout
+FeedbackFault,Memory,BOOL,,FALSE,,26,30,J in Section 6.2.1: required feedback missing
+EarlySeatFault,Memory,BOOL,,FALSE,,27,30,K in Section 6.2.1: premature seating
+EntryFault,Memory,BOOL,,FALSE,,28,30,I in Section 6.2.1: invalid insertion entry
+DecisionFault,Memory,BOOL,,FALSE,,29,30,Q in Section 6.2.1: invalid quality decision
+WatchLoad,Timer,TON,,ET = 0,PT = T#10s,1,25,"Maximum loading time, 10 s, S1"
+WatchClamp,Timer,TON,,ET = 0,PT = T#5s,2,25,"Maximum clamping time, 5 s, S2"
+WatchLathe,Timer,TON,,ET = 0,PT = T#8s,3,25,"Maximum first insertion time, 8 s, S3"
+WatchSteppe,Timer,TON,,ET = 0,PT = T#8s,4,25,"Maximum second insertion time, 8 s, S4"
+WatchInspect,Timer,TON,,ET = 0,PT = T#15s,5,25,"Maximum inspection time, 15 s, S5"
+WatchRelease,Timer,TON,,ET = 0,PT = T#5s,6,25,"Maximum clamp release time, 5 s, S6"
+WatchRoute,Timer,TON,,ET = 0,PT = T#10s,7,25,"Maximum departure time, 10 s, S7"
+DwellLathe,Timer,TON,,ET = 0,PT = T#2s,8,19,"Minimum lathe insertion time, 2 s, S3"
+DwellSteppe,Timer,TON,,ET = 0,PT = T#2s,9,20,"Minimum steppe insertion time, 2 s, S4"
+GoodCount,Counter,CTU,,CV = 0,PV = 32767 (CV counts up; R not wired),70,,Accepted products that have left the cell
+RejectCount,Counter,CTU,,CV = 0,PV = 32767 (CV counts up; R not wired),71,,Rejected products that have left the cell
+AbortCount,Counter,CTU,,CV = 0,PV = 32767 (CV counts up; R not wired),72,,Aborted assembly cycles
