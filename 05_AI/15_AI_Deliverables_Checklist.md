@@ -1,0 +1,66 @@
+# Part E deliverables checklist — status on 2026-12-20
+
+**Release status: NOT READY FOR SIMULATED DEMONSTRATION** (no program exists).
+
+## 1. Blockers
+
+| # | Blocker | Why it blocks | Owner |
+|---|---|---|---|
+| B1 | No H0 LadderLab project in `03_PLC/` | Book 4.8: H0 must be frozen before any AI assistance | Group |
+| B2 | No test suite in `04_Validation/` | Book 4.8: test suite must be frozen with H0 | Group |
+| B3 | No `h0-freeze` git tag | EVALUATION.md 4.4 checks the tag date against the first AI prompt | Group |
+| B4 | No approved specification in `02_Specification/` | E1 prompt must contain the group's I/O map, sequence, priorities | Group |
+| B5 | No quality matrix / annotated assembly in `01_Assembly/` | E1 prompt must contain the assembly or quality matrix | Group |
+
+## 2. Phase status (master prompt §28)
+
+| Phase | Status |
+|---|---|
+| 1 Source and project audit | DONE: see `03_Input_Specification/Input_Inventory.csv` |
+| 2 Freeze experimental inputs | **BLOCKED** (B1–B3) |
+| 3 Generate AI0 | NOT STARTED |
+| 4 Engineering review | NOT STARTED; compatibility checklist prepared |
+| 5 Implementation and testing | NOT STARTED |
+| 6 Evidence-based feedback | NOT STARTED |
+| 7 HAI implementation | NOT STARTED |
+| 8 Regression testing | NOT STARTED |
+| 9 Comparative analysis | NOT STARTED; Table 4.6 template prepared |
+| 10 Release and packaging | NOT STARTED; approval register prepared |
+
+## 3. Part E rubric (book Table 4.8 / EVALUATION.md §3)
+
+| Criterion | Marks | Requirement | Status | File |
+|---|---|---|---|---|
+| E.1 Raw AI proposal | 4 | Model name and date | PENDING | `00_AI_Model_Information.txt` (section B) |
+| | | H0 and test suite frozen first | BLOCKED | git tag `h0-freeze` |
+| | | Prompt contains cell, assembly/quality matrix, I/O, sequence, timers, priorities, simulator constraints | PENDING | `01_Original_AI_Prompt.md` |
+| | | Prompt asks for rung-by-rung LD, tag types, Boolean conditions, memory updates, scan order, assumptions, uncertainties | PENDING | `01_Original_AI_Prompt.md` |
+| | | Unedited response preserved | PENDING | `02_AI0_Raw_Response.md` |
+| E.2 Evidence-based refinement | 6 | AI0 reviewed before implementation | PENDING | `04_AI0_Engineering_Review.md` |
+| | | Compatibility assessed | PENDING (template) | `05_LadderLab_Compatibility.csv` |
+| | | Translations/corrections logged separately | PENDING (template) | `06_Translation_Revision_Log.csv` |
+| | | Same test suite on AI0 | PENDING | `04_Validation/` |
+| | | Actual failing traces fed back; revised output preserved | PENDING | `07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/` |
+| | | Q9: two or more findings with evidence | PENDING | `12_Q9_Q10_Report_Section.md` |
+| E.3 Comparison and approval | 5 | HAI retested on full suite | PENDING | `04_Validation/` |
+| | | Table 4.6 complete, N/A justified | PENDING (template) | `10_H0_AI0_HAI_Comparison.csv` |
+| | | Four approvals with named student and evidence | PENDING (template) | `13_Human_Approval_Log.csv` |
+| | | Q10: evidence-based choice of H0 or HAI; limits outside simulation | PENDING | `12_Q9_Q10_Report_Section.md` |
+
+## 4. Missing Part E files (to be created only when real content exists)
+
+`01_Original_AI_Prompt.md`, `02_AI0_Raw_Response.md`, `03_Input_Specification/Frozen_Requirements.md`, `03_Input_Specification/Frozen_Test_Suite.csv`, `04_AI0_Engineering_Review.md`, `07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/`, `11_Comparative_Analysis.md`, `12_Q9_Q10_Report_Section.md`.
+
+## 5. Next human actions, in order
+
+1. Finish Part A and Part B and record the specification approval (AP-01).
+2. Run the C1 trial rung and TON check in LadderLab. Record the scan period, addresses and tag types, and fill in the platform column of `05_LadderLab_Compatibility.csv`.
+3. Build H0 and write the T01–T16 test cases. Commit both, then tag: `git tag h0-freeze && git push origin h0-freeze`.
+4. Write the final E1 prompt: the cell description, the group's quality matrix, I/O map, state sequence, timer limits, priority rules and the simulator constraints from step 2. Keep it to the AI0 request (rung-by-rung LD, assumptions, uncertainties). Don't use the full master prompt: it also asks for HAI, Q9/Q10 and packaging.
+5. Send the prompt in a **fresh** AI session that has not seen H0 or any evaluation report. Copy the prompt and the full response byte-for-byte into `01_Original_AI_Prompt.md` and `02_AI0_Raw_Response.md`, fill in `00_AI_Model_Information.txt` section B, and commit straight away.
+
+## 6. Open points for the instructor (from EVALUATION.md §9)
+
+- Task B3 mentions "the four properties below", but Release 4.0 prints none.
+- The drawings give no tolerances for the mating features, so any inspection threshold needs approval.
+- The Chapter 3 Onshape link is a workspace link (`/w/`), not a named version (`/v/`).

@@ -1,0 +1,19 @@
+Criterion,H0,AI0,HAI,Source or justification
+Requirements covered (IDs or number),NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,Book Table 4.6
+Executable in LadderLab (yes/no),NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,Book Table 4.6
+Executed / passed tests,NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,Book Table 4.6
+Critical interlock violations,NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,Book Table 4.6
+Nominal cycle duration (s),NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,"Book Table 4.6; same event-relative timings for all versions"
+Rung count (descriptive only),NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,Book Table 4.6
+Human engineering time (min),NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,"Book Table 4.6; record actual time, never estimate"
+Unresolved assumptions / defects,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,Book Table 4.6
+Mandatory test coverage C_test (%),NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,"Sec. 4.7.3: 100 * n_e / 16"
+Executed-test pass rate P_test (%),N/A,N/A,N/A,"Sec. 4.7.3: 100 * n_p / n_e; undefined while n_e = 0"
+Good-product count,NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,Supplementary
+Rejected-product count,NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,Supplementary
+Aborted cycles,NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,"Supplementary; recorded separately from rejects"
+Simulated yield Y_sim (%),N/A,N/A,N/A,"Sec. 4.7.3; undefined while N_good + N_reject = 0"
+Number of corrections,-,NOT AVAILABLE,NOT AVAILABLE,Supplementary
+Unsupported instructions,-,NOT AVAILABLE,NOT AVAILABLE,Supplementary
+Regression-test results,-,-,NOT EXECUTED,Supplementary
+Evidence references,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,Supplementary

@@ -1,0 +1,11 @@
+Approval ID,Approval stage,Book approval (Sec. 4.8.1),Responsible student,Version,Evidence reference,Decision,Date,Signature or acknowledgement
+AP-01,Engineering specification,Specification,PENDING,PENDING,PENDING,PENDING,PENDING,PENDING
+AP-02,Frozen H0 baseline,-,PENDING,PENDING,"git tag h0-freeze (not yet created)",PENDING,PENDING,PENDING
+AP-03,Frozen test suite,-,PENDING,PENDING,"git tag h0-freeze (not yet created)",PENDING,PENDING,PENDING
+AP-04,AI0 proposal review,Proposed logic,PENDING,AI0,PENDING,PENDING,PENDING,PENDING
+AP-05,LadderLab implementation review,Proposed logic,PENDING,AI0,PENDING,PENDING,PENDING,PENDING
+AP-06,Defect analysis,Simulation results,PENDING,AI0,PENDING,PENDING,PENDING,PENDING
+AP-07,Proposed corrections,Proposed logic,PENDING,HAI,PENDING,PENDING,PENDING,PENDING
+AP-08,HAI implementation,Proposed logic,PENDING,HAI,PENDING,PENDING,PENDING,PENDING
+AP-09,Regression-test results,Simulation results,PENDING,HAI,PENDING,PENDING,PENDING,PENDING
+AP-10,Final release,Final release,PENDING,"H0 or HAI",PENDING,PENDING,PENDING,PENDING

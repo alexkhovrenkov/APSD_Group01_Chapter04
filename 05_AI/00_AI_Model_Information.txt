@@ -1,0 +1,34 @@
+AI MODEL INFORMATION — APSD Chapter 4, Part E
+==============================================
+
+A. Session used BEFORE the H0 freeze (preparation only, not AI0)
+-----------------------------------------------------------------
+Model:            Claude Opus 5.5 (claude-opus-5-5), via Claude Code
+Date:             2026-12-20
+Purpose:          Audit of the repository against Chapter 4, and empty
+                  Part E templates (inventory, logs, approval register,
+                  comparison table, compatibility checklist).
+Logic produced:   None. No rungs, Boolean expressions, state logic,
+                  test cases or test scripts were written.
+Saw H0?           No (H0 did not exist).
+Saw EVALUATION.md? Yes.
+Disclosure:       See 14_AI_Use_Disclosure.md.
+
+B. Session used to generate AI0 (E1)
+------------------------------------
+Status:           NOT STARTED. Blocked until H0 and the test suite are
+                  frozen (git tag h0-freeze).
+Model / version:  PENDING
+Interface:        PENDING (web chat / app / API)
+Settings:         PENDING (e.g. temperature, extended thinking, tools)
+Date and time:    PENDING
+Fresh session?    PENDING. Must be a new session that has not seen H0
+                  or any evaluation report (EVALUATION.md, independence rule).
+Attachments sent: PENDING (list each file and its revision)
+Prompt file:      01_Original_AI_Prompt.md (to be saved exactly as sent)
+Response file:    02_AI0_Raw_Response.md (to be saved unedited)
+
+C. Follow-up sessions (E3 feedback prompts)
+-------------------------------------------
+Record model, date and file names for each feedback prompt in
+07_Feedback_Prompts/ and each response in 08_Revised_AI_Raw_Responses/.

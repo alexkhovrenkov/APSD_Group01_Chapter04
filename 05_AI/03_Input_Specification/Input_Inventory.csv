@@ -1,0 +1,19 @@
+Input ID,File,Purpose,Revision,Availability,Verification status,Missing information
+IN-00,"APSD.Part 00. Fall 2026 MAIN Project-P4.pdf (outside repo)","Authoritative assignment, Chapter 4 pp. 29-41","Release 4.0, 06 Dec 2026",AVAILABLE,"VERIFIED: Chapter 4 read on 2026-12-20","Task B3 refers to 'the four properties below' but none are printed; ask instructor"
+IN-01,"README.txt / Report.pdf","Group number and team members",-,PARTIAL,NOT VERIFIED,"Group 01 inferred from repo name only; member list and roles not in repo"
+IN-02,"01_Assembly/ (Onshape link)","A1: named Onshape version of the 3-part assembly",-,PARTIAL,NOT VERIFIED,"Chapter 3 repo CAD/Onshape_link.txt is a workspace (/w/) link, not a named version (/v/); not yet copied to this repo"
+IN-03,"01_Assembly/ (annotated assembly)","A1: item numbers, insertion directions, datum surfaces, clearances",-,NOT AVAILABLE,-,"Chapter 3 CAD/assembly_3parts.pdf and interface_checks.pdf exist locally as sources; annotated view not produced"
+IN-04,"Report.pdf / 01_Assembly/","Assembly process description and Q1",-,NOT AVAILABLE,-,"Assembly order, non-concurrent operations, interfaces justifying interlocks"
+IN-05,"01_Assembly/ (quality matrix)","A3: presence check + >=2 geometric/functional checks",-,NOT AVAILABLE,-,"Characteristics, measurement method, decision condition, tolerance source; thresholds need instructor approval"
+IN-06,"02_Specification/ (I/O map)","Approved I/O allocation",-,NOT AVAILABLE,-,"Group adoption of book Tables 4.2/4.3 or documented equivalent; simulator address check (C1)"
+IN-07,"02_Specification/ (IF-THEN rules)","B1: numbered IF-THEN rules",-,NOT AVAILABLE,-,Entire item
+IN-08,"02_Specification/ (Boolean expressions)","B1: Boolean expressions",-,NOT AVAILABLE,-,Entire item
+IN-09,"02_Specification/ (state diagram)","B1: state transition diagram",-,NOT AVAILABLE,-,Entire item
+IN-10,"02_Specification/ (transition table)","B1: transition table with priority, conditions, next state, outputs",-,NOT AVAILABLE,-,Entire item
+IN-11,"02_Specification/ (timers/counters)","B2: TON/CTU instances, presets, reset behaviour",-,NOT AVAILABLE,-,"Group register; book presets are in Table 4.4"
+IN-12,"03_PLC/ (H0 project) + git tag h0-freeze","Frozen human baseline H0",-,NOT AVAILABLE,BLOCKER,"H0 LadderLab project, ladder diagrams, rung register; no h0-freeze tag exists"
+IN-13,"04_Validation/ (test cases)","Frozen mandatory test suite T01-T16",-,NOT AVAILABLE,BLOCKER,"Test cases with initial state, timestamped inputs, expected behaviour; must be frozen with H0"
+IN-14,"README.txt / 04_Validation/","LadderLab runtime constraints (scan period, time base, tag types, addresses)",-,NOT AVAILABLE,PENDING HUMAN VERIFICATION,"C1 trial rung + TON record; observed scan period"
+IN-15,"04_Validation/","Existing simulation evidence",-,NOT AVAILABLE,-,"Traces, screenshots, results CSVs"
+IN-16,"05_AI/13_Human_Approval_Log.csv","Human approval records",-,"TEMPLATE ONLY",PENDING HUMAN REVIEW,"Named approvers, dates, decisions"
+IN-17,"EVALUATION.md (repo root)","Evaluator rubric and conventions",-,AVAILABLE,"Read; conventions are not book rules","Must be left out of the submission ZIP"
