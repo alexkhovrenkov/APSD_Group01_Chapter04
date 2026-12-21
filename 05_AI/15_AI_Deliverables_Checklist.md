@@ -36,7 +36,7 @@
 | | | Prompt contains cell, assembly/quality matrix, I/O, sequence, timers, priorities, simulator constraints | DONE (cell in text; matrix, I/O, sequence, timers, priorities via attached spec and matrix; constraints in text) | `01_Original_AI_Prompt.md` |
 | | | Prompt asks for rung-by-rung LD, tag types, Boolean conditions, memory updates, scan order, assumptions, uncertainties | DONE | `01_Original_AI_Prompt.md` |
 | | | Unedited response preserved | DONE | `02_AI0_Raw_Response.md` |
-| E.2 Evidence-based refinement | 6 | AI0 reviewed before implementation | IN PROGRESS: A1–A4 checks done; sections 2–5 and 7 proposed (draft), team confirmation and AP-04 pending | `04_AI0_Engineering_Review.md` |
+| E.2 Evidence-based refinement | 6 | AI0 reviewed before implementation | DONE: review confirmed by Julissa Barahona and Alexei Khovrenkov, AP-04 approved 21.12.2026 (implement with translations) | `04_AI0_Engineering_Review.md` |
 | | | Compatibility assessed | PROPOSED: platform column verified; AI0 and translation columns drafted, team to confirm | `05_LadderLab_Compatibility.csv` |
 | | | Translations/corrections logged separately | PENDING (template) | `06_Translation_Revision_Log.csv` |
 | | | Same test suite on AI0 | PENDING | `04_Validation/` |

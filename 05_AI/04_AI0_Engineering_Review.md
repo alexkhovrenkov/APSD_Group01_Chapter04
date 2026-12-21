@@ -4,10 +4,10 @@
 |---|---|
 | Reviewed | `05_AI/02_AI0_Raw_Response.md` (AI0, Claude Opus 5.5, 21.12.2026 13:45–13:49) |
 | Against | `02_Specification/APSD-PLC-Specification.pdf` (spec-v1.0), `01_Assembly/APSD-Quality-Characteristics-Matrix.pdf`, `05_AI/03_Input_Specification/Frozen_Test_Suite.csv` |
-| Reviewed by | Julissa Barahona and Alexei Khovrenkov (verdicts in sections 2–5 and 7 proposed, confirmation pending) |
+| Reviewed by | Julissa Barahona and Alexei Khovrenkov (sections 3–5 and 7 confirmed 21.12.2026; section 2 translation entries still proposed) |
 | Date | 21.12.2026 |
-| Approval | AP-04 in `13_Human_Approval_Log.csv` — PENDING |
-| Drafting | Sections 2–5 and 7 drafted by ChatGPT 6.2 Sol at Julissa Barahona's request (AI-use disclosure #18) and checked against the spec by Claude Code (#19). Every verdict, decision and finding stays a proposal until Julissa and Alexei confirm or change it. |
+| Approval | AP-04 in `13_Human_Approval_Log.csv`: approved 21.12.2026 (implement with translations) |
+| Drafting | Sections 2–5 and 7 drafted by ChatGPT 6.2 Sol at Julissa Barahona's request (AI-use disclosure #18) and checked against the spec by Claude Code (#19). Julissa and Alexei confirmed the verdicts, decisions and findings of sections 3–5 and 7 without changes on 21.12.2026 (reported to Claude Code by Julissa Barahona). |
 
 Rules (EVALUATION.md E.2):
 - AI0 is reviewed against the frozen requirements **before** it is entered in LadderLab.
@@ -46,7 +46,7 @@ Proposed compatibility conclusions (team confirmation pending). “No” means n
 
 ## 3. AI0 against the requirements
 
-**All verdicts below are proposed desk-check verdicts, not test results.** Section numbers refer to spec-v1.0; Nxx refers to the unchanged AI0 response. The extra memory row separates a literal clearing-timing deviation from the otherwise equivalent transition equations. OK means logical agreement under the stated inputs and verified platform assumptions, not physical validation.
+**Verdicts drafted as a desk check and confirmed by Julissa Barahona and Alexei Khovrenkov on 21.12.2026 without changes. They are not test results.** Section numbers refer to spec-v1.0; Nxx refers to the unchanged AI0 response. The extra memory row separates a literal clearing-timing deviation from the otherwise equivalent transition equations. OK means logical agreement under the stated inputs and verified platform assumptions, not physical validation.
 
 | Requirement | Spec section | AI0 rungs (from AI0 section 8 and review) | Verdict | Notes |
 |---|---|---|---|---|
@@ -70,11 +70,11 @@ Proposed compatibility conclusions (team confirmation pending). “No” means n
 | Quality matrix: PASS only if QC1–QC4 conform | matrix | N43–N45, N77–N79, N87–N88 | OK | Matrix explicitly assigns PASS/FAIL entry to the operator in LadderLab. QC1 3/3 parts, QC2 gap ≤ 0.10 mm, QC3 gap ≤ 0.20 mm, QC4 key engaged and error ≤ 0.1° must all be checked by the operator before PASS; one nonconformance gives FAIL; incomplete inspection gives neither. AI0 does not directly verify measurements (F-04). |
 | Cycle memory clearing on completion/abort/reset | 7.1 | N22–N24, N53–N70, N86–N88; AI0 section 7 | DEV | N87/N88 clear decisions in the event scan, but LatheSeen/SteppeSeen/ExitSeen use the old state and have no completion/abort clear gate. They can remain TRUE through that scan’s state commitment and clear next scan. §7.1 explicitly calls for cycle-memory clearing after completion/abortion/reset. No stale memory is consumed in the normal sequence by static trace; verify and document the literal one-scan discrepancy (F-02). |
 
-Proposed summary: 18 original requirements are logically aligned on desk review; one additional literal memory-timing deviation (F-02) is recorded separately. No full AI0 rung execution or functional test has yet been performed.
+Summary (confirmed): 18 original requirements are logically aligned on desk review; one additional literal memory-timing deviation (F-02) is recorded separately. No full AI0 rung execution or functional test has yet been performed.
 
 ## 4. AI0's interpretations of the spec (section 9, A5–A9)
 
-| # | AI0 interpretation | Proposed team decision (confirm / change) | Reason |
+| # | AI0 interpretation | Team decision (confirmed 21.12.2026) | Reason |
 |---|---|---|---|
 | A5 | Dwell runs from entry into S3/S4, not from seating | ACCEPT | §5.2 requires fresh current seating AND dwell Q; §7.2 sets DwellLathe IN by S3 and DwellSteppe by S4. Do not change to a post-seating dwell, which would add a requirement. |
 | A6 | Edges blocked on the first scan | ACCEPT | §7.1 initializes previous inputs to current inputs to avoid false startup edges. N01–N08 suppress startup edges, N89–N95 sample inputs, N96 enables edges from the second scan; functionally equivalent at startup. |
@@ -82,11 +82,11 @@ Proposed summary: 18 original requirements are logically aligned on desk review;
 | A8 | ReadyLamp uses the committed S0 | ACCEPT | §10.2 requires outputs from the committed state. N81 re-evaluates ReadyLamp after state/fault commitment with ClearCell and both feeders. The old-state Ready tag remains correct for deciding StartOK. |
 | A9 | Counter PV = 9999; counters reset on the first scan | ACCEPT WITH VERIFICATION | §8.1 specifies zero initialization for the first test session and no fault-reset clearing, but specifies no PV. 9999 is an AI0 choice; Q unused. Verify native PV/CTU behavior, startup reset and retention on ResetPB; do not silently change PV. Record any long-session limit as unresolved (F-08). |
 
-**S7P / S7F:** Proposed ACCEPT. T14a/b use this shorthand in expected outputs, whereas §3–4 define only S7. Interpret as S7 with exclusive ValidPass or ValidFail and corresponding route, not additional states. Keep the frozen test CSV unchanged.
+**S7P / S7F:** ACCEPT (confirmed 21.12.2026). T14a/b use this shorthand in expected outputs, whereas §3–4 define only S7. Interpret as S7 with exclusive ValidPass or ValidFail and corresponding route, not additional states. Keep the frozen test CSV unchanged.
 
 ## 5. Gaps AI0 raised for the team
 
-| Gap raised by AI0 | Proposed team decision (team confirmation pending) |
+| Gap raised by AI0 | Team decision (confirmed 21.12.2026) |
 |---|---|
 | QC1–QC4 have no PLC inputs; only the operator's PASS/FAIL button | ACCEPT as documented simulation limitation: the matrix expressly requires operator-entered decisions. Operator checks all four characteristics, no decision for incomplete inspection. Actual vision/displacement verification is not demonstrated; never claim automated measurement (F-04). |
 | A missing part is aborted, not rejected | ACCEPT the frozen state logic: if a required seating/presence signal is absent, watchdog/feedback fault prevents S5, then AbortCount only. If all required PLC feedback is TRUE but completed inspection identifies a missing/nonconforming component, FailPB routes to reject. Do not modify the matrix or criteria (F-05). |
@@ -104,9 +104,9 @@ Facts for the review and for Q9:
 
 ## 7. Findings
 
-Candidate findings for team review (severity and actions proposed, not approved). F-02 is a static specification deviation; other findings are observed response-format/prompt limitations, predicted timing risk, or frozen-model scope limits. These are not executed test failures and cannot be reported as failing traces for E3.
+Findings, severities and actions confirmed by Julissa Barahona and Alexei Khovrenkov on 21.12.2026; F-02 accepted as a minor deviation. F-02 is a static specification deviation; other findings are observed response-format/prompt limitations, predicted timing risk, or frozen-model scope limits. These are not executed test failures and cannot be reported as failing traces for E3.
 
-| ID | Finding | Section / rung | Evidence | Severity (critical / major / minor) | Proposed action |
+| ID | Finding | Section / rung | Evidence | Severity (critical / major / minor) | Action |
 |---|---|---|---|---|---|
 | F-01 | AI0 is a textual 96-rung proposal, not an importable LadderLab project. | AI0 §9 Limitations; E2 compatibility | Raw response contains rung diagrams and tag table but no native JSON. A1–A4 show individual capabilities only. | Major (implementation/reproducibility) | Faithfully enter the raw proposal into native LD; record every translation/entry choice in 06_Translation_Revision_Log.csv. Confirm CTU pin binding, compile and run frozen tests. Do not repair design silently if it is not implementable. |
 | F-02 | State-local cycle memories clear one scan after leaving state, not in the completion/abort scan. | Spec §7.1; AI0 N22–N24, N53–N70, §7 | Example: old S7 + ExitEdge + ClearCell + valid PASS → N24 sets ExitSeen TRUE, N49 CompleteGood TRUE, N62/N69 commit S0/S7 FALSE, N83 counts, N87 clears ValidPass; no later ExitSeen writer, so ExitSeen stays TRUE until next N24. Likewise N22/N23 can stay TRUE on departure/abort. AI0 §7 acknowledges delayed clearing. | Minor (literal memory-timing deviation; no demonstrated unsafe output) | Preserve raw behavior in AI0. Capture scan-step evidence (e.g. T01/T15 completion and an abort with a seating memory set); confirm with team whether exact clear timing requires HAI correction. Do not invent a failed test or alter the frozen suite. |
@@ -121,11 +121,11 @@ Candidate findings for team review (severity and actions proposed, not approved)
 ## 8. Decision
 
 - [ ] AI0 can be implemented as written
-- [ ] AI0 can be implemented with translations (each one logged in `06_Translation_Revision_Log.csv`)
+- [x] AI0 can be implemented with translations (each one logged in `06_Translation_Revision_Log.csv`)
 - [ ] AI0 cannot be implemented (record why; still test what can be tested)
 
-**Proposed next step (not approval):** AI0 appears implementable with faithful text-to-native translation, subject to successful native entry/compilation and CTU verification. F-02 is a documented deviation to reproduce rather than repair in AI0. No box is selected; Julissa and Alexei must decide AP-04 after checking these proposals.
+**Next step:** AI0 is implemented with faithful text-to-native translation, subject to successful native entry/compilation and CTU verification. The original AI0 logic is preserved, including F-02, which is reproduced rather than repaired. Every translation is recorded separately in `06_Translation_Revision_Log.csv`.
 
 AI0's prediction that all 23 tests pass is a desk-check only. It counts only after the tests in `04_Validation/results_AI0.csv`.
 
-Decision: _PENDING_ Decided by: _PENDING_ Date: _PENDING_ (record as AP-04)
+Decision: AI0 can be implemented with translations. Preserve the original AI0 logic and record all translations separately in `06_Translation_Revision_Log.csv`. F-02 is accepted as a minor deviation; the remaining findings, the six gaps, interpretations A5–A9 and the requirement verdicts are accepted. Decided by: Julissa Barahona and Alexei Khovrenkov. Date: 21.12.2026 (AP-04; reported to Claude Code by Julissa Barahona, no signature)
