@@ -1,0 +1,491 @@
+[
+ {
+  "id": "T05",
+  "label": "clamp_watchdog_fault",
+  "scan": 24085,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   18
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T05_clamp_watchdog_fault.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T06",
+  "label": "lathe_watchdog_fault",
+  "scan": 24943,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   19
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T06_lathe_watchdog_fault.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T07",
+  "label": "steppe_watchdog_fault",
+  "scan": 26082,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   20
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T07_steppe_watchdog_fault.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T16a",
+  "label": "clamp_lost_S3",
+  "scan": 26088,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   21
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T16a_clamp_lost_S3.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T16b",
+  "label": "clamp_lost_S4",
+  "scan": 26440,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "LatheSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   22
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T16b_clamp_lost_S4.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T16c",
+  "label": "clamp_lost_S5",
+  "scan": 26990,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "LatheSeated",
+   "SteppeSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   23
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T16c_clamp_lost_S5.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T16d",
+  "label": "lathe_lost_S4",
+  "scan": 27334,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   24
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T16d_lathe_lost_S4.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T16e",
+  "label": "lathe_lost_S5",
+  "scan": 27877,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "SteppeSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   25
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T16e_lathe_lost_S5.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T16f",
+  "label": "steppe_lost_S5",
+  "scan": 28409,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   26
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T16f_steppe_lost_S5.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T11",
+  "label": "first_output_after_permit_loss",
+  "scan": 28970,
+  "state": "SF",
+  "inputs": [
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated",
+   "SteppeSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   27
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T11_first_output_after_permit_loss.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T11",
+  "label": "fault_retained",
+  "scan": 28971,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated",
+   "SteppeSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   27
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T11_fault_retained.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T09",
+  "label": "both_buttons_fault",
+  "scan": 29499,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated",
+   "SteppeSeated",
+   "PassPB",
+   "FailPB"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   28
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T09_both_buttons_fault.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T08a",
+  "label": "held_pass_watchdog_fault",
+  "scan": 31519,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated",
+   "SteppeSeated",
+   "PassPB"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   29
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T08a_held_pass_watchdog_fault.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T13",
+  "label": "release_watchdog_fault",
+  "scan": 32637,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated",
+   "SteppeSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   30
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T13_release_watchdog_fault.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T14b",
+  "label": "route_watchdog_fault",
+  "scan": 34291,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "LatheSeated",
+   "SteppeSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   4,
+   2,
+   31
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T14b_route_watchdog_fault.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T08b",
+  "label": "fresh_pass_accepted",
+  "scan": 34823,
+  "state": "S6",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated",
+   "SteppeSeated",
+   "PassPB"
+  ],
+  "outputs": [
+   "BusyLamp"
+  ],
+  "counts": [
+   4,
+   2,
+   31
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T08b_fresh_pass_accepted.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T14a",
+  "label": "held_exit_no_count",
+  "scan": 21609,
+  "counts": [
+   2,
+   1,
+   17
+  ],
+  "state": "S7",
+  "file": "04_Validation/screenshots/AI0_T14a_held_exit_no_count.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T15",
+  "label": "held_start_no_restart",
+  "scan": 22543,
+  "state": "S0",
+  "inputs": [
+   "PermitOK",
+   "LatheReady",
+   "SteppeReady",
+   "HomeClear",
+   "StartPB",
+   "ExitPB"
+  ],
+  "outputs": [
+   "ReadyLamp"
+  ],
+  "counts": [
+   4,
+   1,
+   17
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T15_held_start_no_restart.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T15",
+  "label": "held_exit_no_count",
+  "scan": 23465,
+  "state": "S7",
+  "inputs": [
+   "PermitOK",
+   "LatheReady",
+   "SteppeReady",
+   "HomeClear",
+   "ExitPB"
+  ],
+  "outputs": [
+   "RejectRoute",
+   "BusyLamp"
+  ],
+  "counts": [
+   4,
+   1,
+   17
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T15_held_exit_no_count.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ },
+ {
+  "id": "T15",
+  "label": "two_cycles_done",
+  "scan": 23467,
+  "state": "S0",
+  "inputs": [
+   "PermitOK",
+   "LatheReady",
+   "SteppeReady",
+   "HomeClear",
+   "ExitPB"
+  ],
+  "outputs": [
+   "ReadyLamp"
+  ],
+  "counts": [
+   4,
+   2,
+   17
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_T15_two_cycles_done.jpeg",
+  "image_note": "Cropped by Claude Code: top 240 px (browser tabs and bookmarks) removed; nothing else changed."
+ }
+]

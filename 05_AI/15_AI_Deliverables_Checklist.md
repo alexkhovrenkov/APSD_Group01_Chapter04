@@ -1,6 +1,6 @@
 # Part E deliverables checklist — status on 2026-12-21 (H0 frozen and tested)
 
-**Release status: NOT READY FOR SIMULATED DEMONSTRATION** (H0 is frozen and tested; AI0, HAI and the final approvals do not exist yet).
+**Release status: NOT READY FOR SIMULATED DEMONSTRATION** (H0 frozen and tested; AI0 implemented and tested, 23/23 PASS; HAI and the final approvals do not exist yet).
 
 ## 1. Blockers
 
@@ -19,8 +19,8 @@
 | 1 Source and project audit | DONE: see `03_Input_Specification/Input_Inventory.csv` |
 | 2 Freeze experimental inputs | DONE: tag `h0-freeze`; frozen inputs listed in `03_Input_Specification/Frozen_Requirements.md` |
 | 3 Generate AI0 | DONE: 2026-12-21 13:45, Claude Opus 5.5 (Incognito) |
-| 4 Engineering review | IN PROGRESS: `04_AI0_Engineering_Review.md` template; compatibility platform column verified |
-| 5 Implementation and testing | NOT STARTED |
+| 4 Engineering review | DONE: `04_AI0_Engineering_Review.md`, AP-04 approved 21.12.2026 |
+| 5 Implementation and testing | DONE: `03_PLC/AI0.json` (AP-05); full suite run live on AI0, 23/23 PASS (`04_Validation/results_AI0.csv`); AP-06 pending |
 | 6 Evidence-based feedback | NOT STARTED |
 | 7 HAI implementation | NOT STARTED |
 | 8 Regression testing | NOT STARTED |
@@ -39,7 +39,7 @@
 | E.2 Evidence-based refinement | 6 | AI0 reviewed before implementation | DONE: review confirmed by Julissa Barahona and Alexei Khovrenkov, AP-04 approved 21.12.2026 (implement with translations) | `04_AI0_Engineering_Review.md` |
 | | | Compatibility assessed | PROPOSED: platform column verified; AI0 and translation columns drafted, team to confirm | `05_LadderLab_Compatibility.csv` |
 | | | Translations/corrections logged separately | DONE: 98 translations, 0 corrections (confirmed AP-05, 21.12.2026) | `06_Translation_Revision_Log.csv` |
-| | | Same test suite on AI0 | IN PROGRESS: `03_PLC/AI0.json` built and approved (AP-05); 6/23 rows run live (all PASS), 17 pending; supplemental replay 23/23 | `04_Validation/results_AI0.csv` |
+| | | Same test suite on AI0 | DONE: all 23 rows run live in the I/O Trainer, 23/23 PASS (Ezgi Ceren Kutlu, Alexei Khovrenkov, Mario Enrique Iraheta Lopez, Julissa Barahona); supplemental replay 23/23 | `04_Validation/results_AI0.csv` |
 | | | Actual failing traces fed back; revised output preserved | PENDING | `07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/` |
 | | | Q9: two or more findings with evidence | PENDING | `12_Q9_Q10_Report_Section.md` |
 | E.3 Comparison and approval | 5 | HAI retested on full suite | PENDING | `04_Validation/` |

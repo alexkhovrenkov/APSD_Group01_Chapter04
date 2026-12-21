@@ -1,0 +1,18 @@
+Test,Counters before (G/R/A),Counters after (G/R/A),Final state,Outputs ON,Final scan,What was observed,PASS / FAIL
+T05,1/1/3,1/1/4,SF,Alarm,7555,"ClampFB remained OFF in S2; watchdog fault, InsertLathe OFF.",PASS
+T06,1/1/4,1/1/5,SF,Alarm,8645,"LatheSeated OFF in S3; watchdog fault, InsertSteppe OFF.",PASS
+T07,1/1/5,1/1/6,SF,Alarm,9853,"SteppeSeated remained OFF in S4; watchdog fault, InspectCmd OFF.",PASS
+T16a,1/1/6,1/1/7,SF,Alarm,9860,ClampFB lost in S3; SF on scan 9859→9860.,PASS
+T16b,1/1/7,1/1/8,SF,Alarm,10346,ClampFB lost in S4; SF on scan 10345→10346.,PASS
+T16c,1/1/8,1/1/9,SF,Alarm,11049,ClampFB lost in S5; SF on scan 11048→11049.,PASS
+T16d,1/1/9,1/1/10,SF,Alarm,11536,LatheSeated lost in S4; SF on scan 11535→11536.,PASS
+T16e,1/1/10,1/1/11,SF,Alarm,12235,LatheSeated lost in S5; SF on scan 12234→12235.,PASS
+T16f,1/1/11,1/1/12,SF,Alarm,12934,SteppeSeated lost in S5; SF on scan 12933→12934.,PASS
+T11,1/1/12,1/1/13,SF,Alarm,13634,"Permit lost 13632→13633: SF, Alarm only; restored 13634 without reset, SF retained.",PASS
+T09,1/1/13,1/1/14,SF,Alarm,14341,"Both PASS and FAIL true before scan 14340→14341, SF; Good/Reject unchanged.",PASS
+T08a,1/1/14,1/1/15,SF,Alarm,16556,"Early PASS held before SteppeSeated; S5 observed 15052, no S6; inspection watchdog fault.",PASS
+T13,1/1/15,1/1/16,SF,Alarm,17892,ClampFB stuck ON in S6; release watchdog fault; both routes OFF.,PASS
+T14b,1/1/16,1/1/17,SF,Alarm,19847,"S7 GoodRoute ON at 18600, fixture not cleared/no Exit; route watchdog fault; Good unchanged.",PASS
+T08b,1/1/17,1/1/17,S6,BusyLamp,20568,"Early PASS ignored in S5; release then fresh PASS entered S6, counters unchanged.",PASS
+T14a,2/1/17,2/1/17,S7,"GoodRoute, BusyLamp",21609,"Exit held in S6 for 1.88 s, then cleared fixture in S7; held 1.44 s; no count.",PASS
+T15,3/1/17,4/2/17,S0,ReadyLamp,23467,"S0 held Start and Exit 2.17 s scan 22543, no restart; RejectRoute with held Exit at 23465, no count; fresh Exit led to S0 with Reject +1.",PASS

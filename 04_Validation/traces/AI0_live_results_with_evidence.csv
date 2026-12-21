@@ -1,0 +1,18 @@
+Test,Counters_before_GRA,Counters_after_GRA,Final_state,Final_scan,Outputs_ON,What_was_observed,Result,Evidence_run,Screenshot_names
+T05,4/2/17,4/2/18,SF,24085,Alarm,"ClampFB stayed OFF in S2; SF/Alarm, InsertLathe OFF.",PASS,Repeat,AI0_T05_clamp_watchdog_fault.jpeg
+T06,4/2/18,4/2/19,SF,24943,Alarm,"LatheSeated OFF in S3; SF/Alarm, InsertSteppe OFF.",PASS,Repeat,AI0_T06_lathe_watchdog_fault.jpeg
+T07,4/2/19,4/2/20,SF,26082,Alarm,"SteppeSeated OFF in S4; SF/Alarm, InspectCmd OFF.",PASS,Repeat,AI0_T07_steppe_watchdog_fault.jpeg
+T16a,4/2/20,4/2/21,SF,26088,Alarm,"ClampFB lost in S3, scan 26087→26088: SF, only Alarm.",PASS,Repeat,AI0_T16a_clamp_lost_S3.jpeg
+T16b,4/2/21,4/2/22,SF,26440,Alarm,"ClampFB lost in S4, scan 26439→26440: SF, only Alarm.",PASS,Repeat,AI0_T16b_clamp_lost_S4.jpeg
+T16c,4/2/22,4/2/23,SF,26990,Alarm,"ClampFB lost in S5, scan 26989→26990: SF, only Alarm.",PASS,Repeat,AI0_T16c_clamp_lost_S5.jpeg
+T16d,4/2/23,4/2/24,SF,27334,Alarm,"LatheSeated lost in S4, scan 27333→27334: SF, only Alarm.",PASS,Repeat,AI0_T16d_lathe_lost_S4.jpeg
+T16e,4/2/24,4/2/25,SF,27877,Alarm,"LatheSeated lost in S5, scan 27876→27877: SF, only Alarm.",PASS,Repeat,AI0_T16e_lathe_lost_S5.jpeg
+T16f,4/2/25,4/2/26,SF,28409,Alarm,"SteppeSeated lost in S5, scan 28408→28409: SF, only Alarm.",PASS,Repeat,AI0_T16f_steppe_lost_S5.jpeg
+T11,4/2/26,4/2/27,SF,28971,Alarm,"Permit loss in S5: scan 28969→28970, SF/Alarm; Permit restored without Reset at 28971, SF retained; only one Abort.",PASS,Repeat,AI0_T11_first_output_after_permit_loss.jpeg; AI0_T11_fault_retained.jpeg
+T09,4/2/27,4/2/28,SF,29499,Alarm,Both PASS and FAIL TRUE before scan 29498→29499; SF/Alarm; Good and Reject unchanged.,PASS,Repeat,AI0_T09_both_buttons_fault.jpeg
+T08a,4/2/28,4/2/29,SF,31519,Alarm,"Early PASS held through S5 (scans 30024 and 30941); watchdog later expired, SF/Alarm.",PASS,Repeat,AI0_T08a_held_pass_watchdog_fault.jpeg
+T13,4/2/29,4/2/30,SF,32637,Alarm,"ClampFB stuck ON in S6; SF/Alarm, both routes OFF.",PASS,Repeat,AI0_T13_release_watchdog_fault.jpeg
+T14b,4/2/30,4/2/31,SF,34291,Alarm,"S7 GoodRoute at scan 33166; fixture remained occupied, no Exit; SF/Alarm, Good unchanged.",PASS,Repeat,AI0_T14b_route_watchdog_fault.jpeg
+T08b,4/2/31,4/2/31,S6,34823,BusyLamp,"Early PASS ignored in S5; released then fresh PASS entered S6, counters unchanged.",PASS,Repeat,AI0_T08b_fresh_pass_accepted.jpeg
+T14a,2/1/17,2/1/17,S7,21609,"GoodRoute,BusyLamp","Exit held in S6 for 1.88 s of simulated time, then fixture cleared in S7; held 1.44 s after clearing, no count.",PASS,Original,AI0_T14a_held_exit_no_count.jpeg
+T15,3/1/17,4/2/17,S0,23467,ReadyLamp,"S0 with Start and Exit held 2.17 s (scan 22543), no restart; RejectRoute with held Exit at 23465, no count; fresh Exit led to S0 at 23467, Reject +1.",PASS,Original,AI0_T15_held_start_no_restart.jpeg; AI0_T15_held_exit_no_count.jpeg; AI0_T15_two_cycles_done.jpeg

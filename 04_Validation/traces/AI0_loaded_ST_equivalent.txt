@@ -1,0 +1,287 @@
+(* Rung 1: N01 FirstScan = ¬InitDone *)
+FirstScan := NOT InitDone;
+
+(* Rung 2: N02 StartEdge = StartPB ∧ ¬PrevStart ∧ InitDone *)
+StartEdge := StartPB AND NOT PrevStart AND InitDone;
+
+(* Rung 3: N03 ResetEdge = ResetPB ∧ ¬PrevReset ∧ InitDone *)
+ResetEdge := ResetPB AND NOT PrevReset AND InitDone;
+
+(* Rung 4: N04 PassEdge = PassPB ∧ ¬PrevPass ∧ InitDone *)
+PassEdge := PassPB AND NOT PrevPass AND InitDone;
+
+(* Rung 5: N05 FailEdge = FailPB ∧ ¬PrevFail ∧ InitDone *)
+FailEdge := FailPB AND NOT PrevFail AND InitDone;
+
+(* Rung 6: N06 ExitEdge = ExitPB ∧ ¬PrevExit ∧ InitDone *)
+ExitEdge := ExitPB AND NOT PrevExit AND InitDone;
+
+(* Rung 7: N07 LatheSeatEdge = L ∧ ¬PrevLatheSeat ∧ InitDone *)
+LatheSeatEdge := LatheSeated AND NOT PrevLatheSeat AND InitDone;
+
+(* Rung 8: N08 SteppeSeatEdge = T ∧ ¬PrevSteppeSeat ∧ InitDone *)
+SteppeSeatEdge := SteppeSeated AND NOT PrevSteppeSeat AND InitDone;
+
+(* Rung 9: N09 WatchLoad: PT=T#10s *)
+WatchLoad(IN := S1, PT := T#10s);
+
+(* Rung 10: N10 WatchClamp: PT=T#5s *)
+WatchClamp(IN := S2, PT := T#5s);
+
+(* Rung 11: N11 WatchLathe: PT=T#8s *)
+WatchLathe(IN := S3, PT := T#8s);
+
+(* Rung 12: N12 WatchSteppe: PT=T#8s *)
+WatchSteppe(IN := S4, PT := T#8s);
+
+(* Rung 13: N13 WatchInspect: PT=T#15s *)
+WatchInspect(IN := S5, PT := T#15s);
+
+(* Rung 14: N14 WatchRelease: PT=T#5s *)
+WatchRelease(IN := S6, PT := T#5s);
+
+(* Rung 15: N15 WatchRoute: PT=T#10s *)
+WatchRoute(IN := S7, PT := T#10s);
+
+(* Rung 16: N16 DwellLathe: PT=T#2s *)
+DwellLathe(IN := S3, PT := T#2s);
+
+(* Rung 17: N17 DwellSteppe: PT=T#2s *)
+DwellSteppe(IN := S4, PT := T#2s);
+
+(* Rung 18: N18 RunPermission = P ∧ ¬X ∧ ¬F *)
+RunPermission := PermitOK AND NOT StopPB AND NOT FaultLatched;
+
+(* Rung 19: N19 ClearCell = H ∧ ¬B ∧ ¬C ∧ ¬L ∧ ¬T *)
+ClearCell := HomeClear AND NOT BasePresent AND NOT ClampFB AND NOT LatheSeated AND NOT SteppeSeated;
+
+(* Rung 20: N20 ActiveCycle = S1 ∨ S2 ∨ S3 ∨ S4 ∨ S5 ∨ S6 ∨ S7 *)
+ActiveCycle := S1 OR S2 OR S3 OR S4 OR S5 OR S6 OR S7;
+
+(* Rung 21: N21 ValidDecision = (ValidPass ∧ ¬ValidFail) ∨ (ValidFail ∧ ¬ValidPass) *)
+ValidDecision := ValidPass AND NOT ValidFail OR ValidFail AND NOT ValidPass;
+
+(* Rung 22: N22 LatheSeen = S3 ∧ L ∧ (LatheSeatEdge ∨ LatheSeen) *)
+LatheSeen := S3 AND LatheSeated AND (LatheSeatEdge OR LatheSeen);
+
+(* Rung 23: N23 SteppeSeen = S4 ∧ T ∧ (SteppeSeatEdge ∨ SteppeSeen) *)
+SteppeSeen := S4 AND SteppeSeated AND (SteppeSeatEdge OR SteppeSeen);
+
+(* Rung 24: N24 ExitSeen = S7 ∧ (ExitEdge ∨ ExitSeen) *)
+ExitSeen := S7 AND (ExitEdge OR ExitSeen);
+
+(* Rung 25: N25 LatheDone = S3 ∧ LatheSeen ∧ L ∧ DwellLathe.Q *)
+LatheDone := S3 AND LatheSeen AND LatheSeated AND DwellLathe.Q;
+
+(* Rung 26: N26 SteppeDone = S4 ∧ SteppeSeen ∧ T ∧ DwellSteppe.Q *)
+SteppeDone := S4 AND SteppeSeen AND SteppeSeated AND DwellSteppe.Q;
+
+(* Rung 27: N27 FaultTimeout (W) *)
+FaultTimeout := S1 AND WatchLoad.Q OR S2 AND WatchClamp.Q OR S3 AND WatchLathe.Q OR S4 AND WatchSteppe.Q OR S5 AND WatchInspect.Q OR S6 AND WatchRelease.Q OR S7 AND WatchRoute.Q;
+
+(* Rung 28: N28 LostBase = (S2 ∨ S3 ∨ S4 ∨ S5) ∧ ¬B *)
+LostBase := (S2 OR S3 OR S4 OR S5) AND NOT BasePresent;
+
+(* Rung 29: N29 LostClamp = (S3 ∨ S4 ∨ S5) ∧ ¬C *)
+LostClamp := (S3 OR S4 OR S5) AND NOT ClampFB;
+
+(* Rung 30: N30 LostSeat = ((S4 ∨ S5) ∧ ¬L) ∨ (S5 ∧ ¬T) *)
+LostSeat := S4 AND NOT LatheSeated OR S5 AND NOT LatheSeated OR S5 AND NOT SteppeSeated;
+
+(* Rung 31: N31 FaultFeedback (J) = LostBase ∨ LostClamp ∨ LostSeat *)
+FaultFeedback := LostBase OR LostClamp OR LostSeat;
+
+(* Rung 32: N32 FaultEarlySeat (K) = ((S1 ∨ S2) ∧ L) ∨ ((S1 ∨ S2 ∨ S3) ∧ T) *)
+FaultEarlySeat := S1 AND LatheSeated OR S2 AND LatheSeated OR S1 AND SteppeSeated OR S2 AND SteppeSeated OR S3 AND SteppeSeated;
+
+(* Rung 33: N33 FaultEntry (I) = (S2 ∧ B ∧ C ∧ (¬U ∨ L)) ∨ (LatheDone ∧ (¬V ∨ T)) *)
+FaultEntry := S2 AND BasePresent AND ClampFB AND NOT LatheReady OR S2 AND BasePresent AND ClampFB AND LatheSeated OR LatheDone AND NOT SteppeReady OR LatheDone AND SteppeSeated;
+
+(* Rung 34: N34 FaultQuality (Q) = (S5 ∧ PassPB ∧ FailPB) ∨ (ValidPass ∧ ValidFail) *)
+FaultQuality := S5 AND PassPB AND FailPB OR ValidPass AND ValidFail OR S6 AND NOT ValidDecision OR S7 AND NOT ValidDecision;
+
+(* Rung 35: N35 FaultRequest = A ∧ (X ∨ ¬P ∨ W ∨ J ∨ K ∨ I ∨ Q) *)
+FaultRequest := ActiveCycle AND (StopPB OR NOT PermitOK OR FaultTimeout OR FaultFeedback OR FaultEarlySeat OR FaultEntry OR FaultQuality);
+
+(* Rung 36: N36 AbortEvent = A ∧ FR *)
+AbortEvent := ActiveCycle AND FaultRequest;
+
+(* Rung 37: N37 Ready = S0 ∧ RunPermission ∧ ClearCell ∧ U ∧ V *)
+Ready := S0 AND RunPermission AND ClearCell AND LatheReady AND SteppeReady;
+
+(* Rung 38: N38 StartOK = Ready ∧ StartPB↑ *)
+StartOK := Ready AND StartEdge;
+
+(* Rung 39: N39 TrS1S2 = S1 ∧ B ∧ ¬FR *)
+TrS1S2 := S1 AND BasePresent AND NOT FaultRequest;
+
+(* Rung 40: N40 TrS2S3 = S2 ∧ C ∧ B ∧ U ∧ ¬L ∧ ¬FR *)
+TrS2S3 := S2 AND ClampFB AND BasePresent AND LatheReady AND NOT LatheSeated AND NOT FaultRequest;
+
+(* Rung 41: N41 TrS3S4 = LatheDone ∧ V ∧ ¬T ∧ ¬FR *)
+TrS3S4 := LatheDone AND SteppeReady AND NOT SteppeSeated AND NOT FaultRequest;
+
+(* Rung 42: N42 TrS4S5 = SteppeDone ∧ ¬FR *)
+TrS4S5 := SteppeDone AND NOT FaultRequest;
+
+(* Rung 43: N43 InspectOK = S5 ∧ RunPermission ∧ B ∧ C ∧ L ∧ T ∧ ¬FR *)
+InspectOK := S5 AND RunPermission AND BasePresent AND ClampFB AND LatheSeated AND SteppeSeated AND NOT FaultRequest;
+
+(* Rung 44: N44 PassEvent = InspectOK ∧ PassPB↑ ∧ ¬FailPB *)
+PassEvent := InspectOK AND PassEdge AND NOT FailPB;
+
+(* Rung 45: N45 FailEvent = InspectOK ∧ FailPB↑ ∧ ¬PassPB *)
+FailEvent := InspectOK AND FailEdge AND NOT PassPB;
+
+(* Rung 46: N46 TrS5S6 = PassEvent ∨ FailEvent *)
+TrS5S6 := PassEvent OR FailEvent;
+
+(* Rung 47: N47 TrS6S7 = S6 ∧ ¬C ∧ ValidDecision ∧ ¬FR *)
+TrS6S7 := S6 AND NOT ClampFB AND ValidDecision AND NOT FaultRequest;
+
+(* Rung 48: N48 ExitOK (E) = S7 ∧ RunPermission ∧ ¬FR ∧ (ExitSeen ∨ ExitPB↑) ∧ ClearCell *)
+ExitOK := S7 AND RunPermission AND NOT FaultRequest AND (ExitSeen OR ExitEdge) AND ClearCell;
+
+(* Rung 49: N49 CompleteGood = E ∧ ValidPass ∧ ¬ValidFail *)
+CompleteGood := ExitOK AND ValidPass AND NOT ValidFail;
+
+(* Rung 50: N50 CompleteReject = E ∧ ValidFail ∧ ¬ValidPass *)
+CompleteReject := ExitOK AND ValidFail AND NOT ValidPass;
+
+(* Rung 51: N51 ResetOK = P ∧ ¬X ∧ ClearCell ∧ ¬StartPB ∧ ¬PassPB ∧ ¬FailPB ∧ ¬ExitPB *)
+ResetOK := PermitOK AND NOT StopPB AND ClearCell AND NOT StartPB AND NOT PassPB AND NOT FailPB AND NOT ExitPB;
+
+(* Rung 52: N52 ResetAccept = SF ∧ ResetOK ∧ ResetPB↑ *)
+ResetAccept := SF AND ResetOK AND ResetEdge;
+
+(* Rung 53: N53 NextS0 *)
+NextS0 := CompleteGood OR CompleteReject OR ResetAccept OR FirstScan OR S0 AND NOT StartOK;
+
+(* Rung 54: N54 NextS1 = StartOK ∨ (S1 ∧ ¬TrS1S2 ∧ ¬FR) *)
+NextS1 := StartOK OR S1 AND NOT TrS1S2 AND NOT FaultRequest;
+
+(* Rung 55: N55 NextS2 = TrS1S2 ∨ (S2 ∧ ¬TrS2S3 ∧ ¬FR) *)
+NextS2 := TrS1S2 OR S2 AND NOT TrS2S3 AND NOT FaultRequest;
+
+(* Rung 56: N56 NextS3 = TrS2S3 ∨ (S3 ∧ ¬TrS3S4 ∧ ¬FR) *)
+NextS3 := TrS2S3 OR S3 AND NOT TrS3S4 AND NOT FaultRequest;
+
+(* Rung 57: N57 NextS4 = TrS3S4 ∨ (S4 ∧ ¬TrS4S5 ∧ ¬FR) *)
+NextS4 := TrS3S4 OR S4 AND NOT TrS4S5 AND NOT FaultRequest;
+
+(* Rung 58: N58 NextS5 = TrS4S5 ∨ (S5 ∧ ¬TrS5S6 ∧ ¬FR) *)
+NextS5 := TrS4S5 OR S5 AND NOT TrS5S6 AND NOT FaultRequest;
+
+(* Rung 59: N59 NextS6 = TrS5S6 ∨ (S6 ∧ ¬TrS6S7 ∧ ¬FR) *)
+NextS6 := TrS5S6 OR S6 AND NOT TrS6S7 AND NOT FaultRequest;
+
+(* Rung 60: N60 NextS7 = TrS6S7 ∨ (S7 ∧ ¬CompleteGood ∧ ¬CompleteReject ∧ ¬FR) *)
+NextS7 := TrS6S7 OR S7 AND NOT CompleteGood AND NOT CompleteReject AND NOT FaultRequest;
+
+(* Rung 61: N61 NextSF = AbortEvent ∨ (SF ∧ ¬ResetAccept) *)
+NextSF := AbortEvent OR SF AND NOT ResetAccept;
+
+(* Rung 62: N62 S0 *)
+S0 := NextS0;
+
+(* Rung 63: N63 S1 *)
+S1 := NextS1;
+
+(* Rung 64: N64 S2 *)
+S2 := NextS2;
+
+(* Rung 65: N65 S3 *)
+S3 := NextS3;
+
+(* Rung 66: N66 S4 *)
+S4 := NextS4;
+
+(* Rung 67: N67 S5 *)
+S5 := NextS5;
+
+(* Rung 68: N68 S6 *)
+S6 := NextS6;
+
+(* Rung 69: N69 S7 *)
+S7 := NextS7;
+
+(* Rung 70: N70 SF *)
+SF := NextSF;
+
+(* Rung 71: N71 FaultLatched = (AbortEvent ∨ FaultLatched) ∧ ¬ResetAccept *)
+FaultLatched := (AbortEvent OR FaultLatched) AND NOT ResetAccept;
+
+(* Rung 72: N72 OutPermit (G) = P ∧ ¬X ∧ ¬F ∧ ¬FR *)
+OutPermit := PermitOK AND NOT StopPB AND NOT FaultLatched AND NOT FaultRequest;
+
+(* Rung 73: N73 FeedBase = G ∧ S1 ∧ ¬B *)
+FeedBase := OutPermit AND S1 AND NOT BasePresent;
+
+(* Rung 74: N74 ClampCmd = G ∧ (S2 ∨ S3 ∨ S4 ∨ S5) ∧ B *)
+ClampCmd := OutPermit AND (S2 OR S3 OR S4 OR S5) AND BasePresent;
+
+(* Rung 75: N75 InsertLathe = G ∧ S3 ∧ B ∧ C *)
+InsertLathe := OutPermit AND S3 AND BasePresent AND ClampFB;
+
+(* Rung 76: N76 InsertSteppe = G ∧ S4 ∧ B ∧ C ∧ L *)
+InsertSteppe := OutPermit AND S4 AND BasePresent AND ClampFB AND LatheSeated;
+
+(* Rung 77: N77 InspectCmd = G ∧ S5 ∧ B ∧ C ∧ L ∧ T *)
+InspectCmd := OutPermit AND S5 AND BasePresent AND ClampFB AND LatheSeated AND SteppeSeated;
+
+(* Rung 78: N78 GoodRoute = G ∧ S7 ∧ ¬C ∧ ValidPass ∧ ¬ValidFail *)
+GoodRoute := OutPermit AND S7 AND NOT ClampFB AND ValidPass AND NOT ValidFail;
+
+(* Rung 79: N79 RejectRoute = G ∧ S7 ∧ ¬C ∧ ValidFail ∧ ¬ValidPass *)
+RejectRoute := OutPermit AND S7 AND NOT ClampFB AND ValidFail AND NOT ValidPass;
+
+(* Rung 80: N80 Alarm = F *)
+Alarm := FaultLatched;
+
+(* Rung 81: N81 ReadyLamp = G ∧ S0 ∧ ClearCell ∧ U ∧ V      (committed S0) *)
+ReadyLamp := OutPermit AND S0 AND ClearCell AND LatheReady AND SteppeReady;
+
+(* Rung 82: N82 BusyLamp = S1 ∨ S2 ∨ S3 ∨ S4 ∨ S5 ∨ S6 ∨ S7 (committed states) *)
+BusyLamp := S1 OR S2 OR S3 OR S4 OR S5 OR S6 OR S7;
+
+(* Rung 83: N83 GoodCount: R=FirstScan, PV=9999 *)
+GoodCount(CU := CompleteGood, R := FirstScan, PV := 9999);
+
+(* Rung 84: N84 RejectCount: R=FirstScan, PV=9999 *)
+RejectCount(CU := CompleteReject, R := FirstScan, PV := 9999);
+
+(* Rung 85: N85 AbortCount: R=FirstScan, PV=9999 *)
+AbortCount(CU := AbortEvent, R := FirstScan, PV := 9999);
+
+(* Rung 86: N86 MemClear *)
+MemClear := StartOK OR CompleteGood OR CompleteReject OR AbortEvent OR ResetAccept OR FirstScan;
+
+(* Rung 87: N87 ValidPass = (PassEvent ∨ ValidPass) ∧ ¬MemClear *)
+ValidPass := (PassEvent OR ValidPass) AND NOT MemClear;
+
+(* Rung 88: N88 ValidFail = (FailEvent ∨ ValidFail) ∧ ¬MemClear *)
+ValidFail := (FailEvent OR ValidFail) AND NOT MemClear;
+
+(* Rung 89: N89 PrevStart *)
+PrevStart := StartPB;
+
+(* Rung 90: N90 PrevReset *)
+PrevReset := ResetPB;
+
+(* Rung 91: N91 PrevPass *)
+PrevPass := PassPB;
+
+(* Rung 92: N92 PrevFail *)
+PrevFail := FailPB;
+
+(* Rung 93: N93 PrevExit *)
+PrevExit := ExitPB;
+
+(* Rung 94: N94 PrevLatheSeat *)
+PrevLatheSeat := LatheSeated;
+
+(* Rung 95: N95 PrevSteppeSeat *)
+PrevSteppeSeat := SteppeSeated;
+
+(* Rung 96: N96 InitDone = FirstScan ∨ InitDone             (must be the last rung) *)
+InitDone := FirstScan OR InitDone;
