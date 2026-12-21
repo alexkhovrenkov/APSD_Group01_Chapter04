@@ -31,10 +31,11 @@ The AI0 session must be new and must not have seen H0 or any evaluation report (
 | May be given to the AI | Must not be given to the AI |
 |---|---|
 | Specification PDF, quality matrix, assembly/cell PDF, simulator constraints (section 2) | `03_PLC/` (H0.json, ladder diagrams) |
+| Test suite (`Frozen_Test_Suite.csv`): team decision, 21.12.2026 | |
 | | `02_Specification/rung_register.csv` and `tag_table.csv` (they describe H0's rungs and internal tags) |
 | | `04_Validation/` results, traces and screenshots; `EVALUATION.md` |
 
-Whether the test suite is given to the AI is the team's decision; record it under "Attachments sent" in `00_AI_Model_Information.txt` section B.
+The team decided on 21.12.2026 to give the AI the test suite (reported to Claude Code by Julissa Barahona). Record each file actually sent under "Attachments sent" in `00_AI_Model_Information.txt` section B.
 
 ## 4. What the E1 prompt must contain (book Table 4.8, E.1)
 
