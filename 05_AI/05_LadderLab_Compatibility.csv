@@ -1,18 +1,18 @@
 Feature,AI0 instruction,Platform support,Evidence,Required translation,Status
-Tag types (BOOL; TIME/INT if any),PENDING AI0,PENDING HUMAN VERIFICATION,"C1 trial (not yet recorded)",PENDING,PENDING HUMAN VERIFICATION
-Digital I/O addresses %IX0.0-%IX1.7 / %QX0.0-%QX1.7,PENDING AI0,PENDING HUMAN VERIFICATION,"Book Sec. 4.5.1 says confirm in simulator",PENDING,PENDING HUMAN VERIFICATION
-Internal memory tags,PENDING AI0,PENDING HUMAN VERIFICATION,-,PENDING,PENDING HUMAN VERIFICATION
-NO / NC contacts,PENDING AI0,PENDING HUMAN VERIFICATION,-,PENDING,PENDING HUMAN VERIFICATION
-Parallel branches,PENDING AI0,PENDING HUMAN VERIFICATION,"EVALUATION.md 4.1 reports S/P/E rung tree (unverified by team)",PENDING,PENDING HUMAN VERIFICATION
-Coil / negated coil,PENDING AI0,PENDING HUMAN VERIFICATION,"EVALUATION.md 4.1 reports COIL, NCOIL (unverified)",PENDING,PENDING HUMAN VERIFICATION
-SET / RESET coils,PENDING AI0,PENDING HUMAN VERIFICATION,"EVALUATION.md 4.1 reports SET, RESET (unverified)",PENDING,PENDING HUMAN VERIFICATION
-TON timer (IN/PT/ET/Q),PENDING AI0,PENDING HUMAN VERIFICATION,"EVALUATION.md 3/B.3 reports Q set when now - start >= PT, start stored in first enabled scan (unverified)",PENDING,PENDING HUMAN VERIFICATION
-CTU counter,PENDING AI0,PENDING HUMAN VERIFICATION,-,PENDING,PENDING HUMAN VERIFICATION
-Rising edge (P contact / R_TRIG),PENDING AI0,PENDING HUMAN VERIFICATION,"EVALUATION.md 4.1 mentions P contact or R_TRIG (unverified)",PENDING,PENDING HUMAN VERIFICATION
-Scan period / time base,PENDING AI0,PENDING HUMAN VERIFICATION,"EVALUATION.md reports default 10 ms (unverified); observed value must be recorded",PENDING,PENDING HUMAN VERIFICATION
-Initialisation on STOP -> RUN,PENDING AI0,PENDING HUMAN VERIFICATION,"EVALUATION.md reports cold start incl. counters (unverified)",PENDING,PENDING HUMAN VERIFICATION
-Watch / Tags / Messages panels,-,PENDING HUMAN VERIFICATION,"Book Fig. 4.3",-,PENDING HUMAN VERIFICATION
-Scan stepping,-,PENDING HUMAN VERIFICATION,-,-,PENDING HUMAN VERIFICATION
-Timing diagram (window / buffer),-,PENDING HUMAN VERIFICATION,"EVALUATION.md reports 60 s / 6000 samples (unverified)",-,PENDING HUMAN VERIFICATION
-Native project save/load (.json),PENDING AI0,PENDING HUMAN VERIFICATION,"EVALUATION.md reports Project > Save project file, format ladderlab-project (unverified)",PENDING,PENDING HUMAN VERIFICATION
-Structured Text equivalent,PENDING AI0,PENDING HUMAN VERIFICATION,"Book Fig. 4.3 / C5",PENDING,PENDING HUMAN VERIFICATION
+Tag types (BOOL; TIME/INT if any),PENDING AI0,"BOOL for switches, buttons, lamps and internal bits; INT for pots and displays; TON (IN, PT, Q, ET) and CTU (CU, R, PV, Q, CV) blocks; PT/ET shown as TIME, PV/CV as INT",04_Validation/C1_trial.md; C1_trial.json; H0_T01_3_timing_diagram.jpeg (GoodCount CTU in Watch),PENDING,OBSERVED
+Digital I/O addresses %IX0.0-%IX1.7 / %QX0.0-%QX1.7,PENDING AI0,"Fixed trainer map: switches %IX0.0-%IX0.7, push buttons %IX1.0-%IX1.7, lamps %QX0.0-%QX1.7, pots %IW0-%IW1, displays %QW0-%QW1. %IX0.0 drove %QX0.0 and %IX0.1 via TON drove %QX0.4 as wired","04_Validation/C1_trial.md; C1_project_0_switch_lamp.jpeg, C1_project_2_done.jpeg",PENDING,OBSERVED
+Internal memory tags,PENDING AI0,"Yes: BOOL tags without an address (53 in H0, e.g. step bits S0-S7)",03_PLC/H0.json; results_H0.csv 23/23 PASS,PENDING,OBSERVED
+NO / NC contacts,PENDING AI0,Yes: NO and NC contacts,C1 rungs 1-3 (NO); H0.json uses 71 NC contacts; results_H0.csv 23/23 PASS,PENDING,OBSERVED
+Parallel branches,PENDING AI0,Yes: parallel branches (rung tree with series S and parallel P nodes),H0.json (34 parallel nodes); results_H0.csv 23/23 PASS,PENDING,OBSERVED
+Coil / negated coil,PENDING AI0,Coil: yes. Negated coil: not used or tested,"04_Validation/C1_trial.md (COIL); H0.json (57 coils, no negated coil)",PENDING,PARTIAL (negated coil not tested)
+SET / RESET coils,PENDING AI0,Yes: SET and RESET coils,"H0.json (6 SET, 9 RESET); results_H0.csv 23/23 PASS",PENDING,OBSERVED
+TON timer (IN/PT/ET/Q),PENDING AI0,"Yes: Q FALSE while ET < PT, Q TRUE once ET reaches PT; IN FALSE clears Q and sets ET to 0. Exact first-Q scan not recorded",04_Validation/C1_trial.md; C1_project_1/2/3 screenshots; H0 watchdog timer (results_H0.csv T04),PENDING,OBSERVED
+CTU counter,PENDING AI0,"Yes: CTU with CU, R, PV (INT, 32767 in H0), Q and CV (INT); CV counted one per completed cycle","H0_T01_3_timing_diagram.jpeg (Watch); results_H0.csv T01, T02, T15",PENDING,OBSERVED
+Rising edge (P contact / R_TRIG),PENDING AI0,Not used in C1 or H0; not tested,-,PENDING,NOT TESTED
+Scan period / time base,PENDING AI0,"10 ms (project setting, header 'cycle 10 ms'); TON ET 190 ms about 19 scans after reset",04_Validation/C1_trial.md; C1_project_1_running.jpeg and C1_project_3_reset.jpeg,PENDING,OBSERVED
+Initialisation on STOP -> RUN,PENDING AI0,STOP -> RUN restarts the scan count and resets the counters; timers not checked separately,04_Validation/traces/H0_scan_traces.md (method section),PENDING,OBSERVED
+Watch / Tags / Messages panels,-,"Yes: Watch (live values, filter, force), Tags table, Messages tab",C1_project_* and H0 screenshots,-,OBSERVED
+Scan stepping,-,"Yes: scan debugger pauses between scans; Step (F11) runs one part, single scan (F10) runs a whole scan, Finish scan",04_Validation/C1_trial.md; C1_project_1/2/3 screenshots,-,OBSERVED
+Timing diagram (window / buffer),-,"Yes: timing diagram tab with Freeze, Clear, Add signal and a window selector (10 s shown). 60 s / 6000-sample buffer not checked","H0_T01_3_timing_diagram.jpeg, H0_T04_2_timing_diagram.jpeg",-,PARTIAL (buffer size not checked)
+Native project save/load (.json),PENDING AI0,Yes: Save project file / Open project file; format ladderlab-project version 1,"C1_trial.json, 03_PLC/H0.json; H0 imported unchanged for tests (traces method section)",PENDING,OBSERVED
+Structured Text equivalent,PENDING AI0,ST equivalent tab exists; its output not checked,C1_project_* screenshots (tab visible),PENDING,PARTIAL (output not checked)
