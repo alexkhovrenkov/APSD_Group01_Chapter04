@@ -23,10 +23,10 @@ AI0 says one failed check would invalidate the design. Run these in a scratch pr
 
 | # | AI0 assumption | How to check | Result | Evidence | Checked by |
 |---|---|---|---|---|---|
-| A1 | Rungs run top to bottom; a coil's new value is visible to later rungs in the same scan | AI0's test: rung `StartPB → (A)`, then `A → (B)`; press StartPB and run one scan (F10). A and B must turn on in the same scan | | | |
-| A2 | A timer output can be used as a contact (e.g. `WatchLoad.Q`) | Put a contact `T1.Q` on a rung. Note: the C1 trial already did this (`T1.Q → Lamp5`, `04_Validation/C1_trial.md`) | | | |
-| A3 | A rung can hold 7 parallel branches, 7 series contacts, and branches in the middle | Build one rung with 7 parallel branches and one with 7 series contacts plus a mid-rung branch | | | |
-| A4 | BOOL tags without an initial value start FALSE; S0 can be set to start TRUE | Create a tag with no initial value and one with initial TRUE; STOP → RUN and read them in Watch | | | |
+| A1 | Rungs run top to bottom; a coil's new value is visible to later rungs in the same scan | AI0's test: rung `StartPB → (A)`, then `A → (B)`; press StartPB and run one scan (F10). A and B must turn on in the same scan | PASS: A and B TRUE in the same scan (2030 → 2031) | `04_Validation/AI0_platform_checks.md`; `screenshots/AI0_A1_ScanOrder.jpeg` | Julissa Barahona |
+| A2 | A timer output can be used as a contact (e.g. `WatchLoad.Q`) | Put a contact `T1.Q` on a rung. Note: the C1 trial already did this (`T1.Q → Lamp5`, `04_Validation/C1_trial.md`) | PASS: `T1.Q` contact drove Lamp1 (PT 100 ms, scan 2735) | `04_Validation/AI0_platform_checks.md`; `screenshots/AI0_A2_TimerContact.jpeg` | Julissa Barahona |
+| A3 | A rung can hold 7 parallel branches, 7 series contacts, and branches in the middle | Build one rung with 7 parallel branches and one with 7 series contacts plus a mid-rung branch | PASS (partly covered: branches with 2+ contacts each, as in N27, N32, N34, and a 7-branch group after a series contact, as in N35, not tested separately) | `04_Validation/AI0_platform_checks.md`; `screenshots/AI0_A3_SevenParallelBranches.jpeg`, `AI0_A3_SevenSeriesWithMidBranch.jpeg` | Julissa Barahona |
+| A4 | BOOL tags without an initial value start FALSE; S0 can be set to start TRUE | Create a tag with no initial value and one with initial TRUE; STOP → RUN and read them in Watch | PASS: TestFalse FALSE, S0 TRUE after STOP → RUN (scan 2030) | `04_Validation/AI0_platform_checks.md`; `screenshots/AI0_A4_Initialization.jpeg` | Julissa Barahona |
 
 ## 2. Compatibility of what AI0 uses
 
@@ -37,10 +37,10 @@ The platform column comes from `05_LadderLab_Compatibility.csv`. After this revi
 | NO and NC contacts | all rungs | VERIFIED (compatibility checklist) | |
 | Plain coils only, each written by one rung | all rungs | VERIFIED | |
 | Latches and edges built from plain contacts (no SET/RESET, no P contact) | N02–N08, N22–N24, N71, N87, N88, N96 | Uses verified elements | |
-| Parallel branches, up to 7, some mid-rung | N20, N27, N35, N53, N82, N86 | See check A3 | |
-| TON with `.Q` used as a contact | N09–N17, N25–N27 | See check A2 | |
+| Parallel branches, up to 7, some mid-rung | N20, N27, N35, N53, N82, N86 | Yes (check A3 PASS; multi-contact branches not tested separately) | |
+| TON with `.Q` used as a contact | N09–N17, N25–N27 | Yes (check A2 PASS) | |
 | CTU with R = FirstScan, PV = 9999, CV read as INT | N83–N85 | VERIFIED (CTU) | |
-| Initial value TRUE for S0 | tag table | See check A4 | |
+| Initial value TRUE for S0 | tag table | Yes (check A4 PASS) | |
 | Output format: text only, no `ladderlab-project` JSON | section 9, Limitations | — | The team enters AI0 by hand; log every entry choice |
 
 ## 3. AI0 against the requirements
