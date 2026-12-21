@@ -1,0 +1,422 @@
+{
+  "format": "ladderlab-project",
+  "version": 1,
+  "name": "AI0_A3_N27_N35_Extended",
+  "scene": "trainer",
+  "scanTime": 10,
+  "tags": [
+    {
+      "name": "Switch1",
+      "type": "BOOL",
+      "address": "%IX0.0",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Switch2",
+      "type": "BOOL",
+      "address": "%IX0.1",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Switch3",
+      "type": "BOOL",
+      "address": "%IX0.2",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Switch4",
+      "type": "BOOL",
+      "address": "%IX0.3",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Switch5",
+      "type": "BOOL",
+      "address": "%IX0.4",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Switch6",
+      "type": "BOOL",
+      "address": "%IX0.5",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Switch7",
+      "type": "BOOL",
+      "address": "%IX0.6",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Switch8",
+      "type": "BOOL",
+      "address": "%IX0.7",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Button1",
+      "type": "BOOL",
+      "address": "%IX1.0",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Button2",
+      "type": "BOOL",
+      "address": "%IX1.1",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Button3",
+      "type": "BOOL",
+      "address": "%IX1.2",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Button4",
+      "type": "BOOL",
+      "address": "%IX1.3",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Button5",
+      "type": "BOOL",
+      "address": "%IX1.4",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Button6",
+      "type": "BOOL",
+      "address": "%IX1.5",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Button7",
+      "type": "BOOL",
+      "address": "%IX1.6",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Lamp1",
+      "type": "BOOL",
+      "address": "%QX0.0",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Lamp2",
+      "type": "BOOL",
+      "address": "%QX0.1",
+      "init": "",
+      "comment": ""
+    }
+  ],
+  "pous": [
+    {
+      "id": "aae51b72",
+      "name": "Main",
+      "lang": "LD",
+      "rungs": [
+        {
+          "id": "e091bf01",
+          "comment": "A3 extension: N27 shape, seven two-contact branches",
+          "body": {
+            "t": "S",
+            "id": "8aa8f2ac",
+            "items": [
+              {
+                "t": "P",
+                "id": "6a89fafe",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "31f63a5d",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "5bdb1d42",
+                        "kind": "NO",
+                        "tag": "Switch1",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "787b2985",
+                        "kind": "NO",
+                        "tag": "Button1",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "9a1108e1",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "c07676e2",
+                        "kind": "NO",
+                        "tag": "Switch2",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "6e18b9c2",
+                        "kind": "NO",
+                        "tag": "Button2",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "bf0de57f",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "6951eabc",
+                        "kind": "NO",
+                        "tag": "Switch3",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "742655e5",
+                        "kind": "NO",
+                        "tag": "Button3",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "9e35a157",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "f9701af4",
+                        "kind": "NO",
+                        "tag": "Switch4",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "a2431003",
+                        "kind": "NO",
+                        "tag": "Button4",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "572f2763",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ad9d8b33",
+                        "kind": "NO",
+                        "tag": "Switch5",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "e26a03f0",
+                        "kind": "NO",
+                        "tag": "Button5",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "220586b3",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "450bcb76",
+                        "kind": "NO",
+                        "tag": "Switch6",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "f2bb651b",
+                        "kind": "NO",
+                        "tag": "Button6",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "99126633",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "a2aa3400",
+                        "kind": "NO",
+                        "tag": "Switch7",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "c1365e16",
+                        "kind": "NO",
+                        "tag": "Button7",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "038779b8",
+                "kind": "COIL",
+                "tag": "Lamp1",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "1842a169",
+          "comment": "A3 extension: N35 shape, series gate then seven branches",
+          "body": {
+            "t": "S",
+            "id": "46783d08",
+            "items": [
+              {
+                "t": "E",
+                "id": "2ef8ba1c",
+                "kind": "NO",
+                "tag": "Switch8",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "d44613c0",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "bd696aa8",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "c309edbf",
+                        "kind": "NO",
+                        "tag": "Button1",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "ebd0f138",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "67add771",
+                        "kind": "NO",
+                        "tag": "Button2",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "74235767",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "d872c4ff",
+                        "kind": "NO",
+                        "tag": "Button3",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "5f362d7a",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "d224ce81",
+                        "kind": "NO",
+                        "tag": "Button4",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "30ba7cea",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "f525df57",
+                        "kind": "NO",
+                        "tag": "Button5",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "80678873",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ecc5e4e8",
+                        "kind": "NO",
+                        "tag": "Button6",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "f0befcb1",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "f2dc0279",
+                        "kind": "NO",
+                        "tag": "Button7",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "65b22db4",
+                "kind": "COIL",
+                "tag": "Lamp2",
+                "params": {}
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "trace": []
+}
