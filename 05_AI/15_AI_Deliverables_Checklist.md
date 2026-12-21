@@ -38,8 +38,8 @@
 | | | Unedited response preserved | DONE | `02_AI0_Raw_Response.md` |
 | E.2 Evidence-based refinement | 6 | AI0 reviewed before implementation | DONE: review confirmed by Julissa Barahona and Alexei Khovrenkov, AP-04 approved 21.12.2026 (implement with translations) | `04_AI0_Engineering_Review.md` |
 | | | Compatibility assessed | PROPOSED: platform column verified; AI0 and translation columns drafted, team to confirm | `05_LadderLab_Compatibility.csv` |
-| | | Translations/corrections logged separately | DONE: 98 translations, 0 corrections (decided-by pending AP-05) | `06_Translation_Revision_Log.csv` |
-| | | Same test suite on AI0 | IN PROGRESS: `03_PLC/AI0.json` built (AP-05 pending); 6/23 rows run live (all PASS), 17 pending; supplemental replay 23/23 | `04_Validation/results_AI0.csv` |
+| | | Translations/corrections logged separately | DONE: 98 translations, 0 corrections (confirmed AP-05, 21.12.2026) | `06_Translation_Revision_Log.csv` |
+| | | Same test suite on AI0 | IN PROGRESS: `03_PLC/AI0.json` built and approved (AP-05); 6/23 rows run live (all PASS), 17 pending; supplemental replay 23/23 | `04_Validation/results_AI0.csv` |
 | | | Actual failing traces fed back; revised output preserved | PENDING | `07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/` |
 | | | Q9: two or more findings with evidence | PENDING | `12_Q9_Q10_Report_Section.md` |
 | E.3 Comparison and approval | 5 | HAI retested on full suite | PENDING | `04_Validation/` |
