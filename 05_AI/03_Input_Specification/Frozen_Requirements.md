@@ -16,7 +16,7 @@ The git blob ids below were checked on 21.12.2026 and are identical at `h0-freez
 
 ## 2. Simulator constraints (from C1)
 
-Source: `04_Validation/C1_trial.md` and `05_AI/05_LadderLab_Compatibility.csv` (verified by Julissa Barahona, 21.12.2026).
+Source: `04_Validation/platform_checks/C1_trial.md` and `05_AI/05_LadderLab_Compatibility.csv` (verified by Julissa Barahona, 21.12.2026).
 
 - LadderLab, I/O Trainer, scan cycle 10 ms. Timers count in steps of the scan time.
 - Tag types: BOOL, INT, TON (IN, PT, Q, ET), CTU (CU, R, PV, Q, CV).

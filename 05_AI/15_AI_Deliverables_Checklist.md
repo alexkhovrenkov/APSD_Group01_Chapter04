@@ -54,7 +54,7 @@
 ## 5. Next human actions, in order
 
 1. ~~Complete the specification and record its approval~~: done in spec-v1.0 (commit fb9e77f).
-2. ~~Run the C1 trial rung and TON check in LadderLab. Record the scan period, addresses and tag types, and fill in the platform column of `05_LadderLab_Compatibility.csv`~~: done in the group's own trial project (commit 5838c14); see `04_Validation/C1_trial.md`.
+2. ~~Run the C1 trial rung and TON check in LadderLab. Record the scan period, addresses and tag types, and fill in the platform column of `05_LadderLab_Compatibility.csv`~~: done in the group's own trial project (commit 5838c14); see `04_Validation/platform_checks/C1_trial.md`.
 3. ~~Build H0 and write the T01–T16 test cases, then tag `h0-freeze`~~: done (tag on commit 1338c20). H0 test results in `04_Validation/results_H0.csv`.
 4. Write the final E1 prompt: the cell description, the group's quality matrix, I/O map, state sequence, timer limits, priority rules and the simulator constraints from step 2. Keep it to the AI0 request (rung-by-rung LD, assumptions, uncertainties). Don't use the full master prompt: it also asks for HAI, Q9/Q10 and packaging.
 5. Send the prompt in a **fresh** AI session that has not seen H0 or any evaluation report. Copy the prompt and the full response byte-for-byte into `01_Original_AI_Prompt.md` and `02_AI0_Raw_Response.md`, fill in `00_AI_Model_Information.txt` section B, and commit straight away.

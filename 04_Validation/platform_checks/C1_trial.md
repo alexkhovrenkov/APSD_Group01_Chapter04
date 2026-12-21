@@ -7,7 +7,7 @@ Book task C1 (Chapter 4): open LadderLab with the I/O Trainer, create a group pr
 | Item | Value |
 |---|---|
 | Project | `APSD_Group01_C1_Trial` (own sandbox project, not a built-in lesson) |
-| File | `04_Validation/C1_trial.json` (format `ladderlab-project`, version 1) |
+| File | `04_Validation/platform_checks/C1_trial.json` (format `ladderlab-project`, version 1) |
 | Machine | I/O Trainer |
 | Scan cycle time | 10 ms |
 | Run by | Alexei Khovrenkov, 2026-12-21 (commit 5838c14) |
