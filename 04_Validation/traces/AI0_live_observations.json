@@ -1,0 +1,360 @@
+[
+  {
+    "id": "AP05",
+    "label": "native_import_and_run",
+    "scan": 3447,
+    "file": "04_Validation/screenshots/AI0_AP05_native_import_and_run.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T01",
+    "label": "good_route",
+    "scan": 4296,
+    "state": "S7",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady",
+      "LatheSeated",
+      "SteppeSeated"
+    ],
+    "outputs": [
+      "GoodRoute",
+      "BusyLamp"
+    ],
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T01_good_route.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T01",
+    "label": "completed_good",
+    "scan": 4298,
+    "state": "S0",
+    "inputs": [
+      "PermitOK",
+      "LatheReady",
+      "SteppeReady",
+      "HomeClear",
+      "ExitPB"
+    ],
+    "outputs": [
+      "ReadyLamp"
+    ],
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T01_completed_good.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T02",
+    "label": "reject_route",
+    "scan": 4899,
+    "state": "S7",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady",
+      "LatheSeated",
+      "SteppeSeated"
+    ],
+    "outputs": [
+      "RejectRoute",
+      "BusyLamp"
+    ],
+    "counts": [
+      1,
+      0,
+      0
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T02_reject_route.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T02",
+    "label": "completed_reject",
+    "scan": 4901,
+    "state": "S0",
+    "inputs": [
+      "PermitOK",
+      "LatheReady",
+      "SteppeReady",
+      "HomeClear",
+      "ExitPB"
+    ],
+    "outputs": [
+      "ReadyLamp"
+    ],
+    "counts": [
+      1,
+      1,
+      0
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T02_completed_reject.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T10",
+    "label": "before_stop",
+    "scan": 4905,
+    "state": "S3",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady",
+      "ClampFB"
+    ],
+    "outputs": [
+      "ClampCmd",
+      "InsertLathe",
+      "BusyLamp"
+    ],
+    "counts": [
+      1,
+      1,
+      0
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T10_before_stop.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T10",
+    "label": "first_output_after_stop",
+    "scan": 4906,
+    "state": "SF",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady",
+      "ClampFB",
+      "StopPB"
+    ],
+    "outputs": [
+      "Alarm"
+    ],
+    "counts": [
+      1,
+      1,
+      1
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T10_first_output_after_stop.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T10",
+    "label": "fault_retained",
+    "scan": 4907,
+    "state": "SF",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady",
+      "ClampFB"
+    ],
+    "outputs": [
+      "Alarm"
+    ],
+    "counts": [
+      1,
+      1,
+      1
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T10_fault_retained.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T12",
+    "label": "reset_denied_occupied",
+    "scan": 4913,
+    "state": "SF",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady",
+      "ResetPB"
+    ],
+    "outputs": [
+      "Alarm"
+    ],
+    "counts": [
+      1,
+      1,
+      2
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T12_reset_denied_occupied.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T12",
+    "label": "reset_accepted_clear",
+    "scan": 4915,
+    "state": "S0",
+    "inputs": [
+      "PermitOK",
+      "LatheReady",
+      "SteppeReady",
+      "HomeClear",
+      "ResetPB"
+    ],
+    "outputs": [
+      "ReadyLamp"
+    ],
+    "counts": [
+      1,
+      1,
+      2
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T12_reset_accepted_clear.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T12",
+    "label": "no_automatic_restart",
+    "scan": 4916,
+    "state": "S0",
+    "inputs": [
+      "PermitOK",
+      "LatheReady",
+      "SteppeReady",
+      "HomeClear"
+    ],
+    "outputs": [
+      "ReadyLamp"
+    ],
+    "counts": [
+      1,
+      1,
+      2
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T12_no_automatic_restart.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T03",
+    "label": "start_refused",
+    "scan": 4918,
+    "state": "S0",
+    "inputs": [
+      "PermitOK",
+      "SteppeReady",
+      "HomeClear",
+      "StartPB"
+    ],
+    "outputs": [],
+    "counts": [
+      1,
+      1,
+      2
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T03_start_refused.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T03",
+    "label": "availability_restored_no_restart",
+    "scan": 5612,
+    "state": "S0",
+    "inputs": [
+      "PermitOK",
+      "LatheReady",
+      "SteppeReady",
+      "HomeClear"
+    ],
+    "outputs": [
+      "ReadyLamp"
+    ],
+    "counts": [
+      1,
+      1,
+      2
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T03_availability_restored_no_restart.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T03",
+    "label": "fresh_start_accepted",
+    "scan": 5613,
+    "state": "S1",
+    "inputs": [
+      "PermitOK",
+      "LatheReady",
+      "SteppeReady",
+      "HomeClear",
+      "StartPB"
+    ],
+    "outputs": [
+      "FeedBase",
+      "BusyLamp"
+    ],
+    "counts": [
+      1,
+      1,
+      2
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T03_fresh_start_accepted.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "T04",
+    "label": "loading_watchdog_fault",
+    "scan": 6836,
+    "state": "SF",
+    "inputs": [
+      "PermitOK",
+      "LatheReady",
+      "SteppeReady"
+    ],
+    "outputs": [
+      "Alarm"
+    ],
+    "counts": [
+      1,
+      1,
+      3
+    ],
+    "paused": true,
+    "file": "04_Validation/screenshots/AI0_T04_loading_watchdog_fault.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "Counters",
+    "label": "GoodCount_CV",
+    "scan": 6836,
+    "file": "04_Validation/screenshots/AI0_Counters_GoodCount_CV.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  },
+  {
+    "id": "Counters",
+    "label": "RejectCount_AbortCount_CV",
+    "scan": 6836,
+    "file": "04_Validation/screenshots/AI0_Counters_RejectCount_AbortCount_CV.jpeg",
+    "image_note": "Lossless crop removes browser chrome only."
+  }
+]

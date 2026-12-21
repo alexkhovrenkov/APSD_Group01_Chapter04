@@ -1,0 +1,5580 @@
+{
+  "format": "ladderlab-project",
+  "version": 1,
+  "name": "AI0",
+  "scene": "trainer",
+  "scanTime": 10,
+  "tags": [
+    {
+      "name": "PermitOK",
+      "type": "BOOL",
+      "address": "%IX0.0",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "BasePresent",
+      "type": "BOOL",
+      "address": "%IX0.1",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "LatheReady",
+      "type": "BOOL",
+      "address": "%IX0.2",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "SteppeReady",
+      "type": "BOOL",
+      "address": "%IX0.3",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "ClampFB",
+      "type": "BOOL",
+      "address": "%IX0.4",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "LatheSeated",
+      "type": "BOOL",
+      "address": "%IX0.5",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "SteppeSeated",
+      "type": "BOOL",
+      "address": "%IX0.6",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "HomeClear",
+      "type": "BOOL",
+      "address": "%IX0.7",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "StartPB",
+      "type": "BOOL",
+      "address": "%IX1.0",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "StopPB",
+      "type": "BOOL",
+      "address": "%IX1.1",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "ResetPB",
+      "type": "BOOL",
+      "address": "%IX1.2",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "PassPB",
+      "type": "BOOL",
+      "address": "%IX1.3",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "FailPB",
+      "type": "BOOL",
+      "address": "%IX1.4",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "ExitPB",
+      "type": "BOOL",
+      "address": "%IX1.5",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "FeedBase",
+      "type": "BOOL",
+      "address": "%QX0.0",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "ClampCmd",
+      "type": "BOOL",
+      "address": "%QX0.1",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "InsertLathe",
+      "type": "BOOL",
+      "address": "%QX0.2",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "InsertSteppe",
+      "type": "BOOL",
+      "address": "%QX0.3",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "InspectCmd",
+      "type": "BOOL",
+      "address": "%QX0.4",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "GoodRoute",
+      "type": "BOOL",
+      "address": "%QX0.5",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "RejectRoute",
+      "type": "BOOL",
+      "address": "%QX0.6",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "Alarm",
+      "type": "BOOL",
+      "address": "%QX0.7",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "ReadyLamp",
+      "type": "BOOL",
+      "address": "%QX1.0",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "BusyLamp",
+      "type": "BOOL",
+      "address": "%QX1.1",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "FirstScan",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "StartEdge",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "ResetEdge",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "PassEdge",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "FailEdge",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "ExitEdge",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "LatheSeatEdge",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "SteppeSeatEdge",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "WatchLoad",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "WatchClamp",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "WatchLathe",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "WatchSteppe",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "WatchInspect",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "WatchRelease",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "WatchRoute",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "DwellLathe",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "DwellSteppe",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "RunPermission",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "ClearCell",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "ActiveCycle",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "ValidDecision",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "LatheSeen",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "SteppeSeen",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "ExitSeen",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "LatheDone",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "SteppeDone",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "FaultTimeout",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "LostBase",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "LostClamp",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "LostSeat",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "FaultFeedback",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "FaultEarlySeat",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "FaultEntry",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "FaultQuality",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "FaultRequest",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "AbortEvent",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "Ready",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "StartOK",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "TrS1S2",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "TrS2S3",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "TrS3S4",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "TrS4S5",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "InspectOK",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "PassEvent",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "FailEvent",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "TrS5S6",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "TrS6S7",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "ExitOK",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "CompleteGood",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "CompleteReject",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "ResetOK",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "ResetAccept",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "NextS0",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "NextS1",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "NextS2",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "NextS3",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "NextS4",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "NextS5",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "NextS6",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "NextS7",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "NextSF",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "S0",
+      "type": "BOOL",
+      "address": "",
+      "init": "TRUE",
+      "comment": ""
+    },
+    {
+      "name": "S1",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "S2",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "S3",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "S4",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "S5",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "S6",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "S7",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "SF",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "FaultLatched",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "OutPermit",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "GoodCount",
+      "type": "CTU",
+      "address": "",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "RejectCount",
+      "type": "CTU",
+      "address": "",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "AbortCount",
+      "type": "CTU",
+      "address": "",
+      "init": "",
+      "comment": ""
+    },
+    {
+      "name": "MemClear",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "ValidPass",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "ValidFail",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "PrevStart",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "PrevReset",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "PrevPass",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "PrevFail",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "PrevExit",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "PrevLatheSeat",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "PrevSteppeSeat",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    },
+    {
+      "name": "InitDone",
+      "type": "BOOL",
+      "address": "",
+      "init": "FALSE",
+      "comment": ""
+    }
+  ],
+  "pous": [
+    {
+      "id": "3cbf6c7e",
+      "name": "Main",
+      "lang": "LD",
+      "rungs": [
+        {
+          "id": "88247fc4",
+          "comment": "N01 FirstScan = ¬InitDone",
+          "body": {
+            "t": "S",
+            "id": "12b21098",
+            "items": [
+              {
+                "t": "E",
+                "id": "8f52c1e4",
+                "kind": "NC",
+                "tag": "InitDone",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "a8da56ef",
+                "kind": "COIL",
+                "tag": "FirstScan",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "223151cb",
+          "comment": "N02 StartEdge = StartPB ∧ ¬PrevStart ∧ InitDone",
+          "body": {
+            "t": "S",
+            "id": "1328ac4a",
+            "items": [
+              {
+                "t": "E",
+                "id": "4499a480",
+                "kind": "NO",
+                "tag": "StartPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "54858003",
+                "kind": "NC",
+                "tag": "PrevStart",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ba45d567",
+                "kind": "NO",
+                "tag": "InitDone",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "a3ee6b48",
+                "kind": "COIL",
+                "tag": "StartEdge",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "a27b7f9b",
+          "comment": "N03 ResetEdge = ResetPB ∧ ¬PrevReset ∧ InitDone",
+          "body": {
+            "t": "S",
+            "id": "c2401122",
+            "items": [
+              {
+                "t": "E",
+                "id": "e8b162b9",
+                "kind": "NO",
+                "tag": "ResetPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "47b2db45",
+                "kind": "NC",
+                "tag": "PrevReset",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "67b871d3",
+                "kind": "NO",
+                "tag": "InitDone",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "bb561cc7",
+                "kind": "COIL",
+                "tag": "ResetEdge",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "d70d5cca",
+          "comment": "N04 PassEdge = PassPB ∧ ¬PrevPass ∧ InitDone",
+          "body": {
+            "t": "S",
+            "id": "73fa38cc",
+            "items": [
+              {
+                "t": "E",
+                "id": "6a8b7518",
+                "kind": "NO",
+                "tag": "PassPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "eac98d12",
+                "kind": "NC",
+                "tag": "PrevPass",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "60cca15a",
+                "kind": "NO",
+                "tag": "InitDone",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "e1131ede",
+                "kind": "COIL",
+                "tag": "PassEdge",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "06126fa4",
+          "comment": "N05 FailEdge = FailPB ∧ ¬PrevFail ∧ InitDone",
+          "body": {
+            "t": "S",
+            "id": "261688d2",
+            "items": [
+              {
+                "t": "E",
+                "id": "8cb43049",
+                "kind": "NO",
+                "tag": "FailPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "7bda85e0",
+                "kind": "NC",
+                "tag": "PrevFail",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "1840e905",
+                "kind": "NO",
+                "tag": "InitDone",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "1bc86be8",
+                "kind": "COIL",
+                "tag": "FailEdge",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "9655493c",
+          "comment": "N06 ExitEdge = ExitPB ∧ ¬PrevExit ∧ InitDone",
+          "body": {
+            "t": "S",
+            "id": "d0c9cadd",
+            "items": [
+              {
+                "t": "E",
+                "id": "e1d72b12",
+                "kind": "NO",
+                "tag": "ExitPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "38e088a6",
+                "kind": "NC",
+                "tag": "PrevExit",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "24d05edb",
+                "kind": "NO",
+                "tag": "InitDone",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "91a94efe",
+                "kind": "COIL",
+                "tag": "ExitEdge",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "0bfcf116",
+          "comment": "N07 LatheSeatEdge = L ∧ ¬PrevLatheSeat ∧ InitDone",
+          "body": {
+            "t": "S",
+            "id": "8bac6673",
+            "items": [
+              {
+                "t": "E",
+                "id": "0536b4f5",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "42b19cdf",
+                "kind": "NC",
+                "tag": "PrevLatheSeat",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "257a2861",
+                "kind": "NO",
+                "tag": "InitDone",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "1a8501e2",
+                "kind": "COIL",
+                "tag": "LatheSeatEdge",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "30958e16",
+          "comment": "N08 SteppeSeatEdge = T ∧ ¬PrevSteppeSeat ∧ InitDone",
+          "body": {
+            "t": "S",
+            "id": "2b5f3af7",
+            "items": [
+              {
+                "t": "E",
+                "id": "731491c7",
+                "kind": "NO",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "bac411d6",
+                "kind": "NC",
+                "tag": "PrevSteppeSeat",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "55b73bba",
+                "kind": "NO",
+                "tag": "InitDone",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "10d42668",
+                "kind": "COIL",
+                "tag": "SteppeSeatEdge",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "5783fc43",
+          "comment": "N09 WatchLoad: PT=T#10s",
+          "body": {
+            "t": "S",
+            "id": "ea91eb8c",
+            "items": [
+              {
+                "t": "E",
+                "id": "d319d781",
+                "kind": "NO",
+                "tag": "S1",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "36a1e4e7",
+                "kind": "TON",
+                "tag": "WatchLoad",
+                "params": {
+                  "PT": "T#10s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "bc976e81",
+          "comment": "N10 WatchClamp: PT=T#5s",
+          "body": {
+            "t": "S",
+            "id": "0666d079",
+            "items": [
+              {
+                "t": "E",
+                "id": "19866e12",
+                "kind": "NO",
+                "tag": "S2",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "2c6d8280",
+                "kind": "TON",
+                "tag": "WatchClamp",
+                "params": {
+                  "PT": "T#5s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "5f9d13bb",
+          "comment": "N11 WatchLathe: PT=T#8s",
+          "body": {
+            "t": "S",
+            "id": "6a249107",
+            "items": [
+              {
+                "t": "E",
+                "id": "61e57ef3",
+                "kind": "NO",
+                "tag": "S3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "409f176e",
+                "kind": "TON",
+                "tag": "WatchLathe",
+                "params": {
+                  "PT": "T#8s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "f171e728",
+          "comment": "N12 WatchSteppe: PT=T#8s",
+          "body": {
+            "t": "S",
+            "id": "3af233ff",
+            "items": [
+              {
+                "t": "E",
+                "id": "3e99aa43",
+                "kind": "NO",
+                "tag": "S4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "578d9fc2",
+                "kind": "TON",
+                "tag": "WatchSteppe",
+                "params": {
+                  "PT": "T#8s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "ecc34b98",
+          "comment": "N13 WatchInspect: PT=T#15s",
+          "body": {
+            "t": "S",
+            "id": "d4a70c86",
+            "items": [
+              {
+                "t": "E",
+                "id": "13330166",
+                "kind": "NO",
+                "tag": "S5",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "054f780c",
+                "kind": "TON",
+                "tag": "WatchInspect",
+                "params": {
+                  "PT": "T#15s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "3548224a",
+          "comment": "N14 WatchRelease: PT=T#5s",
+          "body": {
+            "t": "S",
+            "id": "1b4b23a6",
+            "items": [
+              {
+                "t": "E",
+                "id": "89b3879e",
+                "kind": "NO",
+                "tag": "S6",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "14c667cc",
+                "kind": "TON",
+                "tag": "WatchRelease",
+                "params": {
+                  "PT": "T#5s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "52a456dd",
+          "comment": "N15 WatchRoute: PT=T#10s",
+          "body": {
+            "t": "S",
+            "id": "9ae9ff37",
+            "items": [
+              {
+                "t": "E",
+                "id": "9a8e158e",
+                "kind": "NO",
+                "tag": "S7",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "37c4a330",
+                "kind": "TON",
+                "tag": "WatchRoute",
+                "params": {
+                  "PT": "T#10s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "33ac1928",
+          "comment": "N16 DwellLathe: PT=T#2s",
+          "body": {
+            "t": "S",
+            "id": "4affd123",
+            "items": [
+              {
+                "t": "E",
+                "id": "7f022ffd",
+                "kind": "NO",
+                "tag": "S3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "e994ef3c",
+                "kind": "TON",
+                "tag": "DwellLathe",
+                "params": {
+                  "PT": "T#2s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "7f3861a5",
+          "comment": "N17 DwellSteppe: PT=T#2s",
+          "body": {
+            "t": "S",
+            "id": "bd0d9286",
+            "items": [
+              {
+                "t": "E",
+                "id": "187b7f8d",
+                "kind": "NO",
+                "tag": "S4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "e4d5f235",
+                "kind": "TON",
+                "tag": "DwellSteppe",
+                "params": {
+                  "PT": "T#2s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "00338ac8",
+          "comment": "N18 RunPermission = P ∧ ¬X ∧ ¬F",
+          "body": {
+            "t": "S",
+            "id": "ddb3251a",
+            "items": [
+              {
+                "t": "E",
+                "id": "9eb8dfc8",
+                "kind": "NO",
+                "tag": "PermitOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "a4e7c7df",
+                "kind": "NC",
+                "tag": "StopPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "2d083f54",
+                "kind": "NC",
+                "tag": "FaultLatched",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "c0370bb7",
+                "kind": "COIL",
+                "tag": "RunPermission",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "b0412191",
+          "comment": "N19 ClearCell = H ∧ ¬B ∧ ¬C ∧ ¬L ∧ ¬T",
+          "body": {
+            "t": "S",
+            "id": "75df82e7",
+            "items": [
+              {
+                "t": "E",
+                "id": "a6bd5408",
+                "kind": "NO",
+                "tag": "HomeClear",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "6e8fa617",
+                "kind": "NC",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "67711781",
+                "kind": "NC",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "1e01ba09",
+                "kind": "NC",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "8134603d",
+                "kind": "NC",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "8808c9bd",
+                "kind": "COIL",
+                "tag": "ClearCell",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "ae10afa2",
+          "comment": "N20 ActiveCycle = S1 ∨ S2 ∨ S3 ∨ S4 ∨ S5 ∨ S6 ∨ S7",
+          "body": {
+            "t": "S",
+            "id": "9eed1f17",
+            "items": [
+              {
+                "t": "P",
+                "id": "ef10b9a0",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "c6b722ad",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "724bdd80",
+                        "kind": "NO",
+                        "tag": "S1",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "cec8c269",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "22a334a3",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "ef4a41db",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "a1b5d35e",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "563aca38",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "992f62ce",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "2bde39ba",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "52ff5233",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "bbcd9234",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "003d5aed",
+                        "kind": "NO",
+                        "tag": "S6",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "652435ac",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "1b9c794e",
+                        "kind": "NO",
+                        "tag": "S7",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "38b24e40",
+                "kind": "COIL",
+                "tag": "ActiveCycle",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "d0a3b5d4",
+          "comment": "N21 ValidDecision = (ValidPass ∧ ¬ValidFail) ∨ (ValidFail ∧ ¬ValidPass)",
+          "body": {
+            "t": "S",
+            "id": "43823a38",
+            "items": [
+              {
+                "t": "P",
+                "id": "56c1c842",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "51fd7805",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "64429669",
+                        "kind": "NO",
+                        "tag": "ValidPass",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "8d02cd1e",
+                        "kind": "NC",
+                        "tag": "ValidFail",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "e96ad8a8",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "f399cbfb",
+                        "kind": "NO",
+                        "tag": "ValidFail",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "efd78732",
+                        "kind": "NC",
+                        "tag": "ValidPass",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "cdaf9ddf",
+                "kind": "COIL",
+                "tag": "ValidDecision",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "a57ad05c",
+          "comment": "N22 LatheSeen = S3 ∧ L ∧ (LatheSeatEdge ∨ LatheSeen)",
+          "body": {
+            "t": "S",
+            "id": "03b0494e",
+            "items": [
+              {
+                "t": "E",
+                "id": "21f84e27",
+                "kind": "NO",
+                "tag": "S3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "d5733188",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "ed8782c5",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "ea8ac190",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "18d3a818",
+                        "kind": "NO",
+                        "tag": "LatheSeatEdge",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "53d4667f",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "c44fdcff",
+                        "kind": "NO",
+                        "tag": "LatheSeen",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "267700ae",
+                "kind": "COIL",
+                "tag": "LatheSeen",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "00f1c316",
+          "comment": "N23 SteppeSeen = S4 ∧ T ∧ (SteppeSeatEdge ∨ SteppeSeen)",
+          "body": {
+            "t": "S",
+            "id": "28e2f2a6",
+            "items": [
+              {
+                "t": "E",
+                "id": "adcb132b",
+                "kind": "NO",
+                "tag": "S4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "51ab3539",
+                "kind": "NO",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "2ebd77be",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "4d039419",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "2c5f3b66",
+                        "kind": "NO",
+                        "tag": "SteppeSeatEdge",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "bd480067",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "86c8c635",
+                        "kind": "NO",
+                        "tag": "SteppeSeen",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "05191eb0",
+                "kind": "COIL",
+                "tag": "SteppeSeen",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "fb7fad95",
+          "comment": "N24 ExitSeen = S7 ∧ (ExitEdge ∨ ExitSeen)",
+          "body": {
+            "t": "S",
+            "id": "9bdb43d9",
+            "items": [
+              {
+                "t": "E",
+                "id": "8439c819",
+                "kind": "NO",
+                "tag": "S7",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "389c47b0",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "3caff840",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "694ea0dc",
+                        "kind": "NO",
+                        "tag": "ExitEdge",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "7e41231d",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "e122bcbc",
+                        "kind": "NO",
+                        "tag": "ExitSeen",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "646db50d",
+                "kind": "COIL",
+                "tag": "ExitSeen",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "8764bc66",
+          "comment": "N25 LatheDone = S3 ∧ LatheSeen ∧ L ∧ DwellLathe.Q",
+          "body": {
+            "t": "S",
+            "id": "93f2eaeb",
+            "items": [
+              {
+                "t": "E",
+                "id": "17820651",
+                "kind": "NO",
+                "tag": "S3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "c4e27f3b",
+                "kind": "NO",
+                "tag": "LatheSeen",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "3b8bf16a",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "a1c1f79a",
+                "kind": "NO",
+                "tag": "DwellLathe.Q",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "f9d83ca9",
+                "kind": "COIL",
+                "tag": "LatheDone",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "c7bff5fb",
+          "comment": "N26 SteppeDone = S4 ∧ SteppeSeen ∧ T ∧ DwellSteppe.Q",
+          "body": {
+            "t": "S",
+            "id": "38787fe0",
+            "items": [
+              {
+                "t": "E",
+                "id": "5efaed07",
+                "kind": "NO",
+                "tag": "S4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "e27fd56c",
+                "kind": "NO",
+                "tag": "SteppeSeen",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "b6f24cd4",
+                "kind": "NO",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "00345b47",
+                "kind": "NO",
+                "tag": "DwellSteppe.Q",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "34497998",
+                "kind": "COIL",
+                "tag": "SteppeDone",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2b458ac",
+          "comment": "N27 FaultTimeout (W)",
+          "body": {
+            "t": "S",
+            "id": "2b5d4cf1",
+            "items": [
+              {
+                "t": "P",
+                "id": "46040dc3",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "57022b65",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "6f7d4475",
+                        "kind": "NO",
+                        "tag": "S1",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "dc2311b4",
+                        "kind": "NO",
+                        "tag": "WatchLoad.Q",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "9d1d0a82",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "62312d27",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "b22c9e23",
+                        "kind": "NO",
+                        "tag": "WatchClamp.Q",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "143bad21",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "8b780479",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "a004e1cf",
+                        "kind": "NO",
+                        "tag": "WatchLathe.Q",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "0a13c88d",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "dd2f7607",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "fe07f7b0",
+                        "kind": "NO",
+                        "tag": "WatchSteppe.Q",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "310b8bc4",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "9568a2e7",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "08e37246",
+                        "kind": "NO",
+                        "tag": "WatchInspect.Q",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "91513e1f",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "0a1107f5",
+                        "kind": "NO",
+                        "tag": "S6",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "d666fa5f",
+                        "kind": "NO",
+                        "tag": "WatchRelease.Q",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "deb9835d",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "6dea66e8",
+                        "kind": "NO",
+                        "tag": "S7",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "0292eeab",
+                        "kind": "NO",
+                        "tag": "WatchRoute.Q",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "a01bb6b5",
+                "kind": "COIL",
+                "tag": "FaultTimeout",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "a5a26a37",
+          "comment": "N28 LostBase = (S2 ∨ S3 ∨ S4 ∨ S5) ∧ ¬B",
+          "body": {
+            "t": "S",
+            "id": "cdbf357e",
+            "items": [
+              {
+                "t": "P",
+                "id": "d70f213e",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "1147efcb",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "3dc512e2",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "e462d4db",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "26658449",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "65453f95",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "06e20d1c",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "d0df26dd",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "6b92ced1",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "70567375",
+                "kind": "NC",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "3f8771be",
+                "kind": "COIL",
+                "tag": "LostBase",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "13bee03e",
+          "comment": "N29 LostClamp = (S3 ∨ S4 ∨ S5) ∧ ¬C",
+          "body": {
+            "t": "S",
+            "id": "f540ccb7",
+            "items": [
+              {
+                "t": "P",
+                "id": "d56da1b0",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "acccb6a2",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "7ffed3c8",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "f69461ba",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "788f26e7",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "99513e85",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ba009c23",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "c48b545e",
+                "kind": "NC",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "312befb1",
+                "kind": "COIL",
+                "tag": "LostClamp",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "4f05cc66",
+          "comment": "N30 LostSeat = ((S4 ∨ S5) ∧ ¬L) ∨ (S5 ∧ ¬T)",
+          "body": {
+            "t": "S",
+            "id": "a14bb8b4",
+            "items": [
+              {
+                "t": "P",
+                "id": "3457caf7",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "2ab775f8",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "992f1442",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "9b90605d",
+                        "kind": "NC",
+                        "tag": "LatheSeated",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "dcf91245",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "e05675b9",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "c43a84c1",
+                        "kind": "NC",
+                        "tag": "LatheSeated",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "1f140862",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "b5971bfc",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "c0513897",
+                        "kind": "NC",
+                        "tag": "SteppeSeated",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "36bf4c23",
+                "kind": "COIL",
+                "tag": "LostSeat",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "a9c9a016",
+          "comment": "N31 FaultFeedback (J) = LostBase ∨ LostClamp ∨ LostSeat",
+          "body": {
+            "t": "S",
+            "id": "a5fe382f",
+            "items": [
+              {
+                "t": "P",
+                "id": "94a81562",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "8d7239bc",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "4d205601",
+                        "kind": "NO",
+                        "tag": "LostBase",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "28d81d10",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "6c1f782e",
+                        "kind": "NO",
+                        "tag": "LostClamp",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "6de79562",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "c5edc8eb",
+                        "kind": "NO",
+                        "tag": "LostSeat",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "016da5e6",
+                "kind": "COIL",
+                "tag": "FaultFeedback",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "382bf580",
+          "comment": "N32 FaultEarlySeat (K) = ((S1 ∨ S2) ∧ L) ∨ ((S1 ∨ S2 ∨ S3) ∧ T)",
+          "body": {
+            "t": "S",
+            "id": "5eeeef6d",
+            "items": [
+              {
+                "t": "P",
+                "id": "97736d28",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "a5d221c0",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "0991bce0",
+                        "kind": "NO",
+                        "tag": "S1",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "e3ec8fc4",
+                        "kind": "NO",
+                        "tag": "LatheSeated",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "4c35fae5",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "a6f554f3",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "02abaef3",
+                        "kind": "NO",
+                        "tag": "LatheSeated",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "60020fd4",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "a6542e96",
+                        "kind": "NO",
+                        "tag": "S1",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "241f4743",
+                        "kind": "NO",
+                        "tag": "SteppeSeated",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "2ecf4426",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "e1f66659",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "898bcdf5",
+                        "kind": "NO",
+                        "tag": "SteppeSeated",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "12c8032c",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "fa050c66",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "c2825cf1",
+                        "kind": "NO",
+                        "tag": "SteppeSeated",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "a1373816",
+                "kind": "COIL",
+                "tag": "FaultEarlySeat",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "1d08b81b",
+          "comment": "N33 FaultEntry (I) = (S2 ∧ B ∧ C ∧ (¬U ∨ L)) ∨ (LatheDone ∧ (¬V ∨ T))",
+          "body": {
+            "t": "S",
+            "id": "f16f62ce",
+            "items": [
+              {
+                "t": "P",
+                "id": "b1ea2274",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "db4a5583",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "4f2f6f20",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "aaa52c1a",
+                        "kind": "NO",
+                        "tag": "BasePresent",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "7e23973e",
+                        "kind": "NO",
+                        "tag": "ClampFB",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "b87ff112",
+                        "kind": "NC",
+                        "tag": "LatheReady",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "989b1785",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "d4bd1597",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "bc148b5f",
+                        "kind": "NO",
+                        "tag": "BasePresent",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "2ef8ea2c",
+                        "kind": "NO",
+                        "tag": "ClampFB",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "d8ad5c30",
+                        "kind": "NO",
+                        "tag": "LatheSeated",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "7c05b3af",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "13f807df",
+                        "kind": "NO",
+                        "tag": "LatheDone",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "09c3245f",
+                        "kind": "NC",
+                        "tag": "SteppeReady",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "0adfb384",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "c8007f53",
+                        "kind": "NO",
+                        "tag": "LatheDone",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "94f35ab3",
+                        "kind": "NO",
+                        "tag": "SteppeSeated",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "b657efcf",
+                "kind": "COIL",
+                "tag": "FaultEntry",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "c28be323",
+          "comment": "N34 FaultQuality (Q) = (S5 ∧ PassPB ∧ FailPB) ∨ (ValidPass ∧ ValidFail)",
+          "body": {
+            "t": "S",
+            "id": "1c0d8aa2",
+            "items": [
+              {
+                "t": "P",
+                "id": "10d0fe06",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "07964aeb",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "0182c5f4",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "427f721c",
+                        "kind": "NO",
+                        "tag": "PassPB",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "4e50a8c2",
+                        "kind": "NO",
+                        "tag": "FailPB",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "27887f1e",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "49ab9cab",
+                        "kind": "NO",
+                        "tag": "ValidPass",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "2fa7b984",
+                        "kind": "NO",
+                        "tag": "ValidFail",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "b8716c0d",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "5e404e13",
+                        "kind": "NO",
+                        "tag": "S6",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "e0f36b34",
+                        "kind": "NC",
+                        "tag": "ValidDecision",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "fcbe41c0",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ae82b954",
+                        "kind": "NO",
+                        "tag": "S7",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "d2aca7ab",
+                        "kind": "NC",
+                        "tag": "ValidDecision",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "c3b24040",
+                "kind": "COIL",
+                "tag": "FaultQuality",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "43c90ac0",
+          "comment": "N35 FaultRequest = A ∧ (X ∨ ¬P ∨ W ∨ J ∨ K ∨ I ∨ Q)",
+          "body": {
+            "t": "S",
+            "id": "2ac2ac1d",
+            "items": [
+              {
+                "t": "E",
+                "id": "fcb28480",
+                "kind": "NO",
+                "tag": "ActiveCycle",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "80404f39",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "9f35c8ff",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "7b7f87b6",
+                        "kind": "NO",
+                        "tag": "StopPB",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "7ef4d9ff",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "8d806a57",
+                        "kind": "NC",
+                        "tag": "PermitOK",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "67671897",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "bc4a84f4",
+                        "kind": "NO",
+                        "tag": "FaultTimeout",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "aa2350e5",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "77c8635b",
+                        "kind": "NO",
+                        "tag": "FaultFeedback",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "8987e80a",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "99893305",
+                        "kind": "NO",
+                        "tag": "FaultEarlySeat",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "680f0535",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "214625d2",
+                        "kind": "NO",
+                        "tag": "FaultEntry",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "2fa5e0e7",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "cdff4d3c",
+                        "kind": "NO",
+                        "tag": "FaultQuality",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "9edfc3e8",
+                "kind": "COIL",
+                "tag": "FaultRequest",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "9dbcd798",
+          "comment": "N36 AbortEvent = A ∧ FR",
+          "body": {
+            "t": "S",
+            "id": "b515422d",
+            "items": [
+              {
+                "t": "E",
+                "id": "7c2e0dcb",
+                "kind": "NO",
+                "tag": "ActiveCycle",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "afb57746",
+                "kind": "NO",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "0548a87b",
+                "kind": "COIL",
+                "tag": "AbortEvent",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "9dede226",
+          "comment": "N37 Ready = S0 ∧ RunPermission ∧ ClearCell ∧ U ∧ V",
+          "body": {
+            "t": "S",
+            "id": "bacb171e",
+            "items": [
+              {
+                "t": "E",
+                "id": "b2712471",
+                "kind": "NO",
+                "tag": "S0",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "5021ad23",
+                "kind": "NO",
+                "tag": "RunPermission",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "77bd120a",
+                "kind": "NO",
+                "tag": "ClearCell",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ae2b26b4",
+                "kind": "NO",
+                "tag": "LatheReady",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ce9f1558",
+                "kind": "NO",
+                "tag": "SteppeReady",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "15f079ba",
+                "kind": "COIL",
+                "tag": "Ready",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "ece6be21",
+          "comment": "N38 StartOK = Ready ∧ StartPB↑",
+          "body": {
+            "t": "S",
+            "id": "9b2e0c81",
+            "items": [
+              {
+                "t": "E",
+                "id": "19702386",
+                "kind": "NO",
+                "tag": "Ready",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "7b4ff44a",
+                "kind": "NO",
+                "tag": "StartEdge",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "2e9e5786",
+                "kind": "COIL",
+                "tag": "StartOK",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "31a9e306",
+          "comment": "N39 TrS1S2 = S1 ∧ B ∧ ¬FR",
+          "body": {
+            "t": "S",
+            "id": "3014e55e",
+            "items": [
+              {
+                "t": "E",
+                "id": "e3131776",
+                "kind": "NO",
+                "tag": "S1",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "f2898683",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "5c6f1373",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "3a152c65",
+                "kind": "COIL",
+                "tag": "TrS1S2",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "028fa970",
+          "comment": "N40 TrS2S3 = S2 ∧ C ∧ B ∧ U ∧ ¬L ∧ ¬FR",
+          "body": {
+            "t": "S",
+            "id": "8d238402",
+            "items": [
+              {
+                "t": "E",
+                "id": "cea04d2e",
+                "kind": "NO",
+                "tag": "S2",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "6f99f57c",
+                "kind": "NO",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "5e146a3c",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "c423b9b6",
+                "kind": "NO",
+                "tag": "LatheReady",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "6cf9566a",
+                "kind": "NC",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "801b938e",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "f87cb728",
+                "kind": "COIL",
+                "tag": "TrS2S3",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "58fc4860",
+          "comment": "N41 TrS3S4 = LatheDone ∧ V ∧ ¬T ∧ ¬FR",
+          "body": {
+            "t": "S",
+            "id": "8a388d78",
+            "items": [
+              {
+                "t": "E",
+                "id": "5f8ef751",
+                "kind": "NO",
+                "tag": "LatheDone",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "a015fc00",
+                "kind": "NO",
+                "tag": "SteppeReady",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "8b4b7288",
+                "kind": "NC",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "599ab7f3",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "58cb02bc",
+                "kind": "COIL",
+                "tag": "TrS3S4",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "7a0aef60",
+          "comment": "N42 TrS4S5 = SteppeDone ∧ ¬FR",
+          "body": {
+            "t": "S",
+            "id": "b6138d8e",
+            "items": [
+              {
+                "t": "E",
+                "id": "ad843dc2",
+                "kind": "NO",
+                "tag": "SteppeDone",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "7605883c",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "607ecf03",
+                "kind": "COIL",
+                "tag": "TrS4S5",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "3a2b93d8",
+          "comment": "N43 InspectOK = S5 ∧ RunPermission ∧ B ∧ C ∧ L ∧ T ∧ ¬FR",
+          "body": {
+            "t": "S",
+            "id": "96bf0f5e",
+            "items": [
+              {
+                "t": "E",
+                "id": "c23df284",
+                "kind": "NO",
+                "tag": "S5",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "24b9c026",
+                "kind": "NO",
+                "tag": "RunPermission",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "baeac35e",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "9f921bca",
+                "kind": "NO",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "e8859362",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "8cb36faf",
+                "kind": "NO",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "13d19e23",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "7205862e",
+                "kind": "COIL",
+                "tag": "InspectOK",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "2519f0c5",
+          "comment": "N44 PassEvent = InspectOK ∧ PassPB↑ ∧ ¬FailPB",
+          "body": {
+            "t": "S",
+            "id": "9b67ba54",
+            "items": [
+              {
+                "t": "E",
+                "id": "685a80fe",
+                "kind": "NO",
+                "tag": "InspectOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "d5815be1",
+                "kind": "NO",
+                "tag": "PassEdge",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "dd991de9",
+                "kind": "NC",
+                "tag": "FailPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "170e81a8",
+                "kind": "COIL",
+                "tag": "PassEvent",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "fd681980",
+          "comment": "N45 FailEvent = InspectOK ∧ FailPB↑ ∧ ¬PassPB",
+          "body": {
+            "t": "S",
+            "id": "d62b788a",
+            "items": [
+              {
+                "t": "E",
+                "id": "6123c35b",
+                "kind": "NO",
+                "tag": "InspectOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "59cdfea4",
+                "kind": "NO",
+                "tag": "FailEdge",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "1c81e7c4",
+                "kind": "NC",
+                "tag": "PassPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "4a9c7984",
+                "kind": "COIL",
+                "tag": "FailEvent",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "e9c2e72b",
+          "comment": "N46 TrS5S6 = PassEvent ∨ FailEvent",
+          "body": {
+            "t": "S",
+            "id": "7ab3094f",
+            "items": [
+              {
+                "t": "P",
+                "id": "6a472b18",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "f4e89994",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "95c56f5e",
+                        "kind": "NO",
+                        "tag": "PassEvent",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "17ff913b",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "92a7d73d",
+                        "kind": "NO",
+                        "tag": "FailEvent",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "1bdbd7da",
+                "kind": "COIL",
+                "tag": "TrS5S6",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "3eaba5a2",
+          "comment": "N47 TrS6S7 = S6 ∧ ¬C ∧ ValidDecision ∧ ¬FR",
+          "body": {
+            "t": "S",
+            "id": "a1ed6a8f",
+            "items": [
+              {
+                "t": "E",
+                "id": "adc60f84",
+                "kind": "NO",
+                "tag": "S6",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "8783968a",
+                "kind": "NC",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "c6455e70",
+                "kind": "NO",
+                "tag": "ValidDecision",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "b92b7c08",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ef8f1722",
+                "kind": "COIL",
+                "tag": "TrS6S7",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "711965e6",
+          "comment": "N48 ExitOK (E) = S7 ∧ RunPermission ∧ ¬FR ∧ (ExitSeen ∨ ExitPB↑) ∧ ClearCell",
+          "body": {
+            "t": "S",
+            "id": "7cbba59b",
+            "items": [
+              {
+                "t": "E",
+                "id": "425a0bff",
+                "kind": "NO",
+                "tag": "S7",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "11d2b45a",
+                "kind": "NO",
+                "tag": "RunPermission",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "503114fa",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "4bd8bfb6",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "05b4f728",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "0e5a55ac",
+                        "kind": "NO",
+                        "tag": "ExitSeen",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "39256c1e",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "443a3cff",
+                        "kind": "NO",
+                        "tag": "ExitEdge",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "4bcae065",
+                "kind": "NO",
+                "tag": "ClearCell",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "b9739c44",
+                "kind": "COIL",
+                "tag": "ExitOK",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "83327ffb",
+          "comment": "N49 CompleteGood = E ∧ ValidPass ∧ ¬ValidFail",
+          "body": {
+            "t": "S",
+            "id": "c8c479ad",
+            "items": [
+              {
+                "t": "E",
+                "id": "39d50d62",
+                "kind": "NO",
+                "tag": "ExitOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "18b13d56",
+                "kind": "NO",
+                "tag": "ValidPass",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "191506d6",
+                "kind": "NC",
+                "tag": "ValidFail",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "c8edbb95",
+                "kind": "COIL",
+                "tag": "CompleteGood",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "c1458b08",
+          "comment": "N50 CompleteReject = E ∧ ValidFail ∧ ¬ValidPass",
+          "body": {
+            "t": "S",
+            "id": "7636886b",
+            "items": [
+              {
+                "t": "E",
+                "id": "bc21a644",
+                "kind": "NO",
+                "tag": "ExitOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "3bb9d99d",
+                "kind": "NO",
+                "tag": "ValidFail",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "38e43079",
+                "kind": "NC",
+                "tag": "ValidPass",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "c90ec216",
+                "kind": "COIL",
+                "tag": "CompleteReject",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "966116bf",
+          "comment": "N51 ResetOK = P ∧ ¬X ∧ ClearCell ∧ ¬StartPB ∧ ¬PassPB ∧ ¬FailPB ∧ ¬ExitPB",
+          "body": {
+            "t": "S",
+            "id": "c40ec60a",
+            "items": [
+              {
+                "t": "E",
+                "id": "005422f1",
+                "kind": "NO",
+                "tag": "PermitOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "84cc20f2",
+                "kind": "NC",
+                "tag": "StopPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "385aea59",
+                "kind": "NO",
+                "tag": "ClearCell",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "009c4951",
+                "kind": "NC",
+                "tag": "StartPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "d38b9970",
+                "kind": "NC",
+                "tag": "PassPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "777816ab",
+                "kind": "NC",
+                "tag": "FailPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "e0284273",
+                "kind": "NC",
+                "tag": "ExitPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ec791b13",
+                "kind": "COIL",
+                "tag": "ResetOK",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "9e32da42",
+          "comment": "N52 ResetAccept = SF ∧ ResetOK ∧ ResetPB↑",
+          "body": {
+            "t": "S",
+            "id": "5dc6ce6b",
+            "items": [
+              {
+                "t": "E",
+                "id": "6693868e",
+                "kind": "NO",
+                "tag": "SF",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "c69fbeb2",
+                "kind": "NO",
+                "tag": "ResetOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "5c3975d3",
+                "kind": "NO",
+                "tag": "ResetEdge",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "42b8656b",
+                "kind": "COIL",
+                "tag": "ResetAccept",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "b7b7bb70",
+          "comment": "N53 NextS0",
+          "body": {
+            "t": "S",
+            "id": "42305519",
+            "items": [
+              {
+                "t": "P",
+                "id": "10eef4ec",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "11f4fb2b",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "3896f71f",
+                        "kind": "NO",
+                        "tag": "CompleteGood",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "3c364a45",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ccba5f4e",
+                        "kind": "NO",
+                        "tag": "CompleteReject",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "56d74b4e",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "cb5965db",
+                        "kind": "NO",
+                        "tag": "ResetAccept",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "cc930a75",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "eee6e999",
+                        "kind": "NO",
+                        "tag": "FirstScan",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "ccfbf8ed",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "2507adbc",
+                        "kind": "NO",
+                        "tag": "S0",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "21307596",
+                        "kind": "NC",
+                        "tag": "StartOK",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "e36436d6",
+                "kind": "COIL",
+                "tag": "NextS0",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "3ae166ed",
+          "comment": "N54 NextS1 = StartOK ∨ (S1 ∧ ¬TrS1S2 ∧ ¬FR)",
+          "body": {
+            "t": "S",
+            "id": "114a5574",
+            "items": [
+              {
+                "t": "P",
+                "id": "cd931f31",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "effb3a7d",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "70dfbe2a",
+                        "kind": "NO",
+                        "tag": "StartOK",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "2dbb64f9",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "c537a93d",
+                        "kind": "NO",
+                        "tag": "S1",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "69acb961",
+                        "kind": "NC",
+                        "tag": "TrS1S2",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "23a92464",
+                        "kind": "NC",
+                        "tag": "FaultRequest",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "fa976ef6",
+                "kind": "COIL",
+                "tag": "NextS1",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "91306308",
+          "comment": "N55 NextS2 = TrS1S2 ∨ (S2 ∧ ¬TrS2S3 ∧ ¬FR)",
+          "body": {
+            "t": "S",
+            "id": "0834f44f",
+            "items": [
+              {
+                "t": "P",
+                "id": "d1e37281",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "58e7d15e",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "e2fd6c51",
+                        "kind": "NO",
+                        "tag": "TrS1S2",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "b9d9d876",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "90492834",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "c6cd1d4f",
+                        "kind": "NC",
+                        "tag": "TrS2S3",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "038f3269",
+                        "kind": "NC",
+                        "tag": "FaultRequest",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "d761789d",
+                "kind": "COIL",
+                "tag": "NextS2",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "bc254c0b",
+          "comment": "N56 NextS3 = TrS2S3 ∨ (S3 ∧ ¬TrS3S4 ∧ ¬FR)",
+          "body": {
+            "t": "S",
+            "id": "1649f30c",
+            "items": [
+              {
+                "t": "P",
+                "id": "62c66f4b",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "f2d4849d",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "3cfb589d",
+                        "kind": "NO",
+                        "tag": "TrS2S3",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "59f35e4e",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "79484ee7",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "3d609253",
+                        "kind": "NC",
+                        "tag": "TrS3S4",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "4c9868aa",
+                        "kind": "NC",
+                        "tag": "FaultRequest",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "784d4d3d",
+                "kind": "COIL",
+                "tag": "NextS3",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "f0907d09",
+          "comment": "N57 NextS4 = TrS3S4 ∨ (S4 ∧ ¬TrS4S5 ∧ ¬FR)",
+          "body": {
+            "t": "S",
+            "id": "fad00f81",
+            "items": [
+              {
+                "t": "P",
+                "id": "52b69c49",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "299e0293",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "3e7c9cc2",
+                        "kind": "NO",
+                        "tag": "TrS3S4",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "01e66b2f",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "a28d66ac",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "6a4f134c",
+                        "kind": "NC",
+                        "tag": "TrS4S5",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "5f39a2e5",
+                        "kind": "NC",
+                        "tag": "FaultRequest",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "474adbdb",
+                "kind": "COIL",
+                "tag": "NextS4",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "bd265e1d",
+          "comment": "N58 NextS5 = TrS4S5 ∨ (S5 ∧ ¬TrS5S6 ∧ ¬FR)",
+          "body": {
+            "t": "S",
+            "id": "9be6d628",
+            "items": [
+              {
+                "t": "P",
+                "id": "e606cb17",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "d3757271",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "2f7d4819",
+                        "kind": "NO",
+                        "tag": "TrS4S5",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "f664c0af",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "4f4236da",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "417cd23d",
+                        "kind": "NC",
+                        "tag": "TrS5S6",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "09583945",
+                        "kind": "NC",
+                        "tag": "FaultRequest",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "7d8ef4e3",
+                "kind": "COIL",
+                "tag": "NextS5",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "7a887044",
+          "comment": "N59 NextS6 = TrS5S6 ∨ (S6 ∧ ¬TrS6S7 ∧ ¬FR)",
+          "body": {
+            "t": "S",
+            "id": "4e169e03",
+            "items": [
+              {
+                "t": "P",
+                "id": "9f48f32e",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "65dc312e",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "5909104a",
+                        "kind": "NO",
+                        "tag": "TrS5S6",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "e53e73b5",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "1ba2ce06",
+                        "kind": "NO",
+                        "tag": "S6",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "2f0f0a59",
+                        "kind": "NC",
+                        "tag": "TrS6S7",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "9b9be4a0",
+                        "kind": "NC",
+                        "tag": "FaultRequest",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "7d8c0e3a",
+                "kind": "COIL",
+                "tag": "NextS6",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "5fd76796",
+          "comment": "N60 NextS7 = TrS6S7 ∨ (S7 ∧ ¬CompleteGood ∧ ¬CompleteReject ∧ ¬FR)",
+          "body": {
+            "t": "S",
+            "id": "7bbeee18",
+            "items": [
+              {
+                "t": "P",
+                "id": "86232517",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "460277c0",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "e50b9a25",
+                        "kind": "NO",
+                        "tag": "TrS6S7",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "887397bf",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "a31dcbac",
+                        "kind": "NO",
+                        "tag": "S7",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "48c670f7",
+                        "kind": "NC",
+                        "tag": "CompleteGood",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "5e18ec72",
+                        "kind": "NC",
+                        "tag": "CompleteReject",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "6ae93558",
+                        "kind": "NC",
+                        "tag": "FaultRequest",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "01188bef",
+                "kind": "COIL",
+                "tag": "NextS7",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "131a9330",
+          "comment": "N61 NextSF = AbortEvent ∨ (SF ∧ ¬ResetAccept)",
+          "body": {
+            "t": "S",
+            "id": "053509a4",
+            "items": [
+              {
+                "t": "P",
+                "id": "03317e9a",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "3394c9d7",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "30dd8f20",
+                        "kind": "NO",
+                        "tag": "AbortEvent",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "6ab7e404",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "5a2a4cbd",
+                        "kind": "NO",
+                        "tag": "SF",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "ecfe20e4",
+                        "kind": "NC",
+                        "tag": "ResetAccept",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "8b770995",
+                "kind": "COIL",
+                "tag": "NextSF",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "98d4170b",
+          "comment": "N62 S0",
+          "body": {
+            "t": "S",
+            "id": "1b0bd5d0",
+            "items": [
+              {
+                "t": "E",
+                "id": "067bd00f",
+                "kind": "NO",
+                "tag": "NextS0",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "53e9d64d",
+                "kind": "COIL",
+                "tag": "S0",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "de756ab2",
+          "comment": "N63 S1",
+          "body": {
+            "t": "S",
+            "id": "428c23c6",
+            "items": [
+              {
+                "t": "E",
+                "id": "14dce93a",
+                "kind": "NO",
+                "tag": "NextS1",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "399dc5cb",
+                "kind": "COIL",
+                "tag": "S1",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "a2c82c6b",
+          "comment": "N64 S2",
+          "body": {
+            "t": "S",
+            "id": "c84451a8",
+            "items": [
+              {
+                "t": "E",
+                "id": "16fb52e8",
+                "kind": "NO",
+                "tag": "NextS2",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "47c6c2e5",
+                "kind": "COIL",
+                "tag": "S2",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "8c31a058",
+          "comment": "N65 S3",
+          "body": {
+            "t": "S",
+            "id": "c78ec69e",
+            "items": [
+              {
+                "t": "E",
+                "id": "b44e581f",
+                "kind": "NO",
+                "tag": "NextS3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "d62ef57a",
+                "kind": "COIL",
+                "tag": "S3",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "4eb72551",
+          "comment": "N66 S4",
+          "body": {
+            "t": "S",
+            "id": "e0cd3709",
+            "items": [
+              {
+                "t": "E",
+                "id": "ca58829e",
+                "kind": "NO",
+                "tag": "NextS4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "b7179047",
+                "kind": "COIL",
+                "tag": "S4",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "5e9c8b4e",
+          "comment": "N67 S5",
+          "body": {
+            "t": "S",
+            "id": "94505548",
+            "items": [
+              {
+                "t": "E",
+                "id": "aa325d94",
+                "kind": "NO",
+                "tag": "NextS5",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "4ffe657a",
+                "kind": "COIL",
+                "tag": "S5",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "902229b3",
+          "comment": "N68 S6",
+          "body": {
+            "t": "S",
+            "id": "b77a4021",
+            "items": [
+              {
+                "t": "E",
+                "id": "cb3a846e",
+                "kind": "NO",
+                "tag": "NextS6",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "73883c1f",
+                "kind": "COIL",
+                "tag": "S6",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "4047904e",
+          "comment": "N69 S7",
+          "body": {
+            "t": "S",
+            "id": "623f3890",
+            "items": [
+              {
+                "t": "E",
+                "id": "82443129",
+                "kind": "NO",
+                "tag": "NextS7",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "d0024c8e",
+                "kind": "COIL",
+                "tag": "S7",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "675332c4",
+          "comment": "N70 SF",
+          "body": {
+            "t": "S",
+            "id": "793c983f",
+            "items": [
+              {
+                "t": "E",
+                "id": "f230f9d5",
+                "kind": "NO",
+                "tag": "NextSF",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "490eeb96",
+                "kind": "COIL",
+                "tag": "SF",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "59ff825a",
+          "comment": "N71 FaultLatched = (AbortEvent ∨ FaultLatched) ∧ ¬ResetAccept",
+          "body": {
+            "t": "S",
+            "id": "aa1331b7",
+            "items": [
+              {
+                "t": "P",
+                "id": "b51837e5",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "cbef9f08",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "6b6ce6a3",
+                        "kind": "NO",
+                        "tag": "AbortEvent",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "eab69023",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "9b28d68b",
+                        "kind": "NO",
+                        "tag": "FaultLatched",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "4dc36c71",
+                "kind": "NC",
+                "tag": "ResetAccept",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "200f4936",
+                "kind": "COIL",
+                "tag": "FaultLatched",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "80e8a556",
+          "comment": "N72 OutPermit (G) = P ∧ ¬X ∧ ¬F ∧ ¬FR",
+          "body": {
+            "t": "S",
+            "id": "57f0bc18",
+            "items": [
+              {
+                "t": "E",
+                "id": "caf39c84",
+                "kind": "NO",
+                "tag": "PermitOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "1680b6c1",
+                "kind": "NC",
+                "tag": "StopPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "741724fb",
+                "kind": "NC",
+                "tag": "FaultLatched",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "a4e6938f",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "c9c70f14",
+                "kind": "COIL",
+                "tag": "OutPermit",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "0d6b3799",
+          "comment": "N73 FeedBase = G ∧ S1 ∧ ¬B",
+          "body": {
+            "t": "S",
+            "id": "bfa66253",
+            "items": [
+              {
+                "t": "E",
+                "id": "84054965",
+                "kind": "NO",
+                "tag": "OutPermit",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "5041d678",
+                "kind": "NO",
+                "tag": "S1",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "c124f1b7",
+                "kind": "NC",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "dc4d6ff4",
+                "kind": "COIL",
+                "tag": "FeedBase",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "bdd331fe",
+          "comment": "N74 ClampCmd = G ∧ (S2 ∨ S3 ∨ S4 ∨ S5) ∧ B",
+          "body": {
+            "t": "S",
+            "id": "8c23ee92",
+            "items": [
+              {
+                "t": "E",
+                "id": "193b9e6f",
+                "kind": "NO",
+                "tag": "OutPermit",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "4b432da7",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "c516a890",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "d33a493e",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "87d59808",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "32656f5d",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "e4f4d376",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "568585a0",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "57eeaffb",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "a6fadee6",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "6e25fe52",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "af5675ca",
+                "kind": "COIL",
+                "tag": "ClampCmd",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "ef2de33c",
+          "comment": "N75 InsertLathe = G ∧ S3 ∧ B ∧ C",
+          "body": {
+            "t": "S",
+            "id": "f3be42df",
+            "items": [
+              {
+                "t": "E",
+                "id": "7b670023",
+                "kind": "NO",
+                "tag": "OutPermit",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "3209873a",
+                "kind": "NO",
+                "tag": "S3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "2a9beb51",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "a8272bd0",
+                "kind": "NO",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "cf44ed46",
+                "kind": "COIL",
+                "tag": "InsertLathe",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "d7c8c445",
+          "comment": "N76 InsertSteppe = G ∧ S4 ∧ B ∧ C ∧ L",
+          "body": {
+            "t": "S",
+            "id": "cf90d7cf",
+            "items": [
+              {
+                "t": "E",
+                "id": "68fb4ee8",
+                "kind": "NO",
+                "tag": "OutPermit",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "2272fe6d",
+                "kind": "NO",
+                "tag": "S4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "d5d0d1d9",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "f25bc655",
+                "kind": "NO",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "90fd7280",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "f52a71a8",
+                "kind": "COIL",
+                "tag": "InsertSteppe",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "a5b08983",
+          "comment": "N77 InspectCmd = G ∧ S5 ∧ B ∧ C ∧ L ∧ T",
+          "body": {
+            "t": "S",
+            "id": "6a0b9b9a",
+            "items": [
+              {
+                "t": "E",
+                "id": "e99e4265",
+                "kind": "NO",
+                "tag": "OutPermit",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "30eb812c",
+                "kind": "NO",
+                "tag": "S5",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "d9969700",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "96aed05d",
+                "kind": "NO",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "bb4f4710",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "d0b02b62",
+                "kind": "NO",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "c2b05bdd",
+                "kind": "COIL",
+                "tag": "InspectCmd",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "84db2b39",
+          "comment": "N78 GoodRoute = G ∧ S7 ∧ ¬C ∧ ValidPass ∧ ¬ValidFail",
+          "body": {
+            "t": "S",
+            "id": "cadd2b04",
+            "items": [
+              {
+                "t": "E",
+                "id": "3a93c17c",
+                "kind": "NO",
+                "tag": "OutPermit",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "3de86fac",
+                "kind": "NO",
+                "tag": "S7",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "00238b18",
+                "kind": "NC",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "04334af7",
+                "kind": "NO",
+                "tag": "ValidPass",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "29a8b842",
+                "kind": "NC",
+                "tag": "ValidFail",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "debc7a80",
+                "kind": "COIL",
+                "tag": "GoodRoute",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "77093c6f",
+          "comment": "N79 RejectRoute = G ∧ S7 ∧ ¬C ∧ ValidFail ∧ ¬ValidPass",
+          "body": {
+            "t": "S",
+            "id": "1e233e0e",
+            "items": [
+              {
+                "t": "E",
+                "id": "4c4c2136",
+                "kind": "NO",
+                "tag": "OutPermit",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "2803562c",
+                "kind": "NO",
+                "tag": "S7",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "1e273bbb",
+                "kind": "NC",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "55494154",
+                "kind": "NO",
+                "tag": "ValidFail",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "b5d20902",
+                "kind": "NC",
+                "tag": "ValidPass",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "6024a974",
+                "kind": "COIL",
+                "tag": "RejectRoute",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "9922fea8",
+          "comment": "N80 Alarm = F",
+          "body": {
+            "t": "S",
+            "id": "bb83475d",
+            "items": [
+              {
+                "t": "E",
+                "id": "1d62660f",
+                "kind": "NO",
+                "tag": "FaultLatched",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "e6f98722",
+                "kind": "COIL",
+                "tag": "Alarm",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "4398bf67",
+          "comment": "N81 ReadyLamp = G ∧ S0 ∧ ClearCell ∧ U ∧ V      (committed S0)",
+          "body": {
+            "t": "S",
+            "id": "a313647c",
+            "items": [
+              {
+                "t": "E",
+                "id": "52969f75",
+                "kind": "NO",
+                "tag": "OutPermit",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ed072e28",
+                "kind": "NO",
+                "tag": "S0",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "51637f4d",
+                "kind": "NO",
+                "tag": "ClearCell",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "de84c8c8",
+                "kind": "NO",
+                "tag": "LatheReady",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "c260b69e",
+                "kind": "NO",
+                "tag": "SteppeReady",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "3e32de6c",
+                "kind": "COIL",
+                "tag": "ReadyLamp",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "c9dd25fc",
+          "comment": "N82 BusyLamp = S1 ∨ S2 ∨ S3 ∨ S4 ∨ S5 ∨ S6 ∨ S7 (committed states)",
+          "body": {
+            "t": "S",
+            "id": "0e39e913",
+            "items": [
+              {
+                "t": "P",
+                "id": "f89f07c6",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "2b5adfbf",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "18227bfc",
+                        "kind": "NO",
+                        "tag": "S1",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "3e8f5049",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "c5a4f661",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "b46ffa6a",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "47eb1a17",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "40d07967",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ae60cdfb",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "d066918c",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "588dd682",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "ed56ba8a",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "3d07c485",
+                        "kind": "NO",
+                        "tag": "S6",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "3e400741",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "93c6e291",
+                        "kind": "NO",
+                        "tag": "S7",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "b45083f6",
+                "kind": "COIL",
+                "tag": "BusyLamp",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "0ff59a7e",
+          "comment": "N83 GoodCount: R=FirstScan, PV=9999",
+          "body": {
+            "t": "S",
+            "id": "6b99d430",
+            "items": [
+              {
+                "t": "E",
+                "id": "2ac9abb7",
+                "kind": "NO",
+                "tag": "CompleteGood",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "79b11752",
+                "kind": "CTU",
+                "tag": "GoodCount",
+                "params": {
+                  "R": "FirstScan",
+                  "PV": "9999"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "08539f54",
+          "comment": "N84 RejectCount: R=FirstScan, PV=9999",
+          "body": {
+            "t": "S",
+            "id": "3048e460",
+            "items": [
+              {
+                "t": "E",
+                "id": "e91990a9",
+                "kind": "NO",
+                "tag": "CompleteReject",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ccc3c05d",
+                "kind": "CTU",
+                "tag": "RejectCount",
+                "params": {
+                  "R": "FirstScan",
+                  "PV": "9999"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "23482e69",
+          "comment": "N85 AbortCount: R=FirstScan, PV=9999",
+          "body": {
+            "t": "S",
+            "id": "1525d99e",
+            "items": [
+              {
+                "t": "E",
+                "id": "20e4ef64",
+                "kind": "NO",
+                "tag": "AbortEvent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "3b78869c",
+                "kind": "CTU",
+                "tag": "AbortCount",
+                "params": {
+                  "R": "FirstScan",
+                  "PV": "9999"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "432415f8",
+          "comment": "N86 MemClear",
+          "body": {
+            "t": "S",
+            "id": "e25da5d2",
+            "items": [
+              {
+                "t": "P",
+                "id": "610822d6",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "96e41626",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "3864f9ad",
+                        "kind": "NO",
+                        "tag": "StartOK",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "fc561cc5",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "dcd3b20d",
+                        "kind": "NO",
+                        "tag": "CompleteGood",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "4489634a",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "69ed49d9",
+                        "kind": "NO",
+                        "tag": "CompleteReject",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "d8ba4a92",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "46b03782",
+                        "kind": "NO",
+                        "tag": "AbortEvent",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "78a08b38",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "e6b93399",
+                        "kind": "NO",
+                        "tag": "ResetAccept",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "e07044d5",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "0ac33d89",
+                        "kind": "NO",
+                        "tag": "FirstScan",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "7e5e4882",
+                "kind": "COIL",
+                "tag": "MemClear",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "001cb620",
+          "comment": "N87 ValidPass = (PassEvent ∨ ValidPass) ∧ ¬MemClear",
+          "body": {
+            "t": "S",
+            "id": "4b76593e",
+            "items": [
+              {
+                "t": "P",
+                "id": "7da5a934",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "325090c4",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "7f099f41",
+                        "kind": "NO",
+                        "tag": "PassEvent",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "bfcbc01d",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "fad93504",
+                        "kind": "NO",
+                        "tag": "ValidPass",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "28614ff2",
+                "kind": "NC",
+                "tag": "MemClear",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "5660ef43",
+                "kind": "COIL",
+                "tag": "ValidPass",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "f0a4a2a8",
+          "comment": "N88 ValidFail = (FailEvent ∨ ValidFail) ∧ ¬MemClear",
+          "body": {
+            "t": "S",
+            "id": "884f13b2",
+            "items": [
+              {
+                "t": "P",
+                "id": "06b88d23",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "3fcb8c84",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "8397f5b2",
+                        "kind": "NO",
+                        "tag": "FailEvent",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "eacb6261",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "1e263c9d",
+                        "kind": "NO",
+                        "tag": "ValidFail",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "e80f584b",
+                "kind": "NC",
+                "tag": "MemClear",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "46f084f1",
+                "kind": "COIL",
+                "tag": "ValidFail",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "2c03635e",
+          "comment": "N89 PrevStart",
+          "body": {
+            "t": "S",
+            "id": "be0462a4",
+            "items": [
+              {
+                "t": "E",
+                "id": "f197b645",
+                "kind": "NO",
+                "tag": "StartPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "e61ec8fd",
+                "kind": "COIL",
+                "tag": "PrevStart",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "39b83913",
+          "comment": "N90 PrevReset",
+          "body": {
+            "t": "S",
+            "id": "ea156f0c",
+            "items": [
+              {
+                "t": "E",
+                "id": "44fe8355",
+                "kind": "NO",
+                "tag": "ResetPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "0d1f9350",
+                "kind": "COIL",
+                "tag": "PrevReset",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "c0af98df",
+          "comment": "N91 PrevPass",
+          "body": {
+            "t": "S",
+            "id": "9834ccde",
+            "items": [
+              {
+                "t": "E",
+                "id": "3ed9b990",
+                "kind": "NO",
+                "tag": "PassPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "5137dfa0",
+                "kind": "COIL",
+                "tag": "PrevPass",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "b3ba7800",
+          "comment": "N92 PrevFail",
+          "body": {
+            "t": "S",
+            "id": "51a75832",
+            "items": [
+              {
+                "t": "E",
+                "id": "a2e761d9",
+                "kind": "NO",
+                "tag": "FailPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "941a8cce",
+                "kind": "COIL",
+                "tag": "PrevFail",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "8e6fc7f1",
+          "comment": "N93 PrevExit",
+          "body": {
+            "t": "S",
+            "id": "ad41cfba",
+            "items": [
+              {
+                "t": "E",
+                "id": "f64d1f43",
+                "kind": "NO",
+                "tag": "ExitPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "df58f273",
+                "kind": "COIL",
+                "tag": "PrevExit",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "4177b91a",
+          "comment": "N94 PrevLatheSeat",
+          "body": {
+            "t": "S",
+            "id": "b5443650",
+            "items": [
+              {
+                "t": "E",
+                "id": "1b03a2b6",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "d0cf2ad3",
+                "kind": "COIL",
+                "tag": "PrevLatheSeat",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "d2dc39eb",
+          "comment": "N95 PrevSteppeSeat",
+          "body": {
+            "t": "S",
+            "id": "05b830cf",
+            "items": [
+              {
+                "t": "E",
+                "id": "84caab0e",
+                "kind": "NO",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "951d7693",
+                "kind": "COIL",
+                "tag": "PrevSteppeSeat",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "9aa419c3",
+          "comment": "N96 InitDone = FirstScan ∨ InitDone             (must be the last rung)",
+          "body": {
+            "t": "S",
+            "id": "9973e5bb",
+            "items": [
+              {
+                "t": "P",
+                "id": "2988400d",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "58eb0899",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "c1700262",
+                        "kind": "NO",
+                        "tag": "FirstScan",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "b5573b91",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "bf486ef4",
+                        "kind": "NO",
+                        "tag": "InitDone",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "21fcc080",
+                "kind": "COIL",
+                "tag": "InitDone",
+                "params": {}
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "trace": []
+}

@@ -1,0 +1,4540 @@
+{
+  "method": "Official LadderLab headless runtime, commit 1d88c77bce4494da445a51b211605dc59d91b60a; not browser UI test",
+  "project_sha256": "85123f73aeb528a88a3c5378ac0b8d51c66a6da2b45e85b1c56ce23e26a3f037",
+  "frozen_suite_sha256": "1ee8b65b1392a20f56ab2523b3a37f8a444917b5f0484d91aba9f2a1620a0fcf",
+  "scan_ms": 10,
+  "rungs": 96,
+  "tags": 110,
+  "compile_diagnostics": [],
+  "test_count": 23,
+  "passed": 23,
+  "total_scan_records": 13108,
+  "results": [
+    {
+      "test_id": "T01",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "1/0/0",
+      "delta": "1/0/0",
+      "state": "S0",
+      "outputs": "ReadyLamp",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → S6 → S7 → S0",
+      "scans": 413,
+      "elapsed_ms": 4130,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 10,
+          "next": "S6"
+        },
+        {
+          "state": "S6",
+          "duration_ms": 20,
+          "next": "S7"
+        },
+        {
+          "state": "S7",
+          "duration_ms": 20,
+          "next": "S0"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T01",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T01",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T01",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T01",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T01",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T01",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T01",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T01",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T01",
+          "scan": 408,
+          "time_ms": 4080,
+          "state": "S6",
+          "outputs": [
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "fresh inspection decision"
+        },
+        {
+          "test": "T01",
+          "scan": 410,
+          "time_ms": 4100,
+          "state": "S7",
+          "outputs": [
+            "GoodRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp open"
+        },
+        {
+          "test": "T01",
+          "scan": 411,
+          "time_ms": 4110,
+          "state": "S7",
+          "outputs": [
+            "GoodRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clear fixture feedback"
+        },
+        {
+          "test": "T01",
+          "scan": 412,
+          "time_ms": 4120,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "fresh Exit completion"
+        }
+      ],
+      "deviations": [
+        {
+          "scan": 412,
+          "state": "S0",
+          "ExitSeen": true,
+          "LatheSeen": false,
+          "SteppeSeen": false
+        }
+      ],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T02",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/1/0",
+      "delta": "0/1/0",
+      "state": "S0",
+      "outputs": "ReadyLamp",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → S6 → S7 → S0",
+      "scans": 413,
+      "elapsed_ms": 4130,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 10,
+          "next": "S6"
+        },
+        {
+          "state": "S6",
+          "duration_ms": 20,
+          "next": "S7"
+        },
+        {
+          "state": "S7",
+          "duration_ms": 20,
+          "next": "S0"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T02",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T02",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T02",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T02",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T02",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T02",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T02",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T02",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T02",
+          "scan": 408,
+          "time_ms": 4080,
+          "state": "S6",
+          "outputs": [
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "fresh inspection decision"
+        },
+        {
+          "test": "T02",
+          "scan": 410,
+          "time_ms": 4100,
+          "state": "S7",
+          "outputs": [
+            "RejectRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp open"
+        },
+        {
+          "test": "T02",
+          "scan": 411,
+          "time_ms": 4110,
+          "state": "S7",
+          "outputs": [
+            "RejectRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clear fixture feedback"
+        },
+        {
+          "test": "T02",
+          "scan": 412,
+          "time_ms": 4120,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            1,
+            0
+          ],
+          "kind": "fresh Exit completion"
+        }
+      ],
+      "deviations": [
+        {
+          "scan": 412,
+          "state": "S0",
+          "ExitSeen": true,
+          "LatheSeen": false,
+          "SteppeSeen": false
+        }
+      ],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T03",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/0",
+      "delta": "0/0/0",
+      "state": "S1",
+      "outputs": "FeedBase; BusyLamp",
+      "path": "S0 → S1",
+      "scans": 206,
+      "elapsed_ms": 2060,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 2040,
+          "next": "S1"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T03",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T03",
+          "scan": 3,
+          "time_ms": 30,
+          "state": "S0",
+          "outputs": [],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "StartPB pressed"
+        },
+        {
+          "test": "T03",
+          "scan": 104,
+          "time_ms": 1040,
+          "state": "S0",
+          "outputs": [],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "one second unavailable"
+        },
+        {
+          "test": "T03",
+          "scan": 204,
+          "time_ms": 2040,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "restored readiness, no new press"
+        },
+        {
+          "test": "T03",
+          "scan": 205,
+          "time_ms": 2050,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T04",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → SF",
+      "scans": 1003,
+      "elapsed_ms": 10030,
+      "watchdog": {
+        "watchdog": "WatchLoad",
+        "preset_ms": 10000,
+        "state_elapsed_ms": 10010,
+        "delta_ms": 10,
+        "first_Q_ET_ms": 10000,
+        "scan": 1003
+      },
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 10010,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T04",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T04",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T04",
+          "scan": 1003,
+          "time_ms": 10030,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "watchdog fault"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T05",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → SF",
+      "scans": 505,
+      "elapsed_ms": 5050,
+      "watchdog": {
+        "watchdog": "WatchClamp",
+        "preset_ms": 5000,
+        "state_elapsed_ms": 5010,
+        "delta_ms": 10,
+        "first_Q_ET_ms": 5000,
+        "scan": 505
+      },
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 5010,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T05",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T05",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T05",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T05",
+          "scan": 505,
+          "time_ms": 5050,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "watchdog fault"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T06",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → SF",
+      "scans": 806,
+      "elapsed_ms": 8060,
+      "watchdog": {
+        "watchdog": "WatchLathe",
+        "preset_ms": 8000,
+        "state_elapsed_ms": 8010,
+        "delta_ms": 10,
+        "first_Q_ET_ms": 8000,
+        "scan": 806
+      },
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 8010,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T06",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T06",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T06",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T06",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T06",
+          "scan": 806,
+          "time_ms": 8060,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "watchdog fault"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T07",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → S4 → SF",
+      "scans": 1007,
+      "elapsed_ms": 10070,
+      "watchdog": {
+        "watchdog": "WatchSteppe",
+        "preset_ms": 8000,
+        "state_elapsed_ms": 8010,
+        "delta_ms": 10,
+        "first_Q_ET_ms": 8000,
+        "scan": 1007
+      },
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 8010,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T07",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T07",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T07",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T07",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T07",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T07",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T07",
+          "scan": 1007,
+          "time_ms": 10070,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "watchdog fault"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T08a",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → SF",
+      "scans": 1908,
+      "elapsed_ms": 19080,
+      "watchdog": {
+        "watchdog": "WatchInspect",
+        "preset_ms": 15000,
+        "state_elapsed_ms": 15010,
+        "delta_ms": 10,
+        "first_Q_ET_ms": 15000,
+        "scan": 1908
+      },
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 15010,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T08a",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T08a",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T08a",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T08a",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T08a",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T08a",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T08a",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "PASS held before inspection"
+        },
+        {
+          "test": "T08a",
+          "scan": 208,
+          "time_ms": 2080,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T08a",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T08a",
+          "scan": 1908,
+          "time_ms": 19080,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "watchdog fault"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T08b",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/0",
+      "delta": "0/0/0",
+      "state": "S6",
+      "outputs": "BusyLamp",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → S6",
+      "scans": 410,
+      "elapsed_ms": 4100,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 20,
+          "next": "S6"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T08b",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T08b",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T08b",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T08b",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T08b",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T08b",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T08b",
+          "scan": 208,
+          "time_ms": 2080,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T08b",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T08b",
+          "scan": 408,
+          "time_ms": 4080,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "PASS released one scan"
+        },
+        {
+          "test": "T08b",
+          "scan": 409,
+          "time_ms": 4090,
+          "state": "S6",
+          "outputs": [
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "fresh inspection decision"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T09",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → SF",
+      "scans": 409,
+      "elapsed_ms": 4090,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 10,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T09",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T09",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T09",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T09",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T09",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T09",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T09",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T09",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T09",
+          "scan": 408,
+          "time_ms": 4080,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "simultaneous conflicting inputs"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T10",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → SF",
+      "scans": 7,
+      "elapsed_ms": 70,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 10,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T10",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T10",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T10",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T10",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T10",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "first output update after Stop"
+        },
+        {
+          "test": "T10",
+          "scan": 7,
+          "time_ms": 70,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "Stop released"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T11",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → SF",
+      "scans": 409,
+      "elapsed_ms": 4090,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 10,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T11",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T11",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T11",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T11",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T11",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T11",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T11",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T11",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T11",
+          "scan": 408,
+          "time_ms": 4080,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "first output update after permit loss"
+        },
+        {
+          "test": "T11",
+          "scan": 409,
+          "time_ms": 4090,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "permit restored"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T12",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "S0",
+      "outputs": "ReadyLamp",
+      "path": "S0 → S1 → S2 → SF → S0",
+      "scans": 111,
+      "elapsed_ms": 1110,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "SF"
+        },
+        {
+          "state": "SF",
+          "duration_ms": 50,
+          "next": "S0"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T12",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T12",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T12",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T12",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "StopPB pressed"
+        },
+        {
+          "test": "T12",
+          "scan": 7,
+          "time_ms": 70,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "ResetPB pressed"
+        },
+        {
+          "test": "T12",
+          "scan": 10,
+          "time_ms": 100,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "valid clear reset"
+        },
+        {
+          "test": "T12",
+          "scan": 111,
+          "time_ms": 1110,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "no fresh Start"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T13",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → S6 → SF",
+      "scans": 909,
+      "elapsed_ms": 9090,
+      "watchdog": {
+        "watchdog": "WatchRelease",
+        "preset_ms": 5000,
+        "state_elapsed_ms": 5010,
+        "delta_ms": 10,
+        "first_Q_ET_ms": 5000,
+        "scan": 909
+      },
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 10,
+          "next": "S6"
+        },
+        {
+          "state": "S6",
+          "duration_ms": 5010,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T13",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T13",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T13",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T13",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T13",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T13",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T13",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T13",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T13",
+          "scan": 408,
+          "time_ms": 4080,
+          "state": "S6",
+          "outputs": [
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "fresh inspection decision"
+        },
+        {
+          "test": "T13",
+          "scan": 909,
+          "time_ms": 9090,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "watchdog fault"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T14a",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/0",
+      "delta": "0/0/0",
+      "state": "S7",
+      "outputs": "GoodRoute; BusyLamp",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → S6 → S7",
+      "scans": 512,
+      "elapsed_ms": 5120,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 10,
+          "next": "S6"
+        },
+        {
+          "state": "S6",
+          "duration_ms": 30,
+          "next": "S7"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T14a",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T14a",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T14a",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T14a",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T14a",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T14a",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T14a",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T14a",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T14a",
+          "scan": 408,
+          "time_ms": 4080,
+          "state": "S6",
+          "outputs": [
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "fresh inspection decision"
+        },
+        {
+          "test": "T14a",
+          "scan": 410,
+          "time_ms": 4100,
+          "state": "S6",
+          "outputs": [
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Exit held before S7"
+        },
+        {
+          "test": "T14a",
+          "scan": 411,
+          "time_ms": 4110,
+          "state": "S7",
+          "outputs": [
+            "GoodRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp open"
+        },
+        {
+          "test": "T14a",
+          "scan": 412,
+          "time_ms": 4120,
+          "state": "S7",
+          "outputs": [
+            "GoodRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clear fixture feedback"
+        },
+        {
+          "test": "T14a",
+          "scan": 512,
+          "time_ms": 5120,
+          "state": "S7",
+          "outputs": [
+            "GoodRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "held Exit after clearing, observe one second"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T14b",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → S6 → S7 → SF",
+      "scans": 1411,
+      "elapsed_ms": 14110,
+      "watchdog": {
+        "watchdog": "WatchRoute",
+        "preset_ms": 10000,
+        "state_elapsed_ms": 10010,
+        "delta_ms": 10,
+        "first_Q_ET_ms": 10000,
+        "scan": 1411
+      },
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 10,
+          "next": "S6"
+        },
+        {
+          "state": "S6",
+          "duration_ms": 20,
+          "next": "S7"
+        },
+        {
+          "state": "S7",
+          "duration_ms": 10010,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T14b",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T14b",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T14b",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T14b",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T14b",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T14b",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T14b",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T14b",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T14b",
+          "scan": 408,
+          "time_ms": 4080,
+          "state": "S6",
+          "outputs": [
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "fresh inspection decision"
+        },
+        {
+          "test": "T14b",
+          "scan": 410,
+          "time_ms": 4100,
+          "state": "S7",
+          "outputs": [
+            "GoodRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp open"
+        },
+        {
+          "test": "T14b",
+          "scan": 1411,
+          "time_ms": 14110,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "watchdog fault"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T15",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "1/1/0",
+      "delta": "1/1/0",
+      "state": "S0",
+      "outputs": "ReadyLamp",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → S6 → S7 → S0 → S1 → S2 → S3 → S4 → S5 → S6 → S7 → S0",
+      "scans": 1025,
+      "elapsed_ms": 10250,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 10,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 10,
+          "next": "S6"
+        },
+        {
+          "state": "S6",
+          "duration_ms": 20,
+          "next": "S7"
+        },
+        {
+          "state": "S7",
+          "duration_ms": 20,
+          "next": "S0"
+        },
+        {
+          "state": "S0",
+          "duration_ms": 1020,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 10,
+          "next": "S6"
+        },
+        {
+          "state": "S6",
+          "duration_ms": 20,
+          "next": "S7"
+        },
+        {
+          "state": "S7",
+          "duration_ms": 1030,
+          "next": "S0"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T15",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T15",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T15",
+          "scan": 3,
+          "time_ms": 30,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T15",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T15",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T15",
+          "scan": 205,
+          "time_ms": 2050,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T15",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T15",
+          "scan": 406,
+          "time_ms": 4060,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T15",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S6",
+          "outputs": [
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "fresh inspection decision"
+        },
+        {
+          "test": "T15",
+          "scan": 409,
+          "time_ms": 4090,
+          "state": "S7",
+          "outputs": [
+            "GoodRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp open"
+        },
+        {
+          "test": "T15",
+          "scan": 410,
+          "time_ms": 4100,
+          "state": "S7",
+          "outputs": [
+            "GoodRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clear fixture feedback"
+        },
+        {
+          "test": "T15",
+          "scan": 411,
+          "time_ms": 4110,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "fresh Exit completion"
+        },
+        {
+          "test": "T15",
+          "scan": 511,
+          "time_ms": 5110,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "held Start and Exit after completion"
+        },
+        {
+          "test": "T15",
+          "scan": 513,
+          "time_ms": 5130,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T15",
+          "scan": 515,
+          "time_ms": 5150,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T15",
+          "scan": 516,
+          "time_ms": 5160,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T15",
+          "scan": 517,
+          "time_ms": 5170,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T15",
+          "scan": 717,
+          "time_ms": 7170,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T15",
+          "scan": 718,
+          "time_ms": 7180,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T15",
+          "scan": 918,
+          "time_ms": 9180,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T15",
+          "scan": 919,
+          "time_ms": 9190,
+          "state": "S6",
+          "outputs": [
+            "BusyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "fresh inspection decision"
+        },
+        {
+          "test": "T15",
+          "scan": 921,
+          "time_ms": 9210,
+          "state": "S7",
+          "outputs": [
+            "RejectRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "clamp open"
+        },
+        {
+          "test": "T15",
+          "scan": 922,
+          "time_ms": 9220,
+          "state": "S7",
+          "outputs": [
+            "RejectRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "clear fixture feedback"
+        },
+        {
+          "test": "T15",
+          "scan": 1022,
+          "time_ms": 10220,
+          "state": "S7",
+          "outputs": [
+            "RejectRoute",
+            "BusyLamp"
+          ],
+          "counters": [
+            1,
+            0,
+            0
+          ],
+          "kind": "held old Exit no completion"
+        },
+        {
+          "test": "T15",
+          "scan": 1024,
+          "time_ms": 10240,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            1,
+            1,
+            0
+          ],
+          "kind": "fresh Exit completion"
+        }
+      ],
+      "deviations": [
+        {
+          "scan": 411,
+          "state": "S0",
+          "ExitSeen": true,
+          "LatheSeen": false,
+          "SteppeSeen": false
+        },
+        {
+          "scan": 1024,
+          "state": "S0",
+          "ExitSeen": true,
+          "LatheSeen": false,
+          "SteppeSeen": false
+        }
+      ],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T16a",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → SF",
+      "scans": 6,
+      "elapsed_ms": 60,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 10,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T16a",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T16a",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T16a",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T16a",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T16a",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "lost clamp in S3"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T16b",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → S4 → SF",
+      "scans": 207,
+      "elapsed_ms": 2070,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 10,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T16b",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T16b",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T16b",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T16b",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T16b",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T16b",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T16b",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "lost clamp in S4"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T16c",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → SF",
+      "scans": 408,
+      "elapsed_ms": 4080,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 10,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T16c",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T16c",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T16c",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T16c",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T16c",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T16c",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T16c",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T16c",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T16c",
+          "scan": 408,
+          "time_ms": 4080,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "lost clamp in S5"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T16d",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → S4 → SF",
+      "scans": 207,
+      "elapsed_ms": 2070,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 10,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T16d",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T16d",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T16d",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T16d",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T16d",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T16d",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T16d",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "lost lathe seating in S4"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T16e",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → SF",
+      "scans": 408,
+      "elapsed_ms": 4080,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 10,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T16e",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T16e",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T16e",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T16e",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T16e",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T16e",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T16e",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T16e",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T16e",
+          "scan": 408,
+          "time_ms": 4080,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "lost lathe seating in S5"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    },
+    {
+      "test_id": "T16f",
+      "verdict": "PASS",
+      "method": "LadderLab official runtime replay",
+      "initial": "0/0/0",
+      "final": "0/0/1",
+      "delta": "0/0/1",
+      "state": "SF",
+      "outputs": "Alarm",
+      "path": "S0 → S1 → S2 → S3 → S4 → S5 → SF",
+      "scans": 408,
+      "elapsed_ms": 4080,
+      "watchdog": null,
+      "observed_timing": [
+        {
+          "state": "S0",
+          "duration_ms": 10,
+          "next": "S1"
+        },
+        {
+          "state": "S1",
+          "duration_ms": 20,
+          "next": "S2"
+        },
+        {
+          "state": "S2",
+          "duration_ms": 10,
+          "next": "S3"
+        },
+        {
+          "state": "S3",
+          "duration_ms": 2010,
+          "next": "S4"
+        },
+        {
+          "state": "S4",
+          "duration_ms": 2010,
+          "next": "S5"
+        },
+        {
+          "state": "S5",
+          "duration_ms": 10,
+          "next": "SF"
+        }
+      ],
+      "checkpoints": [
+        {
+          "test": "T16f",
+          "scan": 1,
+          "time_ms": 10,
+          "state": "S0",
+          "outputs": [
+            "ReadyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "standard initial condition"
+        },
+        {
+          "test": "T16f",
+          "scan": 2,
+          "time_ms": 20,
+          "state": "S1",
+          "outputs": [
+            "FeedBase",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "Start sampled"
+        },
+        {
+          "test": "T16f",
+          "scan": 4,
+          "time_ms": 40,
+          "state": "S2",
+          "outputs": [
+            "ClampCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "base feedback"
+        },
+        {
+          "test": "T16f",
+          "scan": 5,
+          "time_ms": 50,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "clamp feedback"
+        },
+        {
+          "test": "T16f",
+          "scan": 6,
+          "time_ms": 60,
+          "state": "S3",
+          "outputs": [
+            "ClampCmd",
+            "InsertLathe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "lathe seat sampled"
+        },
+        {
+          "test": "T16f",
+          "scan": 206,
+          "time_ms": 2060,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum lathe dwell complete"
+        },
+        {
+          "test": "T16f",
+          "scan": 207,
+          "time_ms": 2070,
+          "state": "S4",
+          "outputs": [
+            "ClampCmd",
+            "InsertSteppe",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "steppe seat sampled"
+        },
+        {
+          "test": "T16f",
+          "scan": 407,
+          "time_ms": 4070,
+          "state": "S5",
+          "outputs": [
+            "ClampCmd",
+            "InspectCmd",
+            "BusyLamp"
+          ],
+          "counters": [
+            0,
+            0,
+            0
+          ],
+          "kind": "minimum steppe dwell complete"
+        },
+        {
+          "test": "T16f",
+          "scan": 408,
+          "time_ms": 4080,
+          "state": "SF",
+          "outputs": [
+            "Alarm"
+          ],
+          "counters": [
+            0,
+            0,
+            1
+          ],
+          "kind": "lost steppe seating in S5"
+        }
+      ],
+      "deviations": [],
+      "interlock_or_assertion_failures": 0,
+      "error": ""
+    }
+  ]
+}
