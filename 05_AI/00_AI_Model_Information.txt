@@ -16,21 +16,25 @@ Disclosure:       See 14_AI_Use_Disclosure.md.
 
 B. Session used to generate AI0 (E1)
 ------------------------------------
-Status:           AI0 GENERATED 2026-12-21. Raw response saved and
-                  committed; prompt file still to be added.
+Status:           AI0 GENERATED 2026-12-21. Prompt and raw response
+                  saved and committed.
 Model / version:  Claude Opus 5.5 (Anthropic)
-Interface:        Claude app, Incognito chat
-Settings:         High (as selected by the team); Incognito mode
-Date and time:    2026-12-21, time PENDING (team to add)
+Interface:        Claude desktop app, Incognito chat
+Settings:         Effort "High"; mode "Auto"; Incognito (chat not kept)
+Date and time:    2026-12-21, prompt sent 13:45, response finished 13:49
+                  (after tag h0-freeze, 2026-12-20 22:34)
 Fresh session?    Yes: new Incognito chat that had not seen H0, the
                   results or EVALUATION.md (reported by Julissa Barahona).
-Attachments sent: PENDING confirmation. Planned: 02_Specification/
-                  APSD-PLC-Specification.pdf (2f5dab2), 01_Assembly/
-                  APSD-Quality-Characteristics-Matrix.pdf (22150c3),
-                  05_AI/03_Input_Specification/Frozen_Test_Suite.csv
-                  (f4addff); simulator constraints pasted in the prompt.
-Prompt file:      01_Original_AI_Prompt.md (to be saved exactly as sent)
-Response file:    02_AI0_Raw_Response.md (to be saved unedited)
+Attachments sent: 02_Specification/APSD-PLC-Specification.pdf (12 pages,
+                  blob 2f5dab2); 01_Assembly/APSD-Quality-Characteristics-
+                  Matrix.pdf (1 page, blob 22150c3); 05_AI/
+                  03_Input_Specification/Frozen_Test_Suite.csv (24 lines,
+                  blob f4addff). Simulator constraints pasted in the prompt.
+Evidence:         01_AI0_Prompt_Screenshot.png (prompt box before sending:
+                  Incognito, Opus 5.5 High, three attachments, 21 Dec 13:45)
+Sent by:          Julissa Barahona
+Prompt file:      01_Original_AI_Prompt.md (saved exactly as sent)
+Response file:    02_AI0_Raw_Response.md (saved unedited)
 
 C. Follow-up sessions (E3 feedback prompts)
 -------------------------------------------

@@ -18,7 +18,7 @@
 |---|---|
 | 1 Source and project audit | DONE: see `03_Input_Specification/Input_Inventory.csv` |
 | 2 Freeze experimental inputs | DONE: tag `h0-freeze`; frozen inputs listed in `03_Input_Specification/Frozen_Requirements.md` |
-| 3 Generate AI0 | NOT STARTED |
+| 3 Generate AI0 | DONE: 2026-12-21 13:45, Claude Opus 5.5 (Incognito) |
 | 4 Engineering review | NOT STARTED; compatibility checklist prepared |
 | 5 Implementation and testing | NOT STARTED |
 | 6 Evidence-based feedback | NOT STARTED |
@@ -31,11 +31,11 @@
 
 | Criterion | Marks | Requirement | Status | File |
 |---|---|---|---|---|
-| E.1 Raw AI proposal | 4 | Model name and date | PENDING | `00_AI_Model_Information.txt` (section B) |
+| E.1 Raw AI proposal | 4 | Model name and date | DONE | `00_AI_Model_Information.txt` (section B) |
 | | | H0 and test suite frozen first | DONE | git tag `h0-freeze` (commit 1338c20) |
-| | | Prompt contains cell, assembly/quality matrix, I/O, sequence, timers, priorities, simulator constraints | PENDING | `01_Original_AI_Prompt.md` |
-| | | Prompt asks for rung-by-rung LD, tag types, Boolean conditions, memory updates, scan order, assumptions, uncertainties | PENDING | `01_Original_AI_Prompt.md` |
-| | | Unedited response preserved | PENDING | `02_AI0_Raw_Response.md` |
+| | | Prompt contains cell, assembly/quality matrix, I/O, sequence, timers, priorities, simulator constraints | DONE (cell in text; matrix, I/O, sequence, timers, priorities via attached spec and matrix; constraints in text) | `01_Original_AI_Prompt.md` |
+| | | Prompt asks for rung-by-rung LD, tag types, Boolean conditions, memory updates, scan order, assumptions, uncertainties | DONE | `01_Original_AI_Prompt.md` |
+| | | Unedited response preserved | DONE | `02_AI0_Raw_Response.md` |
 | E.2 Evidence-based refinement | 6 | AI0 reviewed before implementation | PENDING | `04_AI0_Engineering_Review.md` |
 | | | Compatibility assessed | PARTIAL: platform column filled from C1 and H0; AI0 columns pending | `05_LadderLab_Compatibility.csv` |
 | | | Translations/corrections logged separately | PENDING (template) | `06_Translation_Revision_Log.csv` |
