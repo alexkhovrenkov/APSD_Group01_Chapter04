@@ -1,0 +1,352 @@
+{
+  "format": "ladderlab-project",
+  "version": 1,
+  "name": "APSD_Group01_C1_Trial",
+  "scene": "trainer",
+  "scanTime": 10,
+  "tags": [
+    {
+      "name": "Switch1",
+      "type": "BOOL",
+      "address": "%IX0.0",
+      "init": "",
+      "comment": "Toggle switch 1"
+    },
+    {
+      "name": "Switch2",
+      "type": "BOOL",
+      "address": "%IX0.1",
+      "init": "",
+      "comment": "Toggle switch 2"
+    },
+    {
+      "name": "Switch3",
+      "type": "BOOL",
+      "address": "%IX0.2",
+      "init": "",
+      "comment": "Toggle switch 3"
+    },
+    {
+      "name": "Switch4",
+      "type": "BOOL",
+      "address": "%IX0.3",
+      "init": "",
+      "comment": "Toggle switch 4"
+    },
+    {
+      "name": "Switch5",
+      "type": "BOOL",
+      "address": "%IX0.4",
+      "init": "",
+      "comment": "Toggle switch 5"
+    },
+    {
+      "name": "Switch6",
+      "type": "BOOL",
+      "address": "%IX0.5",
+      "init": "",
+      "comment": "Toggle switch 6"
+    },
+    {
+      "name": "Switch7",
+      "type": "BOOL",
+      "address": "%IX0.6",
+      "init": "",
+      "comment": "Toggle switch 7"
+    },
+    {
+      "name": "Switch8",
+      "type": "BOOL",
+      "address": "%IX0.7",
+      "init": "",
+      "comment": "Toggle switch 8"
+    },
+    {
+      "name": "Button1",
+      "type": "BOOL",
+      "address": "%IX1.0",
+      "init": "",
+      "comment": "Push button 1 (momentary, NO)"
+    },
+    {
+      "name": "Button2",
+      "type": "BOOL",
+      "address": "%IX1.1",
+      "init": "",
+      "comment": "Push button 2 (momentary, NO)"
+    },
+    {
+      "name": "Button3",
+      "type": "BOOL",
+      "address": "%IX1.2",
+      "init": "",
+      "comment": "Push button 3 (momentary, NO)"
+    },
+    {
+      "name": "Button4",
+      "type": "BOOL",
+      "address": "%IX1.3",
+      "init": "",
+      "comment": "Push button 4 (momentary, NO)"
+    },
+    {
+      "name": "Button5",
+      "type": "BOOL",
+      "address": "%IX1.4",
+      "init": "",
+      "comment": "Push button 5 (momentary, NO)"
+    },
+    {
+      "name": "Button6",
+      "type": "BOOL",
+      "address": "%IX1.5",
+      "init": "",
+      "comment": "Push button 6 (momentary, NO)"
+    },
+    {
+      "name": "Button7",
+      "type": "BOOL",
+      "address": "%IX1.6",
+      "init": "",
+      "comment": "Push button 7 (momentary, NO)"
+    },
+    {
+      "name": "Button8",
+      "type": "BOOL",
+      "address": "%IX1.7",
+      "init": "",
+      "comment": "Push button 8 (momentary, NO)"
+    },
+    {
+      "name": "Lamp1",
+      "type": "BOOL",
+      "address": "%QX0.0",
+      "init": "",
+      "comment": "Pilot lamp 1"
+    },
+    {
+      "name": "Lamp2",
+      "type": "BOOL",
+      "address": "%QX0.1",
+      "init": "",
+      "comment": "Pilot lamp 2"
+    },
+    {
+      "name": "Lamp3",
+      "type": "BOOL",
+      "address": "%QX0.2",
+      "init": "",
+      "comment": "Pilot lamp 3"
+    },
+    {
+      "name": "Lamp4",
+      "type": "BOOL",
+      "address": "%QX0.3",
+      "init": "",
+      "comment": "Pilot lamp 4"
+    },
+    {
+      "name": "Lamp5",
+      "type": "BOOL",
+      "address": "%QX0.4",
+      "init": "",
+      "comment": "Pilot lamp 5"
+    },
+    {
+      "name": "Lamp6",
+      "type": "BOOL",
+      "address": "%QX0.5",
+      "init": "",
+      "comment": "Pilot lamp 6"
+    },
+    {
+      "name": "Lamp7",
+      "type": "BOOL",
+      "address": "%QX0.6",
+      "init": "",
+      "comment": "Pilot lamp 7"
+    },
+    {
+      "name": "Lamp8",
+      "type": "BOOL",
+      "address": "%QX0.7",
+      "init": "",
+      "comment": "Pilot lamp 8"
+    },
+    {
+      "name": "Lamp9",
+      "type": "BOOL",
+      "address": "%QX1.0",
+      "init": "",
+      "comment": "Pilot lamp 9"
+    },
+    {
+      "name": "Lamp10",
+      "type": "BOOL",
+      "address": "%QX1.1",
+      "init": "",
+      "comment": "Pilot lamp 10"
+    },
+    {
+      "name": "Lamp11",
+      "type": "BOOL",
+      "address": "%QX1.2",
+      "init": "",
+      "comment": "Pilot lamp 11"
+    },
+    {
+      "name": "Lamp12",
+      "type": "BOOL",
+      "address": "%QX1.3",
+      "init": "",
+      "comment": "Pilot lamp 12"
+    },
+    {
+      "name": "Lamp13",
+      "type": "BOOL",
+      "address": "%QX1.4",
+      "init": "",
+      "comment": "Pilot lamp 13"
+    },
+    {
+      "name": "Lamp14",
+      "type": "BOOL",
+      "address": "%QX1.5",
+      "init": "",
+      "comment": "Pilot lamp 14"
+    },
+    {
+      "name": "Lamp15",
+      "type": "BOOL",
+      "address": "%QX1.6",
+      "init": "",
+      "comment": "Pilot lamp 15"
+    },
+    {
+      "name": "Lamp16",
+      "type": "BOOL",
+      "address": "%QX1.7",
+      "init": "",
+      "comment": "Pilot lamp 16"
+    },
+    {
+      "name": "Pot1",
+      "type": "INT",
+      "address": "%IW0",
+      "init": "",
+      "comment": "Potentiometer 1 (0..1000)"
+    },
+    {
+      "name": "Pot2",
+      "type": "INT",
+      "address": "%IW1",
+      "init": "",
+      "comment": "Potentiometer 2 (0..1000)"
+    },
+    {
+      "name": "Display1",
+      "type": "INT",
+      "address": "%QW0",
+      "init": "",
+      "comment": "Numeric display 1"
+    },
+    {
+      "name": "Display2",
+      "type": "INT",
+      "address": "%QW1",
+      "init": "",
+      "comment": "Numeric display 2"
+    },
+    {
+      "name": "T1",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": ""
+    }
+  ],
+  "pous": [
+    {
+      "id": "pbm6x6h1",
+      "name": "Main",
+      "lang": "LD",
+      "rungs": [
+        {
+          "id": "l48fv8r2",
+          "comment": "",
+          "body": {
+            "t": "S",
+            "id": "lcp8zdp4",
+            "items": [
+              {
+                "t": "E",
+                "id": "lb6a2c85",
+                "kind": "NO",
+                "tag": "Switch1",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l1u6z9b6",
+                "kind": "COIL",
+                "tag": "Lamp1",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lbdyuwp7",
+          "comment": "",
+          "body": {
+            "t": "S",
+            "id": "lqpwcyg9",
+            "items": [
+              {
+                "t": "E",
+                "id": "ltiyixya",
+                "kind": "NO",
+                "tag": "Switch2",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lgvnavub",
+                "kind": "TON",
+                "tag": "T1",
+                "params": {
+                  "PT": "T#2s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "lpuuf0lc",
+          "comment": "",
+          "body": {
+            "t": "S",
+            "id": "l03w6v6e",
+            "items": [
+              {
+                "t": "E",
+                "id": "laod1ocf",
+                "kind": "NO",
+                "tag": "T1.Q",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lbxuhbog",
+                "kind": "COIL",
+                "tag": "Lamp5",
+                "params": {}
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "trace": []
+}
