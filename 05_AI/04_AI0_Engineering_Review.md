@@ -4,8 +4,8 @@
 |---|---|
 | Reviewed | `05_AI/02_AI0_Raw_Response.md` (AI0, Claude Opus 5.5, 21.12.2026 13:45–13:49) |
 | Against | `02_Specification/APSD-PLC-Specification.pdf` (spec-v1.0), `01_Assembly/APSD-Quality-Characteristics-Matrix.pdf`, `05_AI/03_Input_Specification/Frozen_Test_Suite.csv` |
-| Reviewed by | _PENDING_ |
-| Date | _PENDING_ |
+| Reviewed by | Julissa Barahona and Alexei Khovrenkov |
+| Date | 21.12.2026 |
 | Approval | AP-04 in `13_Human_Approval_Log.csv` |
 
 Rules (EVALUATION.md E.2):
@@ -95,6 +95,7 @@ AI0 also reads the test-suite states "S7P / S7F" (T14a, T14b) as S7 with ValidPa
 
 Facts for the review and for Q9:
 - The simulator constraints in the prompt did not list SET/RESET coils or edge contacts. AI0 therefore built all latches and edges from plain contacts (AI0 introduction).
+- LadderLab does support SET and RESET coils (verified in `05_LadderLab_Compatibility.csv`), but the prompt did not say so. The rising-edge contact is untested in LadderLab, so AI0's plain-contact edges avoid an unverified element.
 - The prompt gave no example of the `ladderlab-project` JSON format. AI0 therefore delivered text only and offered to write JSON if given an example (AI0 section 9, Limitations).
 
 ## 7. Findings
