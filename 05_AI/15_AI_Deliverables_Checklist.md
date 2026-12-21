@@ -17,7 +17,7 @@
 | Phase | Status |
 |---|---|
 | 1 Source and project audit | DONE: see `03_Input_Specification/Input_Inventory.csv` |
-| 2 Freeze experimental inputs | DONE: tag `h0-freeze` |
+| 2 Freeze experimental inputs | DONE: tag `h0-freeze`; frozen inputs listed in `03_Input_Specification/Frozen_Requirements.md` |
 | 3 Generate AI0 | NOT STARTED |
 | 4 Engineering review | NOT STARTED; compatibility checklist prepared |
 | 5 Implementation and testing | NOT STARTED |
@@ -49,7 +49,7 @@
 
 ## 4. Missing Part E files (to be created only when real content exists)
 
-`01_Original_AI_Prompt.md`, `02_AI0_Raw_Response.md`, `03_Input_Specification/Frozen_Requirements.md`, `03_Input_Specification/Frozen_Test_Suite.csv`, `04_AI0_Engineering_Review.md`, `07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/`, `11_Comparative_Analysis.md`, `12_Q9_Q10_Report_Section.md`.
+`01_Original_AI_Prompt.md`, `02_AI0_Raw_Response.md`, `04_AI0_Engineering_Review.md`, `07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/`, `11_Comparative_Analysis.md`, `12_Q9_Q10_Report_Section.md`.
 
 ## 5. Next human actions, in order
 

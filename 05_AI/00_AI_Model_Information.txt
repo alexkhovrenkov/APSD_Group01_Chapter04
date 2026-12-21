@@ -16,15 +16,17 @@ Disclosure:       See 14_AI_Use_Disclosure.md.
 
 B. Session used to generate AI0 (E1)
 ------------------------------------
-Status:           NOT STARTED. Blocked until H0 and the test suite are
-                  frozen (git tag h0-freeze).
+Status:           NOT STARTED. Ready: H0 and the test suite are frozen
+                  (git tag h0-freeze, commit 1338c20, 20.12.2026 22:34).
+                  The first AI0 prompt must be dated after the tag.
 Model / version:  PENDING
 Interface:        PENDING (web chat / app / API)
 Settings:         PENDING (e.g. temperature, extended thinking, tools)
 Date and time:    PENDING
 Fresh session?    PENDING. Must be a new session that has not seen H0
                   or any evaluation report (EVALUATION.md, independence rule).
-Attachments sent: PENDING (list each file and its revision)
+Attachments sent: PENDING (list each file and its revision; allowed inputs
+                  are listed in 03_Input_Specification/Frozen_Requirements.md)
 Prompt file:      01_Original_AI_Prompt.md (to be saved exactly as sent)
 Response file:    02_AI0_Raw_Response.md (to be saved unedited)
 
