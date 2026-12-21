@@ -19,7 +19,7 @@
 | 1 Source and project audit | DONE: see `03_Input_Specification/Input_Inventory.csv` |
 | 2 Freeze experimental inputs | DONE: tag `h0-freeze`; frozen inputs listed in `03_Input_Specification/Frozen_Requirements.md` |
 | 3 Generate AI0 | DONE: 2026-12-21 13:45, Claude Opus 5.5 (Incognito) |
-| 4 Engineering review | NOT STARTED; compatibility checklist prepared |
+| 4 Engineering review | IN PROGRESS: `04_AI0_Engineering_Review.md` template; compatibility platform column verified |
 | 5 Implementation and testing | NOT STARTED |
 | 6 Evidence-based feedback | NOT STARTED |
 | 7 HAI implementation | NOT STARTED |
@@ -36,7 +36,7 @@
 | | | Prompt contains cell, assembly/quality matrix, I/O, sequence, timers, priorities, simulator constraints | DONE (cell in text; matrix, I/O, sequence, timers, priorities via attached spec and matrix; constraints in text) | `01_Original_AI_Prompt.md` |
 | | | Prompt asks for rung-by-rung LD, tag types, Boolean conditions, memory updates, scan order, assumptions, uncertainties | DONE | `01_Original_AI_Prompt.md` |
 | | | Unedited response preserved | DONE | `02_AI0_Raw_Response.md` |
-| E.2 Evidence-based refinement | 6 | AI0 reviewed before implementation | PENDING | `04_AI0_Engineering_Review.md` |
+| E.2 Evidence-based refinement | 6 | AI0 reviewed before implementation | IN PROGRESS: review template ready, team to fill in | `04_AI0_Engineering_Review.md` |
 | | | Compatibility assessed | PARTIAL: platform column filled from C1 and H0; AI0 columns pending | `05_LadderLab_Compatibility.csv` |
 | | | Translations/corrections logged separately | PENDING (template) | `06_Translation_Revision_Log.csv` |
 | | | Same test suite on AI0 | PENDING | `04_Validation/` |
@@ -49,7 +49,7 @@
 
 ## 4. Missing Part E files (to be created only when real content exists)
 
-`01_Original_AI_Prompt.md`, `02_AI0_Raw_Response.md`, `04_AI0_Engineering_Review.md`, `07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/`, `11_Comparative_Analysis.md`, `12_Q9_Q10_Report_Section.md`.
+`07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/`, `11_Comparative_Analysis.md`, `12_Q9_Q10_Report_Section.md`.
 
 ## 5. Next human actions, in order
 
