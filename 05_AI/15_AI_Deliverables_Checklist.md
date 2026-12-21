@@ -1,6 +1,6 @@
-# Part E deliverables checklist — status on 2026-12-20 (updated after commit b403ffb)
+# Part E deliverables checklist — status on 2026-12-21 (H0 frozen and tested)
 
-**Release status: NOT READY FOR SIMULATED DEMONSTRATION** (no program exists).
+**Release status: NOT READY FOR SIMULATED DEMONSTRATION** (H0 is frozen and tested; AI0, HAI and the final approvals do not exist yet).
 
 ## 1. Blockers
 
@@ -32,7 +32,7 @@
 | Criterion | Marks | Requirement | Status | File |
 |---|---|---|---|---|
 | E.1 Raw AI proposal | 4 | Model name and date | PENDING | `00_AI_Model_Information.txt` (section B) |
-| | | H0 and test suite frozen first | BLOCKED | git tag `h0-freeze` |
+| | | H0 and test suite frozen first | DONE | git tag `h0-freeze` (commit 1338c20) |
 | | | Prompt contains cell, assembly/quality matrix, I/O, sequence, timers, priorities, simulator constraints | PENDING | `01_Original_AI_Prompt.md` |
 | | | Prompt asks for rung-by-rung LD, tag types, Boolean conditions, memory updates, scan order, assumptions, uncertainties | PENDING | `01_Original_AI_Prompt.md` |
 | | | Unedited response preserved | PENDING | `02_AI0_Raw_Response.md` |
@@ -55,7 +55,7 @@
 
 1. ~~Complete the specification and record its approval~~: done in spec-v1.0 (commit fb9e77f).
 2. Run the C1 trial rung and TON check in LadderLab. Record the scan period, addresses and tag types, and fill in the platform column of `05_LadderLab_Compatibility.csv`.
-3. Build H0 and write the T01–T16 test cases. Commit both, then tag: `git tag h0-freeze && git push origin h0-freeze`.
+3. ~~Build H0 and write the T01–T16 test cases, then tag `h0-freeze`~~: done (tag on commit 1338c20). H0 test results in `04_Validation/results_H0.csv`.
 4. Write the final E1 prompt: the cell description, the group's quality matrix, I/O map, state sequence, timer limits, priority rules and the simulator constraints from step 2. Keep it to the AI0 request (rung-by-rung LD, assumptions, uncertainties). Don't use the full master prompt: it also asks for HAI, Q9/Q10 and packaging.
 5. Send the prompt in a **fresh** AI session that has not seen H0 or any evaluation report. Copy the prompt and the full response byte-for-byte into `01_Original_AI_Prompt.md` and `02_AI0_Raw_Response.md`, fill in `00_AI_Model_Information.txt` section B, and commit straight away.
 
