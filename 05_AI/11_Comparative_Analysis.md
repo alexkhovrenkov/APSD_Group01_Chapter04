@@ -1,6 +1,6 @@
 # Comparative analysis: H0, AI0 and HAI
 
-**Draft by Claude Code (AI-use disclosure #33) from the repository evidence. To be checked by the team before AP-10.**
+**Drafted by Claude Code from the repository evidence (AI-use disclosure #33). Checked by the team on 22.12.2026.**
 
 The full table is `05_AI/10_H0_AI0_HAI_Comparison.csv`. This page explains it.
 
@@ -61,4 +61,4 @@ Only the HAI build and test times are measured. The estimates are reported as su
 - The frozen suite does not detect one-scan timing deviations; the timing differences come from additional checks and replay.
 - H0 was not checked for the F-02 memory behavior, and its cycle time was not measured under the same scripted timing as AI0 and HAI.
 - The live tests show the paused state at chosen scans. Exact watchdog timings for all seven states come from the replay in LadderLab's official runtime, run by ChatGPT 6.2 Sol (AI-use disclosures #24 and #30).
-- Everything was tested in simulation only (see Q10).
+- Everything was tested in simulation only.
