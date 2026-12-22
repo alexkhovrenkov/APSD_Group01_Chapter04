@@ -43,7 +43,7 @@
 | | | Actual failing traces fed back; revised output preserved | DONE: F-02 and F-03 with scan numbers and trace CSVs sent 22.12.2026; prompt saved exactly as sent; response saved unedited | `07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/` |
 | | | Q9: two or more findings with evidence | PENDING | `12_Q9_Q10_Report_Section.md` |
 | E.3 Comparison and approval | 5 | HAI retested on full suite | DONE: 23/23 PASS live (AP-09 approved 22.12.2026) | `04_Validation/` |
-| | | Table 4.6 complete, N/A justified | DONE except human time for H0 and AI0 (not recorded; marked NOT RECORDED with reason) | `10_H0_AI0_HAI_Comparison.csv` |
+| | | Table 4.6 complete, N/A justified | DONE (human time for H0 and AI0 are estimates made afterwards, marked as such) | `10_H0_AI0_HAI_Comparison.csv` |
 | | | Four approvals with named student and evidence | PENDING (template) | `13_Human_Approval_Log.csv` |
 | | | Q10: evidence-based choice of H0 or HAI; limits outside simulation | PENDING | `12_Q9_Q10_Report_Section.md` |
 
