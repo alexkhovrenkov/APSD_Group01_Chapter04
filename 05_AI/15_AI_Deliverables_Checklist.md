@@ -24,8 +24,8 @@
 | 6 Evidence-based feedback | IN PROGRESS: additional checks X1–X7 live 13/13 PASS (`04_Validation/results_AI0_X_checks.csv`); F-02 and F-03 reproduced live; AP-06 approved 22.12.2026; E3 feedback sent 22.12.2026 10:59 and revised response AI0-R1 saved; team assessment of AI0-R1 (AP-07) pending |
 | 7 HAI implementation | PREPARED: correction log rows C-01 to C-07 (`09_Human_Correction_Log.csv`) and `04_Validation/HAI_runsheet.md`; AP-07 approved 22.12.2026 (C-01 to C-06 accepted, C-07 rejected); `03_PLC/HAI.json` built (104 rungs; SHA-256 ce9bca84…), checked by script against AI0 and AI0-R1; AP-08 approved 22.12.2026 |
 | 8 Regression testing | DONE: all 23 tests run live on HAI by the team, 23/23 PASS (`04_Validation/results_HAI.csv`); F-02/F-03 regression checks 13/13 PASS (RC-F02a–c, RC-F03b–c live; RC-F03a and W1–W7 by replay) (`results_HAI_regression_checks.csv`); AP-09 approved 22.12.2026 |
-| 9 Comparative analysis | IN PROGRESS: `10_H0_AI0_HAI_Comparison.csv` filled; `11_Comparative_Analysis.md` and Q9/Q10 not started |
-| 10 Release and packaging | NOT STARTED; approval register prepared |
+| 9 Comparative analysis | DRAFTED: `10_H0_AI0_HAI_Comparison.csv`, `11_Comparative_Analysis.md`, `12_Q9_Q10_Report_Section.md` (team check pending) |
+| 10 Release and packaging | IN PROGRESS: final choice HAI (proposed by Julissa Barahona); `03_PLC/FINAL.json` = `HAI.json` (SHA-256 ce9bca84…); AP-10 approval pending |
 
 ## 3. Part E rubric (book Table 4.8 / EVALUATION.md §3)
 
