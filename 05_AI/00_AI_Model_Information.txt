@@ -58,7 +58,7 @@ Settings:         Effort "High"; mode "Auto"
 Date and time:    2026-12-22, prompt sent 10:59, response finished 11:04
 Sent by:          Julissa Barahona
 Approved first:   AP-06 (Alexei Khovrenkov, Julissa Barahona, 22.12.2026)
-Context given:    The original prompt again (identical to
+Context given:    APSD-PLC-Specification.pdf; the original prompt again (identical to
                   01_Original_AI_Prompt.md); 02_AI0_Raw_Response.md pasted
                   as text (549 lines); Frozen_Test_Suite.csv; the "Problems
                   to send for E3" table (07_Feedback_Prompts/

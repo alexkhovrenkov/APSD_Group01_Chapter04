@@ -7,10 +7,10 @@ Text below the line: exactly as sent (provided by Julissa Barahona on 22.12.2026
 The Claude app shows long pasted text as attachment cards, so in the chat some parts appear as cards rather than in the text box.
 
 Sent together with the text:
-- E3_Problems_Table.png ("Problems to send for E3" table, image)
+- E3_Problems_Table.png ("Problems to send for E3" table, image; the team's text, formatted as a table by ChatGPT 6.2 Sol, see AI-use disclosure #24)
 - 05_AI/02_AI0_Raw_Response.md, pasted as text (549 lines)
 - Frozen_Test_Suite.csv (24 lines)
-- one further document card, cut off in E3_Prompt_Screenshot.png
+- APSD-PLC-Specification.pdf (the card cut off in E3_Prompt_Screenshot.png; confirmed by Julissa Barahona)
 Evidence: E3_Prompt_Screenshot.png (prompt box before sending).
 -->
 
