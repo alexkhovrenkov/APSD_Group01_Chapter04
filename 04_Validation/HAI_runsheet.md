@@ -12,10 +12,10 @@ Times taken from the file timestamps of 22.12.2026 (CET), checked by the team wi
 
 | Step | Who | Start | End | Elapsed |
 |---|---|---|---|---|
-| AP-07 review of AI0-R1 | Julissa Barahona, Alexei Khovrenkov | not recorded | not recorded | unknown |
+| AP-07 review of AI0-R1 | Julissa Barahona, Alexei Khovrenkov | not recorded | not recorded | about 45–60 min (estimated afterwards by Julissa Barahona, not measured) |
 | AP-08 build HAI in LadderLab | Julissa Barahona (with ChatGPT 6.2 Sol) | 11:35:16 | 11:38:06 | 2 min 50 s |
 | AP-09 23 tests + regression checks | Ezgi Ceren Kutlu, Alexei Khovrenkov, Mario Enrique Iraheta Lopez, Julissa Barahona | 11:45:08 | 13:04:03 | 1 h 18 min 55 s |
-| Total recorded | | | | 1 h 21 min 45 s (AP-07 not included) |
+| Total recorded | | | | 1 h 21 min 45 s measured (AP-08 + AP-09); with the AP-07 estimate about 2 h 07 min to 2 h 22 min |
 
 ## Part 1: AP-07, review AI0-R1 and fill the correction log
 
