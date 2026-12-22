@@ -40,7 +40,7 @@
 | | | Compatibility assessed | PROPOSED: platform column verified; AI0 and translation columns drafted, team to confirm | `05_LadderLab_Compatibility.csv` |
 | | | Translations/corrections logged separately | DONE: 98 translations, 0 corrections (confirmed AP-05, 21.12.2026) | `06_Translation_Revision_Log.csv` |
 | | | Same test suite on AI0 | DONE: all 23 rows run live in the I/O Trainer, 23/23 PASS (Ezgi Ceren Kutlu, Alexei Khovrenkov, Mario Enrique Iraheta Lopez, Julissa Barahona); supplemental replay 23/23 | `04_Validation/results_AI0.csv` |
-| | | Actual failing traces fed back; revised output preserved | DONE: F-02 and F-03 with scan numbers and trace CSVs sent 22.12.2026; response saved unedited (exact prompt text and attachment list to be confirmed) | `07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/` |
+| | | Actual failing traces fed back; revised output preserved | DONE: F-02 and F-03 with scan numbers and trace CSVs sent 22.12.2026; prompt saved exactly as sent; response saved unedited | `07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/` |
 | | | Q9: two or more findings with evidence | PENDING | `12_Q9_Q10_Report_Section.md` |
 | E.3 Comparison and approval | 5 | HAI retested on full suite | PENDING | `04_Validation/` |
 | | | Table 4.6 complete, N/A justified | PENDING (template) | `10_H0_AI0_HAI_Comparison.csv` |
