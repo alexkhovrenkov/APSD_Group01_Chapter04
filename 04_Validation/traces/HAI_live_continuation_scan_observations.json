@@ -1,0 +1,6329 @@
+[
+  {
+    "id": "T16c",
+    "before": {
+      "scan": 55599,
+      "state": "S0",
+      "counters": [
+        1,
+        1,
+        10
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1 entry",
+        "scan": 55600,
+        "state": "S1",
+        "counters": [
+          1,
+          1,
+          10
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2 entry",
+        "scan": 55601,
+        "state": "S2",
+        "counters": [
+          1,
+          1,
+          10
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3 entry",
+        "scan": 55602,
+        "state": "S3",
+        "counters": [
+          1,
+          1,
+          10
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4 observed",
+        "scan": 56469,
+        "state": "S4",
+        "counters": [
+          1,
+          1,
+          10
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S5 observed",
+        "scan": 56470,
+        "state": "S5",
+        "counters": [
+          1,
+          1,
+          10
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T16c_clamp_lost_S5",
+        "scan": 56471,
+        "state": "SF",
+        "counters": [
+          1,
+          1,
+          11
+        ],
+        "outputs": [
+          "Alarm"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": true,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 56471,
+      "state": "SF",
+      "counters": [
+        1,
+        1,
+        11
+      ],
+      "outputs": [
+        "Alarm"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": true,
+        "SteppeSeated": true,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": true,
+        "FaultLatched": true,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "T16d",
+    "before": {
+      "scan": 56474,
+      "state": "S0",
+      "counters": [
+        1,
+        1,
+        11
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1 entry",
+        "scan": 56475,
+        "state": "S1",
+        "counters": [
+          1,
+          1,
+          11
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2 entry",
+        "scan": 56476,
+        "state": "S2",
+        "counters": [
+          1,
+          1,
+          11
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3 entry",
+        "scan": 56477,
+        "state": "S3",
+        "counters": [
+          1,
+          1,
+          11
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4 observed",
+        "scan": 57219,
+        "state": "S4",
+        "counters": [
+          1,
+          1,
+          11
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T16d_lathe_lost_S4",
+        "scan": 57220,
+        "state": "SF",
+        "counters": [
+          1,
+          1,
+          12
+        ],
+        "outputs": [
+          "Alarm"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": true,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 57220,
+      "state": "SF",
+      "counters": [
+        1,
+        1,
+        12
+      ],
+      "outputs": [
+        "Alarm"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": true,
+        "FaultLatched": true,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "T16e",
+    "before": {
+      "scan": 57223,
+      "state": "S0",
+      "counters": [
+        1,
+        1,
+        12
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1 entry",
+        "scan": 57224,
+        "state": "S1",
+        "counters": [
+          1,
+          1,
+          12
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2 entry",
+        "scan": 57225,
+        "state": "S2",
+        "counters": [
+          1,
+          1,
+          12
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3 entry",
+        "scan": 57226,
+        "state": "S3",
+        "counters": [
+          1,
+          1,
+          12
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4 observed",
+        "scan": 57977,
+        "state": "S4",
+        "counters": [
+          1,
+          1,
+          12
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S5 observed",
+        "scan": 57978,
+        "state": "S5",
+        "counters": [
+          1,
+          1,
+          12
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T16e_lathe_lost_S5",
+        "scan": 57979,
+        "state": "SF",
+        "counters": [
+          1,
+          1,
+          13
+        ],
+        "outputs": [
+          "Alarm"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": true,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 57979,
+      "state": "SF",
+      "counters": [
+        1,
+        1,
+        13
+      ],
+      "outputs": [
+        "Alarm"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": false,
+        "SteppeSeated": true,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": true,
+        "FaultLatched": true,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "T16f",
+    "before": {
+      "scan": 57982,
+      "state": "S0",
+      "counters": [
+        1,
+        1,
+        13
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1 entry",
+        "scan": 57983,
+        "state": "S1",
+        "counters": [
+          1,
+          1,
+          13
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2 entry",
+        "scan": 57984,
+        "state": "S2",
+        "counters": [
+          1,
+          1,
+          13
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3 entry",
+        "scan": 57985,
+        "state": "S3",
+        "counters": [
+          1,
+          1,
+          13
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4 observed",
+        "scan": 58875,
+        "state": "S4",
+        "counters": [
+          1,
+          1,
+          13
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S5 observed",
+        "scan": 58876,
+        "state": "S5",
+        "counters": [
+          1,
+          1,
+          13
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T16f_steppe_lost_S5",
+        "scan": 58877,
+        "state": "SF",
+        "counters": [
+          1,
+          1,
+          14
+        ],
+        "outputs": [
+          "Alarm"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": true,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 58877,
+      "state": "SF",
+      "counters": [
+        1,
+        1,
+        14
+      ],
+      "outputs": [
+        "Alarm"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": true,
+        "SteppeSeated": false,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": true,
+        "FaultLatched": true,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "T09",
+    "before": {
+      "scan": 58880,
+      "state": "S0",
+      "counters": [
+        1,
+        1,
+        14
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1 entry",
+        "scan": 58881,
+        "state": "S1",
+        "counters": [
+          1,
+          1,
+          14
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2 entry",
+        "scan": 58882,
+        "state": "S2",
+        "counters": [
+          1,
+          1,
+          14
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3 entry",
+        "scan": 58883,
+        "state": "S3",
+        "counters": [
+          1,
+          1,
+          14
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4 observed",
+        "scan": 59642,
+        "state": "S4",
+        "counters": [
+          1,
+          1,
+          14
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S5 observed",
+        "scan": 59643,
+        "state": "S5",
+        "counters": [
+          1,
+          1,
+          14
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T09_both_buttons_fault",
+        "scan": 59644,
+        "state": "SF",
+        "counters": [
+          1,
+          1,
+          15
+        ],
+        "outputs": [
+          "Alarm"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": true,
+          "FailPB": true,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": true,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 59644,
+      "state": "SF",
+      "counters": [
+        1,
+        1,
+        15
+      ],
+      "outputs": [
+        "Alarm"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": true,
+        "SteppeSeated": true,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": true,
+        "FailPB": true,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": true,
+        "FaultLatched": true,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "T11",
+    "before": {
+      "scan": 59647,
+      "state": "S0",
+      "counters": [
+        1,
+        1,
+        15
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1 entry",
+        "scan": 59648,
+        "state": "S1",
+        "counters": [
+          1,
+          1,
+          15
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2 entry",
+        "scan": 59649,
+        "state": "S2",
+        "counters": [
+          1,
+          1,
+          15
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3 entry",
+        "scan": 59650,
+        "state": "S3",
+        "counters": [
+          1,
+          1,
+          15
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4 observed",
+        "scan": 60397,
+        "state": "S4",
+        "counters": [
+          1,
+          1,
+          15
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S5 observed",
+        "scan": 60398,
+        "state": "S5",
+        "counters": [
+          1,
+          1,
+          15
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T11_first_output_after_permit_loss",
+        "scan": 60399,
+        "state": "SF",
+        "counters": [
+          1,
+          1,
+          16
+        ],
+        "outputs": [
+          "Alarm"
+        ],
+        "inputs": {
+          "PermitOK": false,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": true,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T11_fault_retained",
+        "scan": 60400,
+        "state": "SF",
+        "counters": [
+          1,
+          1,
+          16
+        ],
+        "outputs": [
+          "Alarm"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": true,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 60400,
+      "state": "SF",
+      "counters": [
+        1,
+        1,
+        16
+      ],
+      "outputs": [
+        "Alarm"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": true,
+        "SteppeSeated": true,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": true,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "T08a",
+    "before": {
+      "scan": 60403,
+      "state": "S0",
+      "counters": [
+        1,
+        1,
+        16
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1 entry",
+        "scan": 60404,
+        "state": "S1",
+        "counters": [
+          1,
+          1,
+          16
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2 entry",
+        "scan": 60405,
+        "state": "S2",
+        "counters": [
+          1,
+          1,
+          16
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3 entry",
+        "scan": 60406,
+        "state": "S3",
+        "counters": [
+          1,
+          1,
+          16
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4 observed",
+        "scan": 61282,
+        "state": "S4",
+        "counters": [
+          1,
+          1,
+          16
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "held PASS in S5",
+        "scan": 61284,
+        "state": "S5",
+        "counters": [
+          1,
+          1,
+          16
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": true,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T08a_held_pass_in_S5",
+        "scan": 61284,
+        "state": "S5",
+        "counters": [
+          1,
+          1,
+          16
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": true,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T08a_held_pass_watchdog_fault",
+        "scan": 63530,
+        "state": "SF",
+        "counters": [
+          1,
+          1,
+          17
+        ],
+        "outputs": [
+          "Alarm"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": true,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": true,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 63530,
+      "state": "SF",
+      "counters": [
+        1,
+        1,
+        17
+      ],
+      "outputs": [
+        "Alarm"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": true,
+        "SteppeSeated": true,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": true,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": true,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "T08b",
+    "before": {
+      "scan": 63533,
+      "state": "S0",
+      "counters": [
+        1,
+        1,
+        17
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1 entry",
+        "scan": 63534,
+        "state": "S1",
+        "counters": [
+          1,
+          1,
+          17
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2 entry",
+        "scan": 63535,
+        "state": "S2",
+        "counters": [
+          1,
+          1,
+          17
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3 entry",
+        "scan": 63536,
+        "state": "S3",
+        "counters": [
+          1,
+          1,
+          17
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4 observed",
+        "scan": 64301,
+        "state": "S4",
+        "counters": [
+          1,
+          1,
+          17
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "held PASS in S5",
+        "scan": 64303,
+        "state": "S5",
+        "counters": [
+          1,
+          1,
+          17
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": true,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T08b_fresh_pass_accepted",
+        "scan": 64305,
+        "state": "S6",
+        "counters": [
+          1,
+          1,
+          17
+        ],
+        "outputs": [
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": true,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": true,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 64305,
+      "state": "S6",
+      "counters": [
+        1,
+        1,
+        17
+      ],
+      "outputs": [
+        "BusyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": true,
+        "SteppeSeated": true,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": true,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": true,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "RC-F02b",
+    "before": {
+      "scan": 64305,
+      "state": "S6",
+      "counters": [
+        1,
+        1,
+        17
+      ],
+      "outputs": [
+        "BusyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": true,
+        "SteppeSeated": true,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": true,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": true,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S7 entry",
+        "scan": 64306,
+        "state": "S7",
+        "counters": [
+          1,
+          1,
+          17
+        ],
+        "outputs": [
+          "GoodRoute",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": true,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "fixture clear",
+        "scan": 64307,
+        "state": "S7",
+        "counters": [
+          1,
+          1,
+          17
+        ],
+        "outputs": [
+          "GoodRoute",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": true,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_RC_F02b_completion_event",
+        "scan": 64308,
+        "state": "S0",
+        "counters": [
+          2,
+          1,
+          17
+        ],
+        "outputs": [
+          "ReadyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": true,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 64308,
+      "state": "S0",
+      "counters": [
+        2,
+        1,
+        17
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": true
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": true,
+        "MemClear": true,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "T13",
+    "before": {
+      "scan": 64309,
+      "state": "S0",
+      "counters": [
+        2,
+        1,
+        17
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1 entry",
+        "scan": 64310,
+        "state": "S1",
+        "counters": [
+          2,
+          1,
+          17
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2 entry",
+        "scan": 64311,
+        "state": "S2",
+        "counters": [
+          2,
+          1,
+          17
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3 entry",
+        "scan": 64312,
+        "state": "S3",
+        "counters": [
+          2,
+          1,
+          17
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4 observed",
+        "scan": 65063,
+        "state": "S4",
+        "counters": [
+          2,
+          1,
+          17
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S5 observed",
+        "scan": 65064,
+        "state": "S5",
+        "counters": [
+          2,
+          1,
+          17
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S6 entry",
+        "scan": 65065,
+        "state": "S6",
+        "counters": [
+          2,
+          1,
+          17
+        ],
+        "outputs": [
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": true,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": true,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T13_release_watchdog_fault",
+        "scan": 66124,
+        "state": "SF",
+        "counters": [
+          2,
+          1,
+          18
+        ],
+        "outputs": [
+          "Alarm"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": true,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 66124,
+      "state": "SF",
+      "counters": [
+        2,
+        1,
+        18
+      ],
+      "outputs": [
+        "Alarm"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": true,
+        "SteppeSeated": true,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": true,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "T14b",
+    "before": {
+      "scan": 66127,
+      "state": "S0",
+      "counters": [
+        2,
+        1,
+        18
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1 entry",
+        "scan": 66128,
+        "state": "S1",
+        "counters": [
+          2,
+          1,
+          18
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2 entry",
+        "scan": 66129,
+        "state": "S2",
+        "counters": [
+          2,
+          1,
+          18
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3 entry",
+        "scan": 66130,
+        "state": "S3",
+        "counters": [
+          2,
+          1,
+          18
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4 observed",
+        "scan": 66864,
+        "state": "S4",
+        "counters": [
+          2,
+          1,
+          18
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S5 observed",
+        "scan": 66865,
+        "state": "S5",
+        "counters": [
+          2,
+          1,
+          18
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S6 entry",
+        "scan": 66866,
+        "state": "S6",
+        "counters": [
+          2,
+          1,
+          18
+        ],
+        "outputs": [
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": true,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": true,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S7 entry",
+        "scan": 66867,
+        "state": "S7",
+        "counters": [
+          2,
+          1,
+          18
+        ],
+        "outputs": [
+          "GoodRoute",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": true,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T14b_route_watchdog_fault",
+        "scan": 68458,
+        "state": "SF",
+        "counters": [
+          2,
+          1,
+          19
+        ],
+        "outputs": [
+          "Alarm"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": true,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 68458,
+      "state": "SF",
+      "counters": [
+        2,
+        1,
+        19
+      ],
+      "outputs": [
+        "Alarm"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": true,
+        "SteppeSeated": true,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": true,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "T14a",
+    "before": {
+      "scan": 73365,
+      "state": "S0",
+      "counters": [
+        2,
+        1,
+        21
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1",
+        "scan": 73366,
+        "state": "S1",
+        "counters": [
+          2,
+          1,
+          21
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2",
+        "scan": 73367,
+        "state": "S2",
+        "counters": [
+          2,
+          1,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3",
+        "scan": 73368,
+        "state": "S3",
+        "counters": [
+          2,
+          1,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4",
+        "scan": 74102,
+        "state": "S4",
+        "counters": [
+          2,
+          1,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S5",
+        "scan": 74103,
+        "state": "S5",
+        "counters": [
+          2,
+          1,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S6",
+        "scan": 74104,
+        "state": "S6",
+        "counters": [
+          2,
+          1,
+          21
+        ],
+        "outputs": [
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": true,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": true,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "Exit held in S6",
+        "scan": 74105,
+        "state": "S6",
+        "counters": [
+          2,
+          1,
+          21
+        ],
+        "outputs": [
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": true,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "held for 1s in S6",
+        "scan": 74269,
+        "state": "S6",
+        "counters": [
+          2,
+          1,
+          21
+        ],
+        "outputs": [
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": true,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T14a_held_exit_no_count",
+        "scan": 74434,
+        "state": "S7",
+        "counters": [
+          2,
+          1,
+          21
+        ],
+        "outputs": [
+          "GoodRoute",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": true,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 74434,
+      "state": "S7",
+      "counters": [
+        2,
+        1,
+        21
+      ],
+      "outputs": [
+        "GoodRoute",
+        "BusyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": true
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": true,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "T15",
+    "before": {
+      "scan": 74438,
+      "state": "S0",
+      "counters": [
+        3,
+        1,
+        21
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1",
+        "scan": 74439,
+        "state": "S1",
+        "counters": [
+          3,
+          1,
+          21
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2",
+        "scan": 74440,
+        "state": "S2",
+        "counters": [
+          3,
+          1,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3",
+        "scan": 74441,
+        "state": "S3",
+        "counters": [
+          3,
+          1,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4",
+        "scan": 75192,
+        "state": "S4",
+        "counters": [
+          3,
+          1,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S5",
+        "scan": 75193,
+        "state": "S5",
+        "counters": [
+          3,
+          1,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S6",
+        "scan": 75194,
+        "state": "S6",
+        "counters": [
+          3,
+          1,
+          21
+        ],
+        "outputs": [
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": true,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": true,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S7",
+        "scan": 75195,
+        "state": "S7",
+        "counters": [
+          3,
+          1,
+          21
+        ],
+        "outputs": [
+          "GoodRoute",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": true,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "first completion",
+        "scan": 75197,
+        "state": "S0",
+        "counters": [
+          4,
+          1,
+          21
+        ],
+        "outputs": [
+          "ReadyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": true,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T15_held_start_no_restart",
+        "scan": 75359,
+        "state": "S0",
+        "counters": [
+          4,
+          1,
+          21
+        ],
+        "outputs": [
+          "ReadyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S1",
+        "scan": 75361,
+        "state": "S1",
+        "counters": [
+          4,
+          1,
+          21
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2",
+        "scan": 75362,
+        "state": "S2",
+        "counters": [
+          4,
+          1,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S3",
+        "scan": 75363,
+        "state": "S3",
+        "counters": [
+          4,
+          1,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#10ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S4",
+        "scan": 76105,
+        "state": "S4",
+        "counters": [
+          4,
+          1,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S5",
+        "scan": 76106,
+        "state": "S5",
+        "counters": [
+          4,
+          1,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InspectCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S6",
+        "scan": 76107,
+        "state": "S6",
+        "counters": [
+          4,
+          1,
+          21
+        ],
+        "outputs": [
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": true,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": true
+        }
+      },
+      {
+        "label": "S7",
+        "scan": 76108,
+        "state": "S7",
+        "counters": [
+          4,
+          1,
+          21
+        ],
+        "outputs": [
+          "RejectRoute",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": true
+        }
+      },
+      {
+        "label": "HAI_T15_held_exit_no_count",
+        "scan": 76271,
+        "state": "S7",
+        "counters": [
+          4,
+          1,
+          21
+        ],
+        "outputs": [
+          "RejectRoute",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": true
+        }
+      },
+      {
+        "label": "HAI_T15_two_cycles_done",
+        "scan": 76273,
+        "state": "S0",
+        "counters": [
+          4,
+          2,
+          21
+        ],
+        "outputs": [
+          "ReadyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": true
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": true,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 76273,
+      "state": "S0",
+      "counters": [
+        4,
+        2,
+        21
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": true
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": true,
+        "MemClear": true,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "T03",
+    "before": {
+      "scan": 76274,
+      "state": "S0",
+      "counters": [
+        4,
+        2,
+        21
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "Start with LatheReady FALSE",
+        "scan": 76276,
+        "state": "S0",
+        "counters": [
+          4,
+          2,
+          21
+        ],
+        "outputs": [],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": false,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T03_not_ready_held_start",
+        "scan": 76419,
+        "state": "S0",
+        "counters": [
+          4,
+          2,
+          21
+        ],
+        "outputs": [],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": false,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T03_ready_restored_no_restart",
+        "scan": 76597,
+        "state": "S0",
+        "counters": [
+          4,
+          2,
+          21
+        ],
+        "outputs": [
+          "ReadyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_T03_fresh_start_accepted",
+        "scan": 76599,
+        "state": "S1",
+        "counters": [
+          4,
+          2,
+          21
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 76599,
+      "state": "S1",
+      "counters": [
+        4,
+        2,
+        21
+      ],
+      "outputs": [
+        "FeedBase",
+        "BusyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": true,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": true,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "RC-F03b",
+    "before": {
+      "scan": 76599,
+      "state": "S1",
+      "counters": [
+        4,
+        2,
+        21
+      ],
+      "outputs": [
+        "FeedBase",
+        "BusyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": true,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": true,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S2 entry",
+        "scan": 76600,
+        "state": "S2",
+        "counters": [
+          4,
+          2,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "last scan before deadline",
+        "scan": 77099,
+        "state": "S2",
+        "counters": [
+          4,
+          2,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#4s990ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_RC_F03b_pre_boundary",
+        "scan": 77099,
+        "state": "S2",
+        "counters": [
+          4,
+          2,
+          21
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#4s990ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_RC_F03b_feedback_at_5000ms",
+        "scan": 77100,
+        "state": "SF",
+        "counters": [
+          4,
+          2,
+          22
+        ],
+        "outputs": [
+          "Alarm"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": true,
+          "WatchClamp.ET": "T#5s",
+          "WatchClamp.Q": true,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 77100,
+      "state": "SF",
+      "counters": [
+        4,
+        2,
+        22
+      ],
+      "outputs": [
+        "Alarm"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": true,
+        "FaultLatched": true,
+        "WatchClamp.ET": "T#5s",
+        "WatchClamp.Q": true,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "RC-F03c",
+    "before": {
+      "scan": 77103,
+      "state": "S0",
+      "counters": [
+        4,
+        2,
+        22
+      ],
+      "outputs": [
+        "ReadyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": false,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": false,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": true,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S1",
+        "scan": 77104,
+        "state": "S1",
+        "counters": [
+          4,
+          2,
+          22
+        ],
+        "outputs": [
+          "FeedBase",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": false,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true,
+          "StartPB": true,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "S2",
+        "scan": 77105,
+        "state": "S2",
+        "counters": [
+          4,
+          2,
+          22
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_RC_F03c_pre_boundary",
+        "scan": 77603,
+        "state": "S2",
+        "counters": [
+          4,
+          2,
+          22
+        ],
+        "outputs": [
+          "ClampCmd",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#4s980ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_RC_F03c_feedback_at_4990ms",
+        "scan": 77604,
+        "state": "S3",
+        "counters": [
+          4,
+          2,
+          22
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertLathe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#4s990ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 77604,
+      "state": "S3",
+      "counters": [
+        4,
+        2,
+        22
+      ],
+      "outputs": [
+        "ClampCmd",
+        "InsertLathe",
+        "BusyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#4s990ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  },
+  {
+    "id": "RC-F02c",
+    "before": {
+      "scan": 77604,
+      "state": "S3",
+      "counters": [
+        4,
+        2,
+        22
+      ],
+      "outputs": [
+        "ClampCmd",
+        "InsertLathe",
+        "BusyLamp"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": false,
+        "SteppeSeated": false,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": false,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": false,
+        "ExitSeenNow": false,
+        "MemClear": false,
+        "FaultLatched": false,
+        "WatchClamp.ET": "T#4s990ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    },
+    "points": [
+      {
+        "label": "S4 before seating",
+        "scan": 77879,
+        "state": "S4",
+        "counters": [
+          4,
+          2,
+          22
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": false,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": false,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_RC_F02c_steppe_seen_before_abort",
+        "scan": 77880,
+        "state": "S4",
+        "counters": [
+          4,
+          2,
+          22
+        ],
+        "outputs": [
+          "ClampCmd",
+          "InsertSteppe",
+          "BusyLamp"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": false,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": true,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": false,
+          "FaultLatched": false,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      },
+      {
+        "label": "HAI_RC_F02c_abort_event",
+        "scan": 77881,
+        "state": "SF",
+        "counters": [
+          4,
+          2,
+          23
+        ],
+        "outputs": [
+          "Alarm"
+        ],
+        "inputs": {
+          "PermitOK": true,
+          "BasePresent": true,
+          "LatheReady": true,
+          "SteppeReady": true,
+          "ClampFB": true,
+          "LatheSeated": true,
+          "SteppeSeated": true,
+          "HomeClear": false,
+          "StartPB": false,
+          "StopPB": true,
+          "ResetPB": false,
+          "PassPB": false,
+          "FailPB": false,
+          "ExitPB": false
+        },
+        "memory": {
+          "LatheSeen": false,
+          "SteppeSeen": false,
+          "ExitSeen": false,
+          "LatheSeenNow": false,
+          "SteppeSeenNow": true,
+          "ExitSeenNow": false,
+          "MemClear": true,
+          "FaultLatched": true,
+          "WatchClamp.ET": "T#0ms",
+          "WatchClamp.Q": false,
+          "ValidPass": false,
+          "ValidFail": false
+        }
+      }
+    ],
+    "after": {
+      "scan": 77881,
+      "state": "SF",
+      "counters": [
+        4,
+        2,
+        23
+      ],
+      "outputs": [
+        "Alarm"
+      ],
+      "inputs": {
+        "PermitOK": true,
+        "BasePresent": true,
+        "LatheReady": true,
+        "SteppeReady": true,
+        "ClampFB": true,
+        "LatheSeated": true,
+        "SteppeSeated": true,
+        "HomeClear": false,
+        "StartPB": false,
+        "StopPB": true,
+        "ResetPB": false,
+        "PassPB": false,
+        "FailPB": false,
+        "ExitPB": false
+      },
+      "memory": {
+        "LatheSeen": false,
+        "SteppeSeen": false,
+        "ExitSeen": false,
+        "LatheSeenNow": false,
+        "SteppeSeenNow": true,
+        "ExitSeenNow": false,
+        "MemClear": true,
+        "FaultLatched": true,
+        "WatchClamp.ET": "T#0ms",
+        "WatchClamp.Q": false,
+        "ValidPass": false,
+        "ValidFail": false
+      }
+    }
+  }
+]

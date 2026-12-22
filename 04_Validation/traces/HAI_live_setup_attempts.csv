@@ -1,0 +1,7 @@
+Attempt,Scan,Input sampled,State,Counters,Observation,Disposition
+Start button set through Watch,45948,StartPB FALSE,S0,0/0/0,Start was not sampled; no cycle started.,Invalid input setup; not a valid test stimulus. Physical trainer held Start sampled at 45949; setup cycle aborted before T01.
+RC-F02a attempted Stop,51868–51869,StopPB FALSE,S3,1/1/3,LatheSeen TRUE; no abort event because Stop was not sampled.,"Invalid setup attempt retained. Actual StopPB TRUE sampled at 51870, when SF/Alarm and LatheSeen FALSE were observed."
+T10 setup reset,54789–54794,Fixture feedback not sampled as intended,SF,1/1/6,Reset attempts occurred while fixture feedback remained occupied.,Invalid standard-start setup; not a measured T10 result.
+T10/T16a setup,"54800,54803,54816",Requested feedback not sampled as intended,S1/S2,1/1/6 or 1/1/7,Load/clamp transitions remained pending until actual feedback was sampled.,Invalid setup input; successful sampled events explicitly recorded in live observations.
+T14a setup attempt 1 (control interruption),69226–69795,"ExitPB TRUE, ClampFB TRUE",S6 → SF,2/1/19 → 2/1/20,The simulator was resumed but not paused before release watchdog expiry during the interrupted setup.,Invalid timing stimulus for held-Exit test; separate from valid T14a run.
+T14a setup attempt 2 (pause mode mismatch),70538–72712,"ExitPB TRUE, ClampFB TRUE",S6 → SF,2/1/20 → 2/1/21,Pause mode was not verified and simulator continued through watchdog expiry.,Invalid timing stimulus; separate from valid test at scans 73365–74434.

@@ -1,0 +1,9 @@
+Test,Screenshot,Live scan,State,G/R/A,Active outputs,Observation
+T07,HAI_T07_steppe_watchdog_fault.jpeg,54786,SF,1/1/6,Alarm,Final observed SF (not the first timeout scan).
+T10,HAI_T10_first_output_after_stop.jpeg,54805,SF,1/1/7,Alarm,"StopPB TRUE; first SF, previous S3 scan 54804."
+T10,HAI_T10_fault_retained.jpeg,54806,SF,1/1/7,Alarm,"StopPB FALSE, fault retained."
+T16a,HAI_T16a_clamp_lost_S3.jpeg,54820,SF,1/1/8,Alarm,ClampFB FALSE; previous S3 scan 54819.
+T16b,HAI_T16b_clamp_lost_S4.jpeg,55581,SF,1/1/9,Alarm,ClampFB FALSE; previous S4 scan 55580.
+T12,HAI_T12_reset_denied_occupied.jpeg,55593,SF,1/1/10,Alarm,ResetPB TRUE; BasePresent TRUE.
+T12,HAI_T12_reset_accepted_clear.jpeg,55597,S0,1/1/10,ReadyLamp,ResetPB TRUE; fixture clear.
+T12,HAI_T12_no_automatic_restart.jpeg,55598,S0,1/1/10,ReadyLamp,ResetPB FALSE; S0 retained on next scan.

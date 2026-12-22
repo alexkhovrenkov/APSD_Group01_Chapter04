@@ -3,18 +3,19 @@
 HAI = AI0 + only the AI0-R1 changes the team accepts.
 AI0-R1 = the AI's revised proposal: `05_AI/08_Revised_AI_Raw_Responses/E3_R1_Raw_Response.md`.
 
-Tested by: ______________________ (names)
-Date: ______________________
+Tested by: Ezgi Ceren Kutlu, Alexei Khovrenkov, Mario Enrique Iraheta Lopez and Julissa Barahona (live I/O Trainer). Steps guided and observations refined with ChatGPT 6.2 Sol (AI-use disclosure #30).
+Date: 22.12.2026
 
 ## Time log (needed for the comparison table: "human engineering time")
 
-Write down the real start and end times. Do not estimate.
+Times taken from the file timestamps of 22.12.2026 (CET), checked by the team with ChatGPT 6.2 Sol. They show the span between the first and last saved file of each step, not a stopwatch measurement.
 
-| Step | Who | Start | End | Minutes |
+| Step | Who | Start | End | Elapsed |
 |---|---|---|---|---|
-| AP-07 review of AI0-R1 | | | | |
-| AP-08 build HAI in LadderLab | | | | |
-| AP-09 23 tests + regression checks | | | | |
+| AP-07 review of AI0-R1 | Julissa Barahona, Alexei Khovrenkov | not recorded | not recorded | unknown |
+| AP-08 build HAI in LadderLab | Julissa Barahona (with ChatGPT 6.2 Sol) | 11:35:16 | 11:38:06 | 2 min 50 s |
+| AP-09 23 tests + regression checks | Ezgi Ceren Kutlu, Alexei Khovrenkov, Mario Enrique Iraheta Lopez, Julissa Barahona | 11:45:08 | 13:04:03 | 1 h 18 min 55 s |
+| Total recorded | | | | 1 h 21 min 45 s (AP-07 not included) |
 
 ## Part 1: AP-07, review AI0-R1 and fill the correction log
 

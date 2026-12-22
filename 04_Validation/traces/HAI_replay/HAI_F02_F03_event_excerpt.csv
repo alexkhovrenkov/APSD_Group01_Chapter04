@@ -1,0 +1,19 @@
+Test ID,Scan,Committed state,Active outputs,ClampFB,StopPB,LatheSeen,LatheSeenNow,SteppeSeen,SteppeSeenNow,ExitSeen,ExitSeenNow,MemClear,AbortEvent,CompleteGood,GoodCount.CV,RejectCount.CV,AbortCount.CV,WatchClamp.ET_ms,WatchClamp.Q
+RC-F02a,5,S3,ClampCmd;InsertLathe;BusyLamp,1,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0
+RC-F02a,6,S3,ClampCmd;InsertLathe;BusyLamp,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+RC-F02a,7,SF,Alarm,1,1,0,1,0,0,0,0,1,1,0,0,0,1,0,0
+RC-F02b,410,S7,GoodRoute;BusyLamp,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+RC-F02b,411,S7,GoodRoute;BusyLamp,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+RC-F02b,412,S0,ReadyLamp,0,0,0,0,0,0,0,1,1,0,1,1,0,0,0,0
+RC-F02c,206,S4,ClampCmd;InsertSteppe;BusyLamp,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+RC-F02c,207,S4,ClampCmd;InsertSteppe;BusyLamp,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+RC-F02c,208,SF,Alarm,1,1,0,0,0,1,0,0,1,1,0,0,0,1,0,0
+RC-F03a,502,S2,ClampCmd;BusyLamp,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4980,0
+RC-F03a,503,S2,ClampCmd;BusyLamp,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4990,0
+RC-F03a,504,SF,Alarm,0,0,0,0,0,0,0,0,1,1,0,0,0,1,5000,1
+RC-F03b,502,S2,ClampCmd;BusyLamp,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4980,0
+RC-F03b,503,S2,ClampCmd;BusyLamp,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4990,0
+RC-F03b,504,SF,Alarm,1,0,0,0,0,0,0,0,1,1,0,0,0,1,5000,1
+RC-F03c,501,S2,ClampCmd;BusyLamp,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4970,0
+RC-F03c,502,S2,ClampCmd;BusyLamp,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4980,0
+RC-F03c,503,S3,ClampCmd;InsertLathe;BusyLamp,1,0,0,0,0,0,0,0,0,0,0,0,0,0,4990,0
