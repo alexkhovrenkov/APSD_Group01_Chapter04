@@ -22,7 +22,7 @@
 | 4 Engineering review | DONE: `04_AI0_Engineering_Review.md`, AP-04 approved 21.12.2026 |
 | 5 Implementation and testing | DONE: `03_PLC/AI0.json` (AP-05); full suite run live on AI0, 23/23 PASS (`04_Validation/results_AI0.csv`); defect analysis approved (AP-06, 22.12.2026) |
 | 6 Evidence-based feedback | IN PROGRESS: additional checks X1–X7 live 13/13 PASS (`04_Validation/results_AI0_X_checks.csv`); F-02 and F-03 reproduced live; AP-06 approved 22.12.2026; E3 feedback sent 22.12.2026 10:59 and revised response AI0-R1 saved; team assessment of AI0-R1 (AP-07) pending |
-| 7 HAI implementation | PREPARED: correction log rows C-01 to C-07 (`09_Human_Correction_Log.csv`) and `04_Validation/HAI_runsheet.md`; AP-07 approved 22.12.2026 (C-01 to C-06 accepted, C-07 rejected); build (AP-08) pending |
+| 7 HAI implementation | PREPARED: correction log rows C-01 to C-07 (`09_Human_Correction_Log.csv`) and `04_Validation/HAI_runsheet.md`; AP-07 approved 22.12.2026 (C-01 to C-06 accepted, C-07 rejected); `03_PLC/HAI.json` built (104 rungs; SHA-256 ce9bca84…), checked by script against AI0 and AI0-R1; AP-08 approval pending |
 | 8 Regression testing | PREPARED: `04_Validation/results_HAI.csv` (23 rows) and `results_HAI_regression_checks.csv` (F-02/F-03, 13 rows), not executed |
 | 9 Comparative analysis | NOT STARTED; Table 4.6 template prepared |
 | 10 Release and packaging | NOT STARTED; approval register prepared |
