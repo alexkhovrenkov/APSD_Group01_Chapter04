@@ -1,0 +1,4938 @@
+{
+  "format": "ladderlab-project",
+  "version": 1,
+  "name": "H0_D2_defect",
+  "scene": "trainer",
+  "scanTime": 10,
+  "tags": [
+    {
+      "name": "PermitOK",
+      "type": "BOOL",
+      "address": "%IX0.0",
+      "init": "",
+      "comment": "Operation allowed"
+    },
+    {
+      "name": "BasePresent",
+      "type": "BOOL",
+      "address": "%IX0.1",
+      "init": "",
+      "comment": "Milled part detected"
+    },
+    {
+      "name": "LatheReady",
+      "type": "BOOL",
+      "address": "%IX0.2",
+      "init": "",
+      "comment": "Turned part available"
+    },
+    {
+      "name": "SteppeReady",
+      "type": "BOOL",
+      "address": "%IX0.3",
+      "init": "",
+      "comment": "Printed part available"
+    },
+    {
+      "name": "ClampFB",
+      "type": "BOOL",
+      "address": "%IX0.4",
+      "init": "",
+      "comment": "Clamp closed"
+    },
+    {
+      "name": "LatheSeated",
+      "type": "BOOL",
+      "address": "%IX0.5",
+      "init": "",
+      "comment": "Turned part seated"
+    },
+    {
+      "name": "SteppeSeated",
+      "type": "BOOL",
+      "address": "%IX0.6",
+      "init": "",
+      "comment": "Printed part seated"
+    },
+    {
+      "name": "HomeClear",
+      "type": "BOOL",
+      "address": "%IX0.7",
+      "init": "",
+      "comment": "Assembly cell clear"
+    },
+    {
+      "name": "StartPB",
+      "type": "BOOL",
+      "address": "%IX1.0",
+      "init": "",
+      "comment": "Start button"
+    },
+    {
+      "name": "StopPB",
+      "type": "BOOL",
+      "address": "%IX1.1",
+      "init": "",
+      "comment": "Stop button, active TRUE"
+    },
+    {
+      "name": "ResetPB",
+      "type": "BOOL",
+      "address": "%IX1.2",
+      "init": "",
+      "comment": "Reset button"
+    },
+    {
+      "name": "PassPB",
+      "type": "BOOL",
+      "address": "%IX1.3",
+      "init": "",
+      "comment": "Inspection passed"
+    },
+    {
+      "name": "FailPB",
+      "type": "BOOL",
+      "address": "%IX1.4",
+      "init": "",
+      "comment": "Inspection failed"
+    },
+    {
+      "name": "ExitPB",
+      "type": "BOOL",
+      "address": "%IX1.5",
+      "init": "",
+      "comment": "Product has left the cell"
+    },
+    {
+      "name": "FeedBase",
+      "type": "BOOL",
+      "address": "%QX0.0",
+      "init": "",
+      "comment": "Load milled part"
+    },
+    {
+      "name": "ClampCmd",
+      "type": "BOOL",
+      "address": "%QX0.1",
+      "init": "",
+      "comment": "Close clamp"
+    },
+    {
+      "name": "InsertLathe",
+      "type": "BOOL",
+      "address": "%QX0.2",
+      "init": "",
+      "comment": "Insert turned part"
+    },
+    {
+      "name": "InsertSteppe",
+      "type": "BOOL",
+      "address": "%QX0.3",
+      "init": "",
+      "comment": "Insert printed part"
+    },
+    {
+      "name": "InspectCmd",
+      "type": "BOOL",
+      "address": "%QX0.4",
+      "init": "",
+      "comment": "Start inspection"
+    },
+    {
+      "name": "GoodRoute",
+      "type": "BOOL",
+      "address": "%QX0.5",
+      "init": "",
+      "comment": "Transfer accepted product"
+    },
+    {
+      "name": "RejectRoute",
+      "type": "BOOL",
+      "address": "%QX0.6",
+      "init": "",
+      "comment": "Transfer rejected product"
+    },
+    {
+      "name": "Alarm",
+      "type": "BOOL",
+      "address": "%QX0.7",
+      "init": "",
+      "comment": "Fault indicator"
+    },
+    {
+      "name": "ReadyLamp",
+      "type": "BOOL",
+      "address": "%QX1.0",
+      "init": "",
+      "comment": "Cell ready"
+    },
+    {
+      "name": "BusyLamp",
+      "type": "BOOL",
+      "address": "%QX1.1",
+      "init": "",
+      "comment": "Assembly in progress"
+    },
+    {
+      "name": "S0",
+      "type": "BOOL",
+      "address": "",
+      "init": "TRUE",
+      "comment": "Ready"
+    },
+    {
+      "name": "S1",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Load"
+    },
+    {
+      "name": "S2",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Clamp"
+    },
+    {
+      "name": "S3",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Insert Lathe"
+    },
+    {
+      "name": "S4",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Insert Steppe"
+    },
+    {
+      "name": "S5",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Inspect"
+    },
+    {
+      "name": "S6",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Release"
+    },
+    {
+      "name": "S7",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Route"
+    },
+    {
+      "name": "SF",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Fault"
+    },
+    {
+      "name": "NextS0",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Next state"
+    },
+    {
+      "name": "NextS1",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Next state"
+    },
+    {
+      "name": "NextS2",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Next state"
+    },
+    {
+      "name": "NextS3",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Next state"
+    },
+    {
+      "name": "NextS4",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Next state"
+    },
+    {
+      "name": "NextS5",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Next state"
+    },
+    {
+      "name": "NextS6",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Next state"
+    },
+    {
+      "name": "NextS7",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Next state"
+    },
+    {
+      "name": "NextSF",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Next state"
+    },
+    {
+      "name": "FaultLatched",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Stored fault"
+    },
+    {
+      "name": "ValidPass",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Stored PASS"
+    },
+    {
+      "name": "ValidFail",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Stored FAIL"
+    },
+    {
+      "name": "LatheSeen",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Fresh signal stored"
+    },
+    {
+      "name": "SteppeSeen",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Fresh signal stored"
+    },
+    {
+      "name": "ExitSeen",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Fresh signal stored"
+    },
+    {
+      "name": "PrevStart",
+      "type": "BOOL",
+      "address": "",
+      "init": "TRUE",
+      "comment": "Value from the previous scan"
+    },
+    {
+      "name": "PrevReset",
+      "type": "BOOL",
+      "address": "",
+      "init": "TRUE",
+      "comment": "Value from the previous scan"
+    },
+    {
+      "name": "PrevPass",
+      "type": "BOOL",
+      "address": "",
+      "init": "TRUE",
+      "comment": "Value from the previous scan"
+    },
+    {
+      "name": "PrevFail",
+      "type": "BOOL",
+      "address": "",
+      "init": "TRUE",
+      "comment": "Value from the previous scan"
+    },
+    {
+      "name": "PrevExit",
+      "type": "BOOL",
+      "address": "",
+      "init": "TRUE",
+      "comment": "Value from the previous scan"
+    },
+    {
+      "name": "PrevLatheSeat",
+      "type": "BOOL",
+      "address": "",
+      "init": "TRUE",
+      "comment": "Value from the previous scan"
+    },
+    {
+      "name": "PrevSteppeSeat",
+      "type": "BOOL",
+      "address": "",
+      "init": "TRUE",
+      "comment": "Value from the previous scan"
+    },
+    {
+      "name": "RunPermission",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Operation allowed, Stop not pressed, no fault (Section 5.1)"
+    },
+    {
+      "name": "ClearCell",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Cell empty and mechanisms home (Section 5.1)"
+    },
+    {
+      "name": "Ready",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Cell ready for a fresh Start (Section 5.1)"
+    },
+    {
+      "name": "StartOK",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Start accepted (Section 5.1)"
+    },
+    {
+      "name": "LatheDone",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "First insertion complete (Section 5.2)"
+    },
+    {
+      "name": "SteppeDone",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Second insertion complete (Section 5.2)"
+    },
+    {
+      "name": "PassEvent",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Fresh PASS accepted (Section 5.3)"
+    },
+    {
+      "name": "FailEvent",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Fresh FAIL accepted (Section 5.3)"
+    },
+    {
+      "name": "ValidDecision",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Exactly one inspection result stored (Section 5.4)"
+    },
+    {
+      "name": "CompleteGood",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Accepted product completed, single scan (Section 5.4)"
+    },
+    {
+      "name": "CompleteReject",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Rejected product completed, single scan (Section 5.4)"
+    },
+    {
+      "name": "FaultRequest",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Any fault condition present (Section 6.2.1)"
+    },
+    {
+      "name": "AbortEvent",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Cycle aborted, single scan (Section 5.4)"
+    },
+    {
+      "name": "ResetOK",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Reset conditions fulfilled (Section 6.3)"
+    },
+    {
+      "name": "CycleActive",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "A in Section 5.4: active cycle, S1-S7"
+    },
+    {
+      "name": "ExitOK",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "E in Section 5.4: product departure confirmed"
+    },
+    {
+      "name": "CommandsOK",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "G in Section 6.1: process commands allowed"
+    },
+    {
+      "name": "TimeoutFault",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "W in Section 6.2.1: watchdog timeout"
+    },
+    {
+      "name": "FeedbackFault",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "J in Section 6.2.1: required feedback missing"
+    },
+    {
+      "name": "EarlySeatFault",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "K in Section 6.2.1: premature seating"
+    },
+    {
+      "name": "EntryFault",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "I in Section 6.2.1: invalid insertion entry"
+    },
+    {
+      "name": "DecisionFault",
+      "type": "BOOL",
+      "address": "",
+      "init": "",
+      "comment": "Q in Section 6.2.1: invalid quality decision"
+    },
+    {
+      "name": "WatchLoad",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": "Maximum loading time, 10 s, S1"
+    },
+    {
+      "name": "WatchClamp",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": "Maximum clamping time, 5 s, S2"
+    },
+    {
+      "name": "WatchLathe",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": "Maximum first insertion time, 8 s, S3"
+    },
+    {
+      "name": "WatchSteppe",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": "Maximum second insertion time, 8 s, S4"
+    },
+    {
+      "name": "WatchInspect",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": "Maximum inspection time, 15 s, S5"
+    },
+    {
+      "name": "WatchRelease",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": "Maximum clamp release time, 5 s, S6"
+    },
+    {
+      "name": "WatchRoute",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": "Maximum departure time, 10 s, S7"
+    },
+    {
+      "name": "DwellLathe",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": "Minimum lathe insertion time, 2 s, S3"
+    },
+    {
+      "name": "DwellSteppe",
+      "type": "TON",
+      "address": "",
+      "init": "",
+      "comment": "Minimum steppe insertion time, 2 s, S4"
+    },
+    {
+      "name": "GoodCount",
+      "type": "CTU",
+      "address": "",
+      "init": "",
+      "comment": "Accepted products that have left the cell"
+    },
+    {
+      "name": "RejectCount",
+      "type": "CTU",
+      "address": "",
+      "init": "",
+      "comment": "Rejected products that have left the cell"
+    },
+    {
+      "name": "AbortCount",
+      "type": "CTU",
+      "address": "",
+      "init": "",
+      "comment": "Aborted assembly cycles"
+    }
+  ],
+  "pous": [
+    {
+      "id": "pgw8ehy1",
+      "name": "Main",
+      "lang": "LD",
+      "rungs": [
+        {
+          "id": "l9w6s5f4",
+          "comment": "Rung 01 | 1 Timers and edges: WatchLoad, 10 s in S1 (7.2)",
+          "body": {
+            "t": "S",
+            "id": "l6r1eea1",
+            "items": [
+              {
+                "t": "E",
+                "id": "luqhzg02",
+                "kind": "NO",
+                "tag": "S1",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lvybvoe3",
+                "kind": "TON",
+                "tag": "WatchLoad",
+                "params": {
+                  "PT": "T#10s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsqdice8",
+          "comment": "Rung 02 | 1 Timers and edges: WatchClamp, 5 s in S2 (7.2)",
+          "body": {
+            "t": "S",
+            "id": "l6nocne5",
+            "items": [
+              {
+                "t": "E",
+                "id": "lhpm0tx6",
+                "kind": "NO",
+                "tag": "S2",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "levdy8j7",
+                "kind": "TON",
+                "tag": "WatchClamp",
+                "params": {
+                  "PT": "T#5s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "lu6lt4yc",
+          "comment": "Rung 03 | 1 Timers and edges: WatchLathe, 8 s in S3 (7.2)",
+          "body": {
+            "t": "S",
+            "id": "lnj48np9",
+            "items": [
+              {
+                "t": "E",
+                "id": "lg6k1cwa",
+                "kind": "NO",
+                "tag": "S3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lpq0hggb",
+                "kind": "TON",
+                "tag": "WatchLathe",
+                "params": {
+                  "PT": "T#8s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsi3hpcg",
+          "comment": "Rung 04 | 1 Timers and edges: WatchSteppe, 8 s in S4 (7.2)",
+          "body": {
+            "t": "S",
+            "id": "l5qtmz5d",
+            "items": [
+              {
+                "t": "E",
+                "id": "lso8da9e",
+                "kind": "NO",
+                "tag": "S4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l59zjgqf",
+                "kind": "TON",
+                "tag": "WatchSteppe",
+                "params": {
+                  "PT": "T#8s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "l14ad19k",
+          "comment": "Rung 05 | 1 Timers and edges: WatchInspect, 15 s in S5 (7.2)",
+          "body": {
+            "t": "S",
+            "id": "lm8locnh",
+            "items": [
+              {
+                "t": "E",
+                "id": "l9gc8i3i",
+                "kind": "NO",
+                "tag": "S5",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lzo3q1aj",
+                "kind": "TON",
+                "tag": "WatchInspect",
+                "params": {
+                  "PT": "T#15s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "l2kn61yo",
+          "comment": "Rung 06 | 1 Timers and edges: WatchRelease, 5 s in S6 (7.2)",
+          "body": {
+            "t": "S",
+            "id": "lvpcbycl",
+            "items": [
+              {
+                "t": "E",
+                "id": "lw4opkam",
+                "kind": "NO",
+                "tag": "S6",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lus2ta8n",
+                "kind": "TON",
+                "tag": "WatchRelease",
+                "params": {
+                  "PT": "T#5s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "lzblf5ls",
+          "comment": "Rung 07 | 1 Timers and edges: WatchRoute, 10 s in S7 (7.2)",
+          "body": {
+            "t": "S",
+            "id": "lwce5v2p",
+            "items": [
+              {
+                "t": "E",
+                "id": "lt73eglq",
+                "kind": "NO",
+                "tag": "S7",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l2i4xllr",
+                "kind": "TON",
+                "tag": "WatchRoute",
+                "params": {
+                  "PT": "T#10s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "lzmk2ymw",
+          "comment": "Rung 08 | 1 Timers and edges: DwellLathe, 2 s in S3 (7.2)",
+          "body": {
+            "t": "S",
+            "id": "ld22l25t",
+            "items": [
+              {
+                "t": "E",
+                "id": "ljqfgaeu",
+                "kind": "NO",
+                "tag": "S3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lhju7b7v",
+                "kind": "TON",
+                "tag": "DwellLathe",
+                "params": {
+                  "PT": "T#2s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "le7afsn10",
+          "comment": "Rung 09 | 1 Timers and edges: DwellSteppe, 2 s in S4 (7.2)",
+          "body": {
+            "t": "S",
+            "id": "l8m7fdux",
+            "items": [
+              {
+                "t": "E",
+                "id": "ladenbry",
+                "kind": "NO",
+                "tag": "S4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l16lqz1z",
+                "kind": "TON",
+                "tag": "DwellSteppe",
+                "params": {
+                  "PT": "T#2s"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "l8o2elg16",
+          "comment": "Rung 10 | 1 Timers and edges: store fresh LatheSeated in S3 (7.1)",
+          "body": {
+            "t": "S",
+            "id": "l0ibzvu11",
+            "items": [
+              {
+                "t": "E",
+                "id": "lwqk38s12",
+                "kind": "NO",
+                "tag": "S3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lux8thz13",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lkpmxue14",
+                "kind": "NC",
+                "tag": "PrevLatheSeat",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lm0ez9g15",
+                "kind": "SET",
+                "tag": "LatheSeen",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l5ixatt1b",
+          "comment": "Rung 11 | 1 Timers and edges: LatheSeated lost before completion (7.1)",
+          "body": {
+            "t": "S",
+            "id": "ljcm43c17",
+            "items": [
+              {
+                "t": "E",
+                "id": "lmzgoy118",
+                "kind": "NO",
+                "tag": "S3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lywlhkg19",
+                "kind": "NC",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "llwv5gg1a",
+                "kind": "RESET",
+                "tag": "LatheSeen",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l06glsv1h",
+          "comment": "Rung 12 | 1 Timers and edges: store fresh SteppeSeated in S4 (7.1)",
+          "body": {
+            "t": "S",
+            "id": "lbpxj4w1c",
+            "items": [
+              {
+                "t": "E",
+                "id": "lnz0uvo1d",
+                "kind": "NO",
+                "tag": "S4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lbut6m71e",
+                "kind": "NO",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l3ss2pp1f",
+                "kind": "NC",
+                "tag": "PrevSteppeSeat",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ltrvbpe1g",
+                "kind": "SET",
+                "tag": "SteppeSeen",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lzan17d1m",
+          "comment": "Rung 13 | 1 Timers and edges: SteppeSeated lost before completion (7.1)",
+          "body": {
+            "t": "S",
+            "id": "lj47r1t1i",
+            "items": [
+              {
+                "t": "E",
+                "id": "l9j2mu01j",
+                "kind": "NO",
+                "tag": "S4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ljmvobt1k",
+                "kind": "NC",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l6jnatz1l",
+                "kind": "RESET",
+                "tag": "SteppeSeen",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lnzodvu1s",
+          "comment": "Rung 14 | 1 Timers and edges: store fresh Exit in S7 (7.1)",
+          "body": {
+            "t": "S",
+            "id": "ld3nry31n",
+            "items": [
+              {
+                "t": "E",
+                "id": "l69pi8e1o",
+                "kind": "NO",
+                "tag": "S7",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l6jglur1p",
+                "kind": "NO",
+                "tag": "ExitPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lcc41mz1q",
+                "kind": "NC",
+                "tag": "PrevExit",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lvkyqur1r",
+                "kind": "SET",
+                "tag": "ExitSeen",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsfcerx1y",
+          "comment": "Rung 15 | 2 Events and faults: operation allowed (5.1)",
+          "body": {
+            "t": "S",
+            "id": "lrsous61t",
+            "items": [
+              {
+                "t": "E",
+                "id": "lmtat0u1u",
+                "kind": "NO",
+                "tag": "PermitOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lmji9k51v",
+                "kind": "NC",
+                "tag": "StopPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lzbqjj11w",
+                "kind": "NC",
+                "tag": "FaultLatched",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lompa3w1x",
+                "kind": "COIL",
+                "tag": "RunPermission",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lkcat6c26",
+          "comment": "Rung 16 | 2 Events and faults: cell empty and home (5.1)",
+          "body": {
+            "t": "S",
+            "id": "leokw1u1z",
+            "items": [
+              {
+                "t": "E",
+                "id": "lglgyb020",
+                "kind": "NO",
+                "tag": "HomeClear",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l1am05f21",
+                "kind": "NC",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lvsbfej22",
+                "kind": "NC",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ljuujsl23",
+                "kind": "NC",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ltg2vap24",
+                "kind": "NC",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "licq26825",
+                "kind": "COIL",
+                "tag": "ClearCell",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l2hjsqu2e",
+          "comment": "Rung 17 | 2 Events and faults: ready for Start (5.1)",
+          "body": {
+            "t": "S",
+            "id": "lccqocf27",
+            "items": [
+              {
+                "t": "E",
+                "id": "l302rxy28",
+                "kind": "NO",
+                "tag": "S0",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lutj0jr29",
+                "kind": "NO",
+                "tag": "RunPermission",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l3vw41u2a",
+                "kind": "NO",
+                "tag": "ClearCell",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lxnqkgw2b",
+                "kind": "NO",
+                "tag": "LatheReady",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lv897e12c",
+                "kind": "NO",
+                "tag": "SteppeReady",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ly5mtqs2d",
+                "kind": "COIL",
+                "tag": "Ready",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lfn95ka2k",
+          "comment": "Rung 18 | 2 Events and faults: fresh Start accepted (5.1)",
+          "body": {
+            "t": "S",
+            "id": "ldiyaw82f",
+            "items": [
+              {
+                "t": "E",
+                "id": "lihkh2j2g",
+                "kind": "NO",
+                "tag": "Ready",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lqbhxur2h",
+                "kind": "NO",
+                "tag": "StartPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l85e6nw2i",
+                "kind": "NC",
+                "tag": "PrevStart",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lej6e4f2j",
+                "kind": "COIL",
+                "tag": "StartOK",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lon7h612r",
+          "comment": "Rung 19 | 2 Events and faults: first insertion complete (5.2)",
+          "body": {
+            "t": "S",
+            "id": "lz0w49q2l",
+            "items": [
+              {
+                "t": "E",
+                "id": "lww5ttm2m",
+                "kind": "NO",
+                "tag": "S3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lj5ugvx2n",
+                "kind": "NO",
+                "tag": "LatheSeen",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lwgc8au2o",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l7e3af92p",
+                "kind": "NO",
+                "tag": "DwellLathe.Q",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l301sal2q",
+                "kind": "COIL",
+                "tag": "LatheDone",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lwidv2l2y",
+          "comment": "Rung 20 | 2 Events and faults: second insertion complete (5.2)",
+          "body": {
+            "t": "S",
+            "id": "lcuvirv2s",
+            "items": [
+              {
+                "t": "E",
+                "id": "lc17wkq2t",
+                "kind": "NO",
+                "tag": "S4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ld8w6r32u",
+                "kind": "NO",
+                "tag": "SteppeSeen",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ld74sds2v",
+                "kind": "NO",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "le0qm2e2w",
+                "kind": "NO",
+                "tag": "DwellSteppe.Q",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lx5ioyu2x",
+                "kind": "COIL",
+                "tag": "SteppeDone",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lhg421o3a",
+          "comment": "Rung 21 | 2 Events and faults: fresh PASS (5.3)",
+          "body": {
+            "t": "S",
+            "id": "lyerfiz2z",
+            "items": [
+              {
+                "t": "E",
+                "id": "l8roa2d30",
+                "kind": "NO",
+                "tag": "S5",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l9pxdlz31",
+                "kind": "NO",
+                "tag": "RunPermission",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l1q3hgm32",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lb10uy233",
+                "kind": "NO",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l9d9gzj34",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "low529g35",
+                "kind": "NO",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lzxirzi36",
+                "kind": "NO",
+                "tag": "PassPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lhjz7up38",
+                "kind": "NC",
+                "tag": "FailPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lkuijw439",
+                "kind": "COIL",
+                "tag": "PassEvent",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l5bbgej3m",
+          "comment": "Rung 22 | 2 Events and faults: fresh FAIL (5.3)",
+          "body": {
+            "t": "S",
+            "id": "l2pen6f3b",
+            "items": [
+              {
+                "t": "E",
+                "id": "lmw7r513c",
+                "kind": "NO",
+                "tag": "S5",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l81o9j43d",
+                "kind": "NO",
+                "tag": "RunPermission",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l4r2kt03e",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lxdof4a3f",
+                "kind": "NO",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l3n8fe83g",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ls0aphw3h",
+                "kind": "NO",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l873ixj3i",
+                "kind": "NO",
+                "tag": "FailPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ldalei43j",
+                "kind": "NC",
+                "tag": "PrevFail",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lv6h2wb3k",
+                "kind": "NC",
+                "tag": "PassPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "llh2qj23l",
+                "kind": "COIL",
+                "tag": "FailEvent",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l11ww8p3w",
+          "comment": "Rung 23 | 2 Events and faults: exactly one result stored (5.4)",
+          "body": {
+            "t": "S",
+            "id": "liyy6j73n",
+            "items": [
+              {
+                "t": "P",
+                "id": "l7lgm2i3u",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "luq8l453o",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "limnv3g3p",
+                        "kind": "NO",
+                        "tag": "ValidPass",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lh5sbv53q",
+                        "kind": "NC",
+                        "tag": "ValidFail",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lwthx8w3r",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lzwljwu3s",
+                        "kind": "NO",
+                        "tag": "ValidFail",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lhtos203t",
+                        "kind": "NC",
+                        "tag": "ValidPass",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "l6gnkcu3v",
+                "kind": "COIL",
+                "tag": "ValidDecision",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lfloutw4e",
+          "comment": "Rung 24 | 2 Events and faults: A, active cycle (5.4)",
+          "body": {
+            "t": "S",
+            "id": "l0jizry3x",
+            "items": [
+              {
+                "t": "P",
+                "id": "l8t4eyq4c",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "lbznk843y",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lyvwtc53z",
+                        "kind": "NO",
+                        "tag": "S1",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lpfk9iv40",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l0egilg41",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lmcvcj842",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lyudqg643",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lcerdoi44",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l4ucb5f45",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l5vaoq246",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l1snzj247",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l6dk3cv48",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l9kpud249",
+                        "kind": "NO",
+                        "tag": "S6",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lfomy5g4a",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l9um28e4b",
+                        "kind": "NO",
+                        "tag": "S7",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lnaaqxr4d",
+                "kind": "COIL",
+                "tag": "CycleActive",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lko5y0653",
+          "comment": "Rung 25 | 2 Events and faults: W, watchdog timeout (6.2.1)",
+          "body": {
+            "t": "S",
+            "id": "ld7lmpt4f",
+            "items": [
+              {
+                "t": "P",
+                "id": "ls5i13g51",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "l0t5m264g",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "llhq7xj4h",
+                        "kind": "NO",
+                        "tag": "S1",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lw78fkw4i",
+                        "kind": "NO",
+                        "tag": "WatchLoad.Q",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l7an9kv4j",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lc72jaw4k",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "l0zerfr4l",
+                        "kind": "NO",
+                        "tag": "WatchClamp.Q",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l3k02ym4m",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lhh5ebo4n",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "l1tkax34o",
+                        "kind": "NO",
+                        "tag": "WatchLathe.Q",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lokdzpj4p",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l4843wa4q",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "l9fmk154r",
+                        "kind": "NO",
+                        "tag": "WatchSteppe.Q",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l2ck19c4s",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l5kzxw84t",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "liwry8y4u",
+                        "kind": "NO",
+                        "tag": "WatchInspect.Q",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l5j9rzh4v",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lvd6hni4w",
+                        "kind": "NO",
+                        "tag": "S6",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "llsfl3s4x",
+                        "kind": "NO",
+                        "tag": "WatchRelease.Q",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lntxhn94y",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lgbxfnb4z",
+                        "kind": "NO",
+                        "tag": "S7",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "ll5z6v250",
+                        "kind": "NO",
+                        "tag": "WatchRoute.Q",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lf19dm752",
+                "kind": "COIL",
+                "tag": "TimeoutFault",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsz9egr5x",
+          "comment": "Rung 26 | 2 Events and faults: J, required feedback missing (6.2.1)",
+          "body": {
+            "t": "S",
+            "id": "lqjwlj054",
+            "items": [
+              {
+                "t": "P",
+                "id": "lsz4bae5v",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "l8j8hwr55",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lpubuqc56",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "llx7ptv57",
+                        "kind": "NC",
+                        "tag": "BasePresent",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l4z705858",
+                    "items": [
+                      {
+                        "t": "P",
+                        "id": "luzpu775f",
+                        "branches": [
+                          {
+                            "t": "S",
+                            "id": "ld3wbd559",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lgpyewi5a",
+                                "kind": "NO",
+                                "tag": "S3",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "l4d6zte5b",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lvl0jwx5c",
+                                "kind": "NO",
+                                "tag": "S4",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "lahekjp5d",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "l18cxcn5e",
+                                "kind": "NO",
+                                "tag": "S5",
+                                "params": {}
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "P",
+                        "id": "l1394lz5k",
+                        "branches": [
+                          {
+                            "t": "S",
+                            "id": "lr227mn5g",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "loztl8b5h",
+                                "kind": "NC",
+                                "tag": "BasePresent",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "ln7aaq75i",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "ljhz4805j",
+                                "kind": "NC",
+                                "tag": "ClampFB",
+                                "params": {}
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "llycjos5l",
+                    "items": [
+                      {
+                        "t": "P",
+                        "id": "lf2inpr5q",
+                        "branches": [
+                          {
+                            "t": "S",
+                            "id": "l5pktn15m",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "liruy5t5n",
+                                "kind": "NO",
+                                "tag": "S4",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "la8xk9b5o",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lmv6f5f5p",
+                                "kind": "NO",
+                                "tag": "S5",
+                                "params": {}
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "E",
+                        "id": "lxhc4b05r",
+                        "kind": "NC",
+                        "tag": "LatheSeated",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lr37yd15s",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l80kemh5t",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lddytmv5u",
+                        "kind": "NC",
+                        "tag": "SteppeSeated",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "li9ps7r5w",
+                "kind": "COIL",
+                "tag": "FeedbackFault",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lonskf16h",
+          "comment": "Rung 27 | 2 Events and faults: K, premature seating (6.2.1)",
+          "body": {
+            "t": "S",
+            "id": "leee4kx5y",
+            "items": [
+              {
+                "t": "P",
+                "id": "lqkgkln6f",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "loql6ej5z",
+                    "items": [
+                      {
+                        "t": "P",
+                        "id": "lt4xk3h64",
+                        "branches": [
+                          {
+                            "t": "S",
+                            "id": "lqctblk60",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lmxqvcz61",
+                                "kind": "NO",
+                                "tag": "S1",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "l14bsde62",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lzqxnmb63",
+                                "kind": "NO",
+                                "tag": "S2",
+                                "params": {}
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "E",
+                        "id": "l3j0spb65",
+                        "kind": "NO",
+                        "tag": "LatheSeated",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "liwdc6g66",
+                    "items": [
+                      {
+                        "t": "P",
+                        "id": "le8rv496d",
+                        "branches": [
+                          {
+                            "t": "S",
+                            "id": "lei29b367",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lt69kn068",
+                                "kind": "NO",
+                                "tag": "S1",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "l9ogiqj69",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "li8ti3l6a",
+                                "kind": "NO",
+                                "tag": "S2",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "lj9fbgk6b",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "l0lidup6c",
+                                "kind": "NO",
+                                "tag": "S3",
+                                "params": {}
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "E",
+                        "id": "lauj6346e",
+                        "kind": "NO",
+                        "tag": "SteppeSeated",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "ll1b0946g",
+                "kind": "COIL",
+                "tag": "EarlySeatFault",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "llz524471",
+          "comment": "Rung 28 | 2 Events and faults: I, invalid insertion entry (6.2.1)",
+          "body": {
+            "t": "S",
+            "id": "l07onog6i",
+            "items": [
+              {
+                "t": "P",
+                "id": "lqdaz2i6z",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "lvom1xe6j",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l8mnw2u6k",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "led3vez6l",
+                        "kind": "NO",
+                        "tag": "BasePresent",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lnj3lfd6m",
+                        "kind": "NO",
+                        "tag": "ClampFB",
+                        "params": {}
+                      },
+                      {
+                        "t": "P",
+                        "id": "lc3g3lq6r",
+                        "branches": [
+                          {
+                            "t": "S",
+                            "id": "lywb8146n",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lod6sef6o",
+                                "kind": "NC",
+                                "tag": "LatheReady",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "l7qukof6p",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "l3zcc166q",
+                                "kind": "NO",
+                                "tag": "LatheSeated",
+                                "params": {}
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lvc1n7n6s",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l2f0rx76t",
+                        "kind": "NO",
+                        "tag": "LatheDone",
+                        "params": {}
+                      },
+                      {
+                        "t": "P",
+                        "id": "lgzizdw6y",
+                        "branches": [
+                          {
+                            "t": "S",
+                            "id": "llsta1t6u",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "l2dakea6v",
+                                "kind": "NC",
+                                "tag": "SteppeReady",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "lzljby96w",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lzchdfw6x",
+                                "kind": "NO",
+                                "tag": "SteppeSeated",
+                                "params": {}
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lb3ixb470",
+                "kind": "COIL",
+                "tag": "EntryFault",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "ll0egxo7j",
+          "comment": "Rung 29 | 2 Events and faults: Q, invalid quality decision (6.2.1)",
+          "body": {
+            "t": "S",
+            "id": "l2njc7672",
+            "items": [
+              {
+                "t": "P",
+                "id": "llm90ey7h",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "l3n9hsg73",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l0iwbmo74",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lc5wikb75",
+                        "kind": "NO",
+                        "tag": "PassPB",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lemtib176",
+                        "kind": "NO",
+                        "tag": "FailPB",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lwff10l77",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lydqebq78",
+                        "kind": "NO",
+                        "tag": "ValidPass",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lc0321o79",
+                        "kind": "NO",
+                        "tag": "ValidFail",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l0pio897a",
+                    "items": [
+                      {
+                        "t": "P",
+                        "id": "l9l74kx7f",
+                        "branches": [
+                          {
+                            "t": "S",
+                            "id": "l3j6ukp7b",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lpv4bs17c",
+                                "kind": "NO",
+                                "tag": "S6",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "ljvjy697d",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "l7ao5re7e",
+                                "kind": "NO",
+                                "tag": "S7",
+                                "params": {}
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "t": "E",
+                        "id": "lrex9yg7g",
+                        "kind": "NC",
+                        "tag": "ValidDecision",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "le735x67i",
+                "kind": "COIL",
+                "tag": "DecisionFault",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l4msjcl82",
+          "comment": "Rung 30 | 2 Events and faults: any fault in an active cycle (rule R09)",
+          "body": {
+            "t": "S",
+            "id": "lizmrks7k",
+            "items": [
+              {
+                "t": "E",
+                "id": "lza0ues7l",
+                "kind": "NO",
+                "tag": "CycleActive",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "long2r680",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "l8ammrp7m",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ls2kbz67n",
+                        "kind": "NO",
+                        "tag": "StopPB",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "liu4xqv7o",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lv3lp2v7p",
+                        "kind": "NC",
+                        "tag": "PermitOK",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "ljq34bi7q",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lk4oguw7r",
+                        "kind": "NO",
+                        "tag": "TimeoutFault",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lua4ffg7s",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l1iwc3z7t",
+                        "kind": "NO",
+                        "tag": "FeedbackFault",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l8z0o547u",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lrdpity7v",
+                        "kind": "NO",
+                        "tag": "EarlySeatFault",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lt4e7ph7w",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ly00ldk7x",
+                        "kind": "NO",
+                        "tag": "EntryFault",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lf7lo3y7y",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lhp4i2u7z",
+                        "kind": "NO",
+                        "tag": "DecisionFault",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "l7uvpvh81",
+                "kind": "COIL",
+                "tag": "FaultRequest",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "li3dob887",
+          "comment": "Rung 31 | 2 Events and faults: cycle aborted, one scan (rule R09)",
+          "body": {
+            "t": "S",
+            "id": "llxgj3283",
+            "items": [
+              {
+                "t": "E",
+                "id": "lyok6be84",
+                "kind": "NO",
+                "tag": "CycleActive",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lys1l9o85",
+                "kind": "NO",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lo7rwu186",
+                "kind": "COIL",
+                "tag": "AbortEvent",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lvglrfi8k",
+          "comment": "Rung 32 | 2 Events and faults: E, departure confirmed (5.4)",
+          "body": {
+            "t": "S",
+            "id": "luwj2ly88",
+            "items": [
+              {
+                "t": "E",
+                "id": "lx84h5h89",
+                "kind": "NO",
+                "tag": "S7",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lm6pi878a",
+                "kind": "NO",
+                "tag": "RunPermission",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lu8pxqr8b",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "l6hlh6c8h",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "lz1s3bj8c",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ljhz7898d",
+                        "kind": "NO",
+                        "tag": "ExitSeen",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lv3f1md8e",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l21gpgc8f",
+                        "kind": "NO",
+                        "tag": "ExitPB",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lqcw23o8g",
+                        "kind": "NC",
+                        "tag": "PrevExit",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lc8we0z8i",
+                "kind": "NO",
+                "tag": "ClearCell",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ltm5o608j",
+                "kind": "COIL",
+                "tag": "ExitOK",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lief8hh8q",
+          "comment": "Rung 33 | 2 Events and faults: accepted product complete, one scan (rule R08)",
+          "body": {
+            "t": "S",
+            "id": "l50asdv8l",
+            "items": [
+              {
+                "t": "E",
+                "id": "l8yii6i8m",
+                "kind": "NO",
+                "tag": "ExitOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ldgw2148n",
+                "kind": "NO",
+                "tag": "ValidPass",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lgquvtz8o",
+                "kind": "NC",
+                "tag": "ValidFail",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lylfy9u8p",
+                "kind": "COIL",
+                "tag": "CompleteGood",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lt6o4vy8w",
+          "comment": "Rung 34 | 2 Events and faults: rejected product complete, one scan (rule R08)",
+          "body": {
+            "t": "S",
+            "id": "lzr44bj8r",
+            "items": [
+              {
+                "t": "E",
+                "id": "l57z6n38s",
+                "kind": "NO",
+                "tag": "ExitOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lpalwjl8t",
+                "kind": "NO",
+                "tag": "ValidFail",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lcbt8308u",
+                "kind": "NC",
+                "tag": "ValidPass",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lxkz7lt8v",
+                "kind": "COIL",
+                "tag": "CompleteReject",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lqta41r96",
+          "comment": "Rung 35 | 2 Events and faults: Reset conditions (6.3)",
+          "body": {
+            "t": "S",
+            "id": "lag26qf8x",
+            "items": [
+              {
+                "t": "E",
+                "id": "lb9u7cs8y",
+                "kind": "NO",
+                "tag": "PermitOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l8q1pha8z",
+                "kind": "NC",
+                "tag": "StopPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l27kisa90",
+                "kind": "NO",
+                "tag": "ClearCell",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lpescoa91",
+                "kind": "NC",
+                "tag": "StartPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lnzx5fj92",
+                "kind": "NC",
+                "tag": "PassPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l1zme3r93",
+                "kind": "NC",
+                "tag": "FailPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lynhzrq94",
+                "kind": "NC",
+                "tag": "ExitPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l2mx1q795",
+                "kind": "COIL",
+                "tag": "ResetOK",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lgtpz8z9n",
+          "comment": "Rung 36 | 3 State changes: next state S0 (rule R08, rule R10, or stay)",
+          "body": {
+            "t": "S",
+            "id": "l843p3a97",
+            "items": [
+              {
+                "t": "E",
+                "id": "lyk8rmw98",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "lir6onb9l",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "ls3293w99",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l8x81r29a",
+                        "kind": "NO",
+                        "tag": "S0",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lgmpd969b",
+                        "kind": "NC",
+                        "tag": "StartOK",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lasmev59c",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ll6dpxf9d",
+                        "kind": "NO",
+                        "tag": "CompleteGood",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lzp07k69e",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ln6hryr9f",
+                        "kind": "NO",
+                        "tag": "CompleteReject",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lyn2tfc9g",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ljhu0gi9h",
+                        "kind": "NO",
+                        "tag": "SF",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lw6jzet9i",
+                        "kind": "NO",
+                        "tag": "ResetOK",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lrh00sa9j",
+                        "kind": "NO",
+                        "tag": "ResetPB",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lsiynxc9k",
+                        "kind": "NC",
+                        "tag": "PrevReset",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lsqmtuu9m",
+                "kind": "COIL",
+                "tag": "NextS0",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lwh006d9x",
+          "comment": "Rung 37 | 3 State changes: next state S1 (rule R01, or stay)",
+          "body": {
+            "t": "S",
+            "id": "luhpe0v9o",
+            "items": [
+              {
+                "t": "E",
+                "id": "ll10olo9p",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "l3yshtu9v",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "l0l16sv9q",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lrkv3d39r",
+                        "kind": "NO",
+                        "tag": "StartOK",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lrs5gr69s",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l1lnnhj9t",
+                        "kind": "NO",
+                        "tag": "S1",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lmfuobn9u",
+                        "kind": "NC",
+                        "tag": "BasePresent",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lxipeyn9w",
+                "kind": "COIL",
+                "tag": "NextS1",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lyipftgag",
+          "comment": "Rung 38 | 3 State changes: next state S2 (rule R02, or stay)",
+          "body": {
+            "t": "S",
+            "id": "lgdl8bf9y",
+            "items": [
+              {
+                "t": "E",
+                "id": "lbmz16b9z",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "l4as8ocae",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "ljt6b79a0",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lvha15aa1",
+                        "kind": "NO",
+                        "tag": "S1",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "ld7mzgra2",
+                        "kind": "NO",
+                        "tag": "BasePresent",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lxv87vca3",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "llcbpxga4",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      },
+                      {
+                        "t": "P",
+                        "id": "l3ymzssad",
+                        "branches": [
+                          {
+                            "t": "S",
+                            "id": "lhpoic4a5",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lzpvdeva6",
+                                "kind": "NC",
+                                "tag": "ClampFB",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "lqgv2o9a7",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lc6s9sxa8",
+                                "kind": "NC",
+                                "tag": "BasePresent",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "lhnlfzia9",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "l1fjh5xaa",
+                                "kind": "NC",
+                                "tag": "LatheReady",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "li3q1mvab",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "l42chmxac",
+                                "kind": "NO",
+                                "tag": "LatheSeated",
+                                "params": {}
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lhh5ecfaf",
+                "kind": "COIL",
+                "tag": "NextS2",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lev16lib0",
+          "comment": "Rung 39 | 3 State changes: next state S3 (rule R03, or stay)",
+          "body": {
+            "t": "S",
+            "id": "l5a69bfah",
+            "items": [
+              {
+                "t": "E",
+                "id": "lwru0n3ai",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "l4h2gduay",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "l01h9itaj",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l7e3y5iak",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lyh1ct7al",
+                        "kind": "NO",
+                        "tag": "ClampFB",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lev6kmfam",
+                        "kind": "NO",
+                        "tag": "BasePresent",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "l0dsfa3an",
+                        "kind": "NO",
+                        "tag": "LatheReady",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "l1q2s0qao",
+                        "kind": "NC",
+                        "tag": "LatheSeated",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l1d9bvlap",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ln2mkjmaq",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      },
+                      {
+                        "t": "P",
+                        "id": "lleck5sax",
+                        "branches": [
+                          {
+                            "t": "S",
+                            "id": "l5ouvcmar",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "l0xif3das",
+                                "kind": "NC",
+                                "tag": "LatheDone",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "llqe1zeat",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "l1gy2idau",
+                                "kind": "NC",
+                                "tag": "SteppeReady",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "l8lxiyyav",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "l8j35hkaw",
+                                "kind": "NO",
+                                "tag": "SteppeSeated",
+                                "params": {}
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lww79v8az",
+                "kind": "COIL",
+                "tag": "NextS3",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l5dqkbsbc",
+          "comment": "Rung 40 | 3 State changes: next state S4 (rule R04, or stay)",
+          "body": {
+            "t": "S",
+            "id": "lml1bnxb1",
+            "items": [
+              {
+                "t": "E",
+                "id": "li8p8z4b2",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "le8ypnpba",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "lcnxg52b3",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lo7tj9ab4",
+                        "kind": "NO",
+                        "tag": "LatheDone",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "ldh6sjob5",
+                        "kind": "NO",
+                        "tag": "SteppeReady",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lpwtplgb6",
+                        "kind": "NC",
+                        "tag": "SteppeSeated",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lxpgncxb7",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l03s8eeb8",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "ld5p5k3b9",
+                        "kind": "NC",
+                        "tag": "SteppeDone",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lxj6p59bb",
+                "kind": "COIL",
+                "tag": "NextS4",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l6k4ownbn",
+          "comment": "Rung 41 | 3 State changes: next state S5 (rule R05, or stay)",
+          "body": {
+            "t": "S",
+            "id": "l8aw7ajbd",
+            "items": [
+              {
+                "t": "E",
+                "id": "luj7rpibe",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "ls2bi0bbl",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "l8ra8fkbf",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l8z4yibbg",
+                        "kind": "NO",
+                        "tag": "SteppeDone",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lmsc015bh",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lzcqgvgbi",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lxn70zbbj",
+                        "kind": "NC",
+                        "tag": "PassEvent",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "ltktzngbk",
+                        "kind": "NC",
+                        "tag": "FailEvent",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lc8ux9nbm",
+                "kind": "COIL",
+                "tag": "NextS5",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lvebdkxc3",
+          "comment": "Rung 42 | 3 State changes: next state S6 (rule R06, or stay)",
+          "body": {
+            "t": "S",
+            "id": "lca3u9ybo",
+            "items": [
+              {
+                "t": "E",
+                "id": "l1k5vs9bp",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "lmof97lc1",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "log48hcbq",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l8ew59pbr",
+                        "kind": "NO",
+                        "tag": "PassEvent",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lredyaobs",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lykf2m1bt",
+                        "kind": "NO",
+                        "tag": "FailEvent",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lzvibsibu",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l7szrzfbv",
+                        "kind": "NO",
+                        "tag": "S6",
+                        "params": {}
+                      },
+                      {
+                        "t": "P",
+                        "id": "lck53orc0",
+                        "branches": [
+                          {
+                            "t": "S",
+                            "id": "lgc34rrbw",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "l902k3ubx",
+                                "kind": "NO",
+                                "tag": "ClampFB",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "ld5sy1zby",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lvwdr0sbz",
+                                "kind": "NC",
+                                "tag": "ValidDecision",
+                                "params": {}
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lnzrdg4c2",
+                "kind": "COIL",
+                "tag": "NextS6",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lqvxk6acg",
+          "comment": "Rung 43 | 3 State changes: next state S7 (rule R07, or stay)",
+          "body": {
+            "t": "S",
+            "id": "lslkg3ic4",
+            "items": [
+              {
+                "t": "E",
+                "id": "lafj3zxc5",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "lzm13ntce",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "lyj2l4hc6",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lgzwje5c7",
+                        "kind": "NO",
+                        "tag": "S6",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lu4cnwdc8",
+                        "kind": "NC",
+                        "tag": "ClampFB",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "l8qdb1ac9",
+                        "kind": "NO",
+                        "tag": "ValidDecision",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "ll54pnyca",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lyf2p29cb",
+                        "kind": "NO",
+                        "tag": "S7",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "lugj0ddcc",
+                        "kind": "NC",
+                        "tag": "CompleteGood",
+                        "params": {}
+                      },
+                      {
+                        "t": "E",
+                        "id": "l9eikwkcd",
+                        "kind": "NC",
+                        "tag": "CompleteReject",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lugqi7lcf",
+                "kind": "COIL",
+                "tag": "NextS7",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lffzwkxcv",
+          "comment": "Rung 44 | 3 State changes: next state SF (rule R09, or stay until Reset)",
+          "body": {
+            "t": "S",
+            "id": "lqsfs17ch",
+            "items": [
+              {
+                "t": "P",
+                "id": "ln38pm4ct",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "lj7v2d6ci",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lnj0sfgcj",
+                        "kind": "NO",
+                        "tag": "FaultRequest",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lk1602qck",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lqe4hqlcl",
+                        "kind": "NO",
+                        "tag": "SF",
+                        "params": {}
+                      },
+                      {
+                        "t": "P",
+                        "id": "ls8yvc5cs",
+                        "branches": [
+                          {
+                            "t": "S",
+                            "id": "lx48ip7cm",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lqr48swcn",
+                                "kind": "NC",
+                                "tag": "ResetOK",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "lq9zecvco",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "ln7t3ngcp",
+                                "kind": "NC",
+                                "tag": "ResetPB",
+                                "params": {}
+                              }
+                            ]
+                          },
+                          {
+                            "t": "S",
+                            "id": "lg00igncq",
+                            "items": [
+                              {
+                                "t": "E",
+                                "id": "lqyz3sacr",
+                                "kind": "NO",
+                                "tag": "PrevReset",
+                                "params": {}
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "llwzkogcu",
+                "kind": "COIL",
+                "tag": "NextSF",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lhtcvm4d0",
+          "comment": "Rung 45 | 3 State changes: clear ExitSeen on entry to S7 (7.1)",
+          "body": {
+            "t": "S",
+            "id": "l4lfb6acw",
+            "items": [
+              {
+                "t": "E",
+                "id": "ldrjhkxcx",
+                "kind": "NO",
+                "tag": "S6",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lckpyz3cy",
+                "kind": "NO",
+                "tag": "NextS7",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lq381zocz",
+                "kind": "RESET",
+                "tag": "ExitSeen",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lld0fe8d4",
+          "comment": "Rung 46 | 3 State changes: latch the fault (rule R09)",
+          "body": {
+            "t": "S",
+            "id": "l70hxocd1",
+            "items": [
+              {
+                "t": "E",
+                "id": "li6qt7xd2",
+                "kind": "NO",
+                "tag": "NextSF",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lm5qvxad3",
+                "kind": "SET",
+                "tag": "FaultLatched",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lt5u3jbd9",
+          "comment": "Rung 47 | 3 State changes: Reset accepted, clear the fault (rule R10)",
+          "body": {
+            "t": "S",
+            "id": "ld74gdbd5",
+            "items": [
+              {
+                "t": "E",
+                "id": "lkmuci4d6",
+                "kind": "NO",
+                "tag": "SF",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "leekpqyd7",
+                "kind": "NO",
+                "tag": "NextS0",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lelfb56d8",
+                "kind": "RESET",
+                "tag": "FaultLatched",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm0jfufdd",
+          "comment": "Rung 48 | 3 State changes: update state S0 (10.2)",
+          "body": {
+            "t": "S",
+            "id": "lizne5bda",
+            "items": [
+              {
+                "t": "E",
+                "id": "lhrvacudb",
+                "kind": "NO",
+                "tag": "NextS0",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l7t4ihndc",
+                "kind": "COIL",
+                "tag": "S0",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lnvqfgcdh",
+          "comment": "Rung 49 | 3 State changes: update state S1 (10.2)",
+          "body": {
+            "t": "S",
+            "id": "l9mvetjde",
+            "items": [
+              {
+                "t": "E",
+                "id": "l95dvladf",
+                "kind": "NO",
+                "tag": "NextS1",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l4m5piadg",
+                "kind": "COIL",
+                "tag": "S1",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "ln9nasidl",
+          "comment": "Rung 50 | 3 State changes: update state S2 (10.2)",
+          "body": {
+            "t": "S",
+            "id": "l4v61zddi",
+            "items": [
+              {
+                "t": "E",
+                "id": "lcwp889dj",
+                "kind": "NO",
+                "tag": "NextS2",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l3tnchcdk",
+                "kind": "COIL",
+                "tag": "S2",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l97up7gdp",
+          "comment": "Rung 51 | 3 State changes: update state S3 (10.2)",
+          "body": {
+            "t": "S",
+            "id": "ltc2uzkdm",
+            "items": [
+              {
+                "t": "E",
+                "id": "lm2grvidn",
+                "kind": "NO",
+                "tag": "NextS3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lh4d87cdo",
+                "kind": "COIL",
+                "tag": "S3",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "ltlzja7dt",
+          "comment": "Rung 52 | 3 State changes: update state S4 (10.2)",
+          "body": {
+            "t": "S",
+            "id": "l83mrosdq",
+            "items": [
+              {
+                "t": "E",
+                "id": "lgzpaqsdr",
+                "kind": "NO",
+                "tag": "NextS4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l5wuz87ds",
+                "kind": "COIL",
+                "tag": "S4",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lw87iv0dx",
+          "comment": "Rung 53 | 3 State changes: update state S5 (10.2)",
+          "body": {
+            "t": "S",
+            "id": "l2vbu82du",
+            "items": [
+              {
+                "t": "E",
+                "id": "llkfj08dv",
+                "kind": "NO",
+                "tag": "NextS5",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lqpqw91dw",
+                "kind": "COIL",
+                "tag": "S5",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsywt00e1",
+          "comment": "Rung 54 | 3 State changes: update state S6 (10.2)",
+          "body": {
+            "t": "S",
+            "id": "lmv0k0qdy",
+            "items": [
+              {
+                "t": "E",
+                "id": "lq0bnnfdz",
+                "kind": "NO",
+                "tag": "NextS6",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lso755oe0",
+                "kind": "COIL",
+                "tag": "S6",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lrifsihe5",
+          "comment": "Rung 55 | 3 State changes: update state S7 (10.2)",
+          "body": {
+            "t": "S",
+            "id": "l9eqplre2",
+            "items": [
+              {
+                "t": "E",
+                "id": "lua1gexe3",
+                "kind": "NO",
+                "tag": "NextS7",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lupnmmqe4",
+                "kind": "COIL",
+                "tag": "S7",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lknbg6ee9",
+          "comment": "Rung 56 | 3 State changes: update state SF (10.2)",
+          "body": {
+            "t": "S",
+            "id": "l95c72me6",
+            "items": [
+              {
+                "t": "E",
+                "id": "l0ank9ve7",
+                "kind": "NO",
+                "tag": "NextSF",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lbzhlc4e8",
+                "kind": "COIL",
+                "tag": "SF",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l1xqaoleg",
+          "comment": "Rung 57 | 4 Outputs: G, process commands allowed (6.1)",
+          "body": {
+            "t": "S",
+            "id": "lomrfdjea",
+            "items": [
+              {
+                "t": "E",
+                "id": "lsg1j2ceb",
+                "kind": "NO",
+                "tag": "PermitOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ltslcs6ec",
+                "kind": "NC",
+                "tag": "StopPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lce4ys7ed",
+                "kind": "NC",
+                "tag": "FaultLatched",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lwyle5kee",
+                "kind": "NC",
+                "tag": "FaultRequest",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l6pqc2hef",
+                "kind": "COIL",
+                "tag": "CommandsOK",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l3k1xu6em",
+          "comment": "Rung 58 | 4 Outputs: feed milled part (6.1)",
+          "body": {
+            "t": "S",
+            "id": "lxdf5igeh",
+            "items": [
+              {
+                "t": "E",
+                "id": "l29nny5ei",
+                "kind": "NO",
+                "tag": "CommandsOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lxqc61oej",
+                "kind": "NO",
+                "tag": "S1",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l5c7tc7ek",
+                "kind": "NC",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lgnm07rel",
+                "kind": "COIL",
+                "tag": "FeedBase",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l1jydy6f0",
+          "comment": "Rung 59 | 4 Outputs: clamp (6.1)",
+          "body": {
+            "t": "S",
+            "id": "l24b60pen",
+            "items": [
+              {
+                "t": "E",
+                "id": "lwagylveo",
+                "kind": "NO",
+                "tag": "CommandsOK",
+                "params": {}
+              },
+              {
+                "t": "P",
+                "id": "lrzcu1aex",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "laleyupep",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "litq3oleq",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "liiaisqer",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lvk1uktes",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "linofsjet",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l0balsfeu",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l44l0wsev",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l4azg5aew",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "liknhgkey",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l9qyztyez",
+                "kind": "COIL",
+                "tag": "ClampCmd",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "ltp1gylf7",
+          "comment": "Rung 60 | 4 Outputs: insert turned part (6.1)",
+          "body": {
+            "t": "S",
+            "id": "lotxbobf1",
+            "items": [
+              {
+                "t": "E",
+                "id": "lam16ezf2",
+                "kind": "NO",
+                "tag": "CommandsOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lep1t8rf3",
+                "kind": "NO",
+                "tag": "S3",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lcozs3gf4",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lb9sn8nf5",
+                "kind": "NO",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l2l5wzzf6",
+                "kind": "COIL",
+                "tag": "InsertLathe",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lm9f9xrff",
+          "comment": "Rung 61 | 4 Outputs: insert printed part (6.1)",
+          "body": {
+            "t": "S",
+            "id": "lmgz1ruf8",
+            "items": [
+              {
+                "t": "E",
+                "id": "lou2dvnf9",
+                "kind": "NO",
+                "tag": "CommandsOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ld3p9l7fa",
+                "kind": "NO",
+                "tag": "S4",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lkinytqfb",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "laj66cmfc",
+                "kind": "NO",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lceorn0fd",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "llf7fswfe",
+                "kind": "COIL",
+                "tag": "InsertSteppe",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lkk6s67fo",
+          "comment": "Rung 62 | 4 Outputs: inspection (6.1)",
+          "body": {
+            "t": "S",
+            "id": "lz3ysz4fg",
+            "items": [
+              {
+                "t": "E",
+                "id": "l2qg977fh",
+                "kind": "NO",
+                "tag": "CommandsOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l5fsnk6fi",
+                "kind": "NO",
+                "tag": "S5",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l0iq0erfj",
+                "kind": "NO",
+                "tag": "BasePresent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lsconjrfk",
+                "kind": "NO",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l2b53i1fl",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lrvc514fm",
+                "kind": "NO",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l9h6q8lfn",
+                "kind": "COIL",
+                "tag": "InspectCmd",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lhmr6wnfw",
+          "comment": "Rung 63 | 4 Outputs: good route (6.1)",
+          "body": {
+            "t": "S",
+            "id": "le66chbfp",
+            "items": [
+              {
+                "t": "E",
+                "id": "lak7q4afq",
+                "kind": "NO",
+                "tag": "CommandsOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lybu614fr",
+                "kind": "NO",
+                "tag": "S7",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ldoen4zfs",
+                "kind": "NC",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lkgw5caft",
+                "kind": "NO",
+                "tag": "ValidPass",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lyhgha1fu",
+                "kind": "NC",
+                "tag": "ValidFail",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lv6os0dfv",
+                "kind": "COIL",
+                "tag": "GoodRoute",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lc27xd6g4",
+          "comment": "Rung 64 | 4 Outputs: reject route (6.1)",
+          "body": {
+            "t": "S",
+            "id": "l252czifx",
+            "items": [
+              {
+                "t": "E",
+                "id": "lakwvu4fy",
+                "kind": "NO",
+                "tag": "CommandsOK",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lnev27ofz",
+                "kind": "NO",
+                "tag": "S7",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lglzaemg0",
+                "kind": "NC",
+                "tag": "ClampFB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l92wyxyg1",
+                "kind": "NO",
+                "tag": "ValidFail",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l0jz4s8g2",
+                "kind": "NC",
+                "tag": "ValidPass",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l2qigntg3",
+                "kind": "COIL",
+                "tag": "RejectRoute",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lcvtkyhg8",
+          "comment": "Rung 65 | 4 Outputs: alarm (6.1)",
+          "body": {
+            "t": "S",
+            "id": "lhos01jg5",
+            "items": [
+              {
+                "t": "E",
+                "id": "lzyt8mrg6",
+                "kind": "NO",
+                "tag": "FaultLatched",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l9t8hagg7",
+                "kind": "COIL",
+                "tag": "Alarm",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l40y8n4gd",
+          "comment": "Rung 66 | 4 Outputs: ready lamp, S0 checked again after the state update (6.1, 10.2)",
+          "body": {
+            "t": "S",
+            "id": "lhvs3wpg9",
+            "items": [
+              {
+                "t": "E",
+                "id": "lwhiua0ga",
+                "kind": "NO",
+                "tag": "Ready",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ljvinwrgb",
+                "kind": "NO",
+                "tag": "S0",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l93ejeqgc",
+                "kind": "COIL",
+                "tag": "ReadyLamp",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lyywmwfgv",
+          "comment": "Rung 67 | 4 Outputs: busy lamp (6.1)",
+          "body": {
+            "t": "S",
+            "id": "lfdktmbge",
+            "items": [
+              {
+                "t": "P",
+                "id": "ljcvr2ggt",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "ll1qssmgf",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lna77w7gg",
+                        "kind": "NO",
+                        "tag": "S1",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lfs0jxmgh",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lo4rw7mgi",
+                        "kind": "NO",
+                        "tag": "S2",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l6znf0zgj",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l9zmourgk",
+                        "kind": "NO",
+                        "tag": "S3",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lsgfil5gl",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lgm1h64gm",
+                        "kind": "NO",
+                        "tag": "S4",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l6z1xhegn",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "li8b1p3go",
+                        "kind": "NO",
+                        "tag": "S5",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "ld4trqagp",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ltfs74jgq",
+                        "kind": "NO",
+                        "tag": "S6",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l28chcjgr",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lkju53mgs",
+                        "kind": "NO",
+                        "tag": "S7",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "E",
+                "id": "lx0qrlwgu",
+                "kind": "COIL",
+                "tag": "BusyLamp",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lf2ksf0h0",
+          "comment": "Rung 68 | 5 Memory and counters: store PASS (rule R06)",
+          "body": {
+            "t": "S",
+            "id": "ljh4ye3gw",
+            "items": [
+              {
+                "t": "E",
+                "id": "lh5g7r4gx",
+                "kind": "NO",
+                "tag": "PassEvent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l2d45zrgy",
+                "kind": "NO",
+                "tag": "NextS6",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lxml9nqgz",
+                "kind": "SET",
+                "tag": "ValidPass",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l7wgvfgh5",
+          "comment": "Rung 69 | 5 Memory and counters: store FAIL (rule R06)",
+          "body": {
+            "t": "S",
+            "id": "lky3fanh1",
+            "items": [
+              {
+                "t": "E",
+                "id": "lj5a5mxh2",
+                "kind": "NO",
+                "tag": "FailEvent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l4xpjt9h3",
+                "kind": "NO",
+                "tag": "NextS6",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l1nnex2h4",
+                "kind": "SET",
+                "tag": "ValidFail",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsshqbgh9",
+          "comment": "Rung 70 | 5 Memory and counters: count accepted product (8.1)",
+          "body": {
+            "t": "S",
+            "id": "lfe84suh6",
+            "items": [
+              {
+                "t": "E",
+                "id": "l404lbyh7",
+                "kind": "NO",
+                "tag": "CompleteGood",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lx7p740h8",
+                "kind": "CTU",
+                "tag": "GoodCount",
+                "params": {
+                  "PV": "32767"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "ltmvqo7hd",
+          "comment": "Rung 71 | 5 Memory and counters: count rejected product (8.1)",
+          "body": {
+            "t": "S",
+            "id": "lbpgtk7ha",
+            "items": [
+              {
+                "t": "E",
+                "id": "lsne4a4hb",
+                "kind": "NO",
+                "tag": "CompleteReject",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lxwc22whc",
+                "kind": "CTU",
+                "tag": "RejectCount",
+                "params": {
+                  "PV": "32767"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "ln4beeahh",
+          "comment": "Rung 72 | 5 Memory and counters: count aborted cycle (8.1)",
+          "body": {
+            "t": "S",
+            "id": "lt12bdwhe",
+            "items": [
+              {
+                "t": "E",
+                "id": "lnicevfhf",
+                "kind": "NO",
+                "tag": "AbortEvent",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lvscznjhg",
+                "kind": "CTU",
+                "tag": "AbortCount",
+                "params": {
+                  "PV": "32767"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "lgyolvgi1",
+          "comment": "Rung 73 | 5 Memory and counters: clear cycle memory at start, completion, abort, reset (7.1)",
+          "body": {
+            "t": "S",
+            "id": "l7rt3aihi",
+            "items": [
+              {
+                "t": "P",
+                "id": "lfxzplwhp",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "lanrjbvhj",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ljvxqw7hk",
+                        "kind": "NO",
+                        "tag": "StartOK",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lwl3pl0hl",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l7nu52khm",
+                        "kind": "NO",
+                        "tag": "NextS0",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lvl9j7lhn",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "ldqt6f6ho",
+                        "kind": "NO",
+                        "tag": "NextSF",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "P",
+                "id": "lhk0alfi0",
+                "branches": [
+                  {
+                    "t": "S",
+                    "id": "lp0ykhghq",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lamclsthr",
+                        "kind": "RESET",
+                        "tag": "ValidPass",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lwi4t1ghs",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lyos39lht",
+                        "kind": "RESET",
+                        "tag": "ValidFail",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "l2c1vdchu",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "lteaf6ahv",
+                        "kind": "RESET",
+                        "tag": "LatheSeen",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lyd6oo6hw",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "la77286hx",
+                        "kind": "RESET",
+                        "tag": "SteppeSeen",
+                        "params": {}
+                      }
+                    ]
+                  },
+                  {
+                    "t": "S",
+                    "id": "lpw1hzuhy",
+                    "items": [
+                      {
+                        "t": "E",
+                        "id": "l48k4sbhz",
+                        "kind": "RESET",
+                        "tag": "ExitSeen",
+                        "params": {}
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "ldf2roli5",
+          "comment": "Rung 74 | 5 Memory and counters: previous StartPB (7.1)",
+          "body": {
+            "t": "S",
+            "id": "lnaxg0gi2",
+            "items": [
+              {
+                "t": "E",
+                "id": "ldz5gf3i3",
+                "kind": "NO",
+                "tag": "StartPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lzeqiysi4",
+                "kind": "COIL",
+                "tag": "PrevStart",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "loomt5hi9",
+          "comment": "Rung 75 | 5 Memory and counters: previous ResetPB (7.1)",
+          "body": {
+            "t": "S",
+            "id": "l5pgx91i6",
+            "items": [
+              {
+                "t": "E",
+                "id": "lwpru3xi7",
+                "kind": "NO",
+                "tag": "ResetPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "labmbpqi8",
+                "kind": "COIL",
+                "tag": "PrevReset",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "luldwnbid",
+          "comment": "Rung 76 | 5 Memory and counters: previous PassPB (7.1)",
+          "body": {
+            "t": "S",
+            "id": "lzmiqpvia",
+            "items": [
+              {
+                "t": "E",
+                "id": "ls78t4rib",
+                "kind": "NO",
+                "tag": "PassPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lj6yabzic",
+                "kind": "COIL",
+                "tag": "PrevPass",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lsioqbeih",
+          "comment": "Rung 77 | 5 Memory and counters: previous FailPB (7.1)",
+          "body": {
+            "t": "S",
+            "id": "lpj5sjiie",
+            "items": [
+              {
+                "t": "E",
+                "id": "lobjhjyif",
+                "kind": "NO",
+                "tag": "FailPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "lik6fm7ig",
+                "kind": "COIL",
+                "tag": "PrevFail",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l3m5vdyil",
+          "comment": "Rung 78 | 5 Memory and counters: previous ExitPB (7.1)",
+          "body": {
+            "t": "S",
+            "id": "l2s714nii",
+            "items": [
+              {
+                "t": "E",
+                "id": "lpxwklaij",
+                "kind": "NO",
+                "tag": "ExitPB",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l8rlm8mik",
+                "kind": "COIL",
+                "tag": "PrevExit",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "lgi5akoip",
+          "comment": "Rung 79 | 5 Memory and counters: previous LatheSeated (7.1)",
+          "body": {
+            "t": "S",
+            "id": "l2fqgorim",
+            "items": [
+              {
+                "t": "E",
+                "id": "l2w67akin",
+                "kind": "NO",
+                "tag": "LatheSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "l38hxwjio",
+                "kind": "COIL",
+                "tag": "PrevLatheSeat",
+                "params": {}
+              }
+            ]
+          }
+        },
+        {
+          "id": "l7j8rfhit",
+          "comment": "Rung 80 | 5 Memory and counters: previous SteppeSeated (7.1)",
+          "body": {
+            "t": "S",
+            "id": "lbngtl2iq",
+            "items": [
+              {
+                "t": "E",
+                "id": "lxq7czrir",
+                "kind": "NO",
+                "tag": "SteppeSeated",
+                "params": {}
+              },
+              {
+                "t": "E",
+                "id": "ldnelh1is",
+                "kind": "COIL",
+                "tag": "PrevSteppeSeat",
+                "params": {}
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "trace": []
+}
