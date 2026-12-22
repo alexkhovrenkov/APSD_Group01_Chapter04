@@ -1,19 +1,20 @@
 Criterion,H0,AI0,HAI,Source or justification
-Requirements covered (IDs or number),NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,Book Table 4.6
-Executable in LadderLab (yes/no),NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,Book Table 4.6
-Executed / passed tests,NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,Book Table 4.6
-Critical interlock violations,NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,Book Table 4.6
-Nominal cycle duration (s),NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,"Book Table 4.6; same event-relative timings for all versions"
-Rung count (descriptive only),NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,Book Table 4.6
-Human engineering time (min),NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,"Book Table 4.6; record actual time, never estimate"
-Unresolved assumptions / defects,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,Book Table 4.6
-Mandatory test coverage C_test (%),NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,"Sec. 4.7.3: 100 * n_e / 16"
-Executed-test pass rate P_test (%),N/A,N/A,N/A,"Sec. 4.7.3: 100 * n_p / n_e; undefined while n_e = 0"
-Good-product count,NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,Supplementary
-Rejected-product count,NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,Supplementary
-Aborted cycles,NOT EXECUTED,NOT EXECUTED,NOT EXECUTED,"Supplementary; recorded separately from rejects"
-Simulated yield Y_sim (%),N/A,N/A,N/A,"Sec. 4.7.3; undefined while N_good + N_reject = 0"
-Number of corrections,-,NOT AVAILABLE,NOT AVAILABLE,Supplementary
-Unsupported instructions,-,NOT AVAILABLE,NOT AVAILABLE,Supplementary
-Regression-test results,-,-,NOT EXECUTED,Supplementary
-Evidence references,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,Supplementary
+Requirements covered (IDs or number),10/10 (R01–R10),10/10 (R01–R10),10/10 (R01–R10),H0: 02_Specification/rung_register.csv; AI0: 05_AI/02_AI0_Raw_Response.md traceability table; HAI: same as AI0 plus AI0-R1 section 8. All 16 mandatory tests pass for each version. Book Table 4.6
+Executable in LadderLab (yes/no),Yes,"Yes, after translation (raw response was text only, F-01; 98 text-to-JSON translations, 0 logic corrections)",Yes,"03_PLC/H0.json, AI0.json, HAI.json load and compile in the I/O Trainer; AI0: 05_AI/06_Translation_Revision_Log.csv (AP-05); HAI: 04_Validation/traces/HAI_implementation_check.md (AP-08). Book Table 4.6"
+Executed / passed tests,"23/23 executed, 23/23 PASS (16/16 mandatory)","23/23 executed, 23/23 PASS (16/16 mandatory)","23/23 executed, 23/23 PASS (16/16 mandatory)","04_Validation/results_H0.csv, results_AI0.csv, results_HAI.csv; all run live in the I/O Trainer by the team; same frozen test_cases.csv (SHA-256 1ee8b65b…). Book Table 4.6"
+Critical interlock violations,0 observed,0 observed,0 observed,"No conflicting routes, no process command in SF, no count from a held button in any test row. H0: observed at checkpoints only (04_Validation/traces/H0_scan_traces.md). AI0: also additional checks X1–X7 13/13 PASS. HAI: also regression checks 13/13 PASS. Book Table 4.6"
+Nominal cycle duration (s),"4.55 (live, scans 29–484; operator timing differs, not a controlled comparison)","4.10 (replay, Start scan 2 to completion scan 412)","4.10 (replay, Start scan 2 to completion scan 412)","AI0 and HAI: identical scripted event timings in the official-runtime replay (traces/AI0_replay, traces/HAI_replay, T01); both dwells 2.010 s. H0: 04_Validation/traces/H0_scan_traces.md T01 (live). H0 has no replay with the same event timings. Book Table 4.6"
+Rung count (descriptive only),80,96,104 (96 + 8 new; 13 revised),03_PLC/*.json (one LD program each). Book Table 4.6
+Human engineering time (min),NOT RECORDED,NOT RECORDED,"About 82 measured (AP-08 3, AP-09 79) + AP-07 review about 45–60 estimated afterwards","HAI: 04_Validation/HAI_runsheet.md time log (file timestamps; AP-07 not measured). H0 and AI0: no time was recorded during the work, so no value is given (Book Table 4.6: record actual time, never estimate)"
+Unresolved assumptions / defects,"Watchdogs fault one scan after the preset (preset + 10 ms, recorded in the H0 trace; same behavior as AI0 finding F-03, not corrected in H0). F-02-type memory timing not checked on H0.",F-02 (seen-memories clear one scan late) and F-03 (all 7 watchdogs fault 10 ms after the preset); limitations F-04–F-09 documented; assumptions A1–A9,"None of F-02/F-03 (corrected, AP-07 to AP-09); limitations F-04–F-09 unchanged; new assumptions A10–A15 (AI0-R1); dwell still 2.010 s (C-07 rejected; meets the 2 s minimum)","H0: 04_Validation/traces/H0_scan_traces.md (method notes); AI0: 05_AI/16_AI0_Defect_Analysis_AP06.md; HAI: 05_AI/09_Human_Correction_Log.csv, 04_Validation/results_HAI_regression_checks.csv. Book Table 4.6"
+Mandatory test coverage C_test (%),100 (16/16),100 (16/16),100 (16/16),Sec. 4.7.3: 100 * n_e / 16
+Executed-test pass rate P_test (%),100 (16/16),100 (16/16),100 (16/16),Sec. 4.7.3: 100 * n_p / n_e
+Good-product count,2,2,2,"Sum of Good deltas over the 23 result rows (T01, T15). Supplementary"
+Rejected-product count,2,2,2,"Sum of Reject deltas over the 23 result rows (T02, T15). Supplementary"
+Aborted cycles,17,17,17,"Sum of Abort deltas over the 23 result rows; recorded separately from rejects. HAI live run also had 2 invalid T14a setup attempts (logged separately in traces/HAI_live_setup_attempts.csv, not counted). Supplementary"
+Simulated yield Y_sim (%),50,50,50,Sec. 4.7.3: 100 * N_good / (N_good + N_reject) = 100 * 2 / 4; the test suite deliberately contains as many FAIL as PASS cycles
+Number of corrections,-,0 logic corrections; 98 translations,"6 accepted (C-01–C-06), 1 rejected (C-07)",05_AI/06_Translation_Revision_Log.csv; 05_AI/09_Human_Correction_Log.csv. Supplementary
+Unsupported instructions,-,"0 (NO/NC contacts, coils, parallel branches, TON, CTU only; edges via previous-scan bits, no P contact or negated coil)",0 (same instruction set; compiles in LadderLab),05_AI/05_LadderLab_Compatibility.csv; 04_Validation/traces/HAI_implementation_check.md. Supplementary
+Regression-test results,-,-,"23/23 frozen tests PASS + 13/13 regression checks PASS (RC-F02a–c, RC-F03a–c, W1–W7)",04_Validation/results_HAI.csv; 04_Validation/results_HAI_regression_checks.csv (AP-09). Supplementary
+Watchdog fault time vs preset,Preset + 10 ms (H0 trace method note; e.g. T04: 10.01 s for 10 s),Preset + 10 ms in all 7 (F-03),Exactly at the preset in all 7 (delta 0 ms),H0: 04_Validation/traces/H0_scan_traces.md; AI0: traces/AI0_X_checks/F03_watchdog_boundaries.csv; HAI: traces/HAI_replay/HAI_watchdog_boundaries.csv and live RC-F03b/c. Supplementary
+Evidence references,03_PLC/H0.json (tag h0-freeze); 04_Validation/results_H0.csv; traces/H0_scan_traces.md; screenshots/H0_*,03_PLC/AI0.json; 04_Validation/results_AI0.csv; results_AI0_X_checks.csv; traces/AI0_*; screenshots/AI0_*,03_PLC/HAI.json; 04_Validation/results_HAI.csv; results_HAI_regression_checks.csv; traces/HAI_*; screenshots/HAI_*,Supplementary
