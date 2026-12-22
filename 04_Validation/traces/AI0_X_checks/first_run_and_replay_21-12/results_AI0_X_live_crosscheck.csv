@@ -1,0 +1,9 @@
+Case,Method,Initial state,Counters before (G/R/A),Counters after (G/R/A),Final state,Output(s) ON,Final scan,Observation,Verdict,Evidence
+X1a,Live I/O Trainer,S0,5/2/31,5/2/32,SF,Alarm,34831,LatheReady lost in S1; S2 allowed; fault on attempted S3 entry,PASS,screenshots/AI0_X1a_missing_lathe_on_entry.jpeg
+X2a,Live I/O Trainer,S0,5/2/32,6/2/32,S0,ReadyLamp,35375,Own feeder fell in S3; after dwell with seating advanced to S4; completed Good without abort,PASS,screenshots/AI0_X2a_feeder_drop_continues.jpeg; screenshots/AI0_X2a_completed_good.jpeg
+X3e,Live I/O Trainer,S0,6/2/32,6/2/33,SF,Alarm,35379,SteppeSeated appeared prematurely during lathe insertion,PASS,screenshots/AI0_X3e_steppe_seated_prematurely.jpeg
+X4a,Live I/O Trainer,S0,6/2/33,6/2/33,S4,ClampCmd;InsertSteppe;BusyLamp,35719,Brief LatheSeated pulse disappeared before dwell; held S3 after >2 s at scan 35718; new seating advanced on scan 35719,PASS,screenshots/AI0_X4a_pulse_does_not_advance.jpeg; screenshots/AI0_X4a_fresh_seat_advances.jpeg
+X5_clamp,Live I/O Trainer,S0,8/2/35,8/2/36,SF,Alarm,38017,S2 entry scan 37516; ClampFB rose on calibrated fault scan 38017 (5010 ms); fault won,PASS,screenshots/AI0_X5_clamp_before_tie.jpeg; screenshots/AI0_X5_clamp_feedback_fault_same_scan.jpeg
+X6a,Live I/O Trainer,S0,7/2/33,7/2/34,SF,Alarm,36060,BasePresent removed in S2; fault on sampled scan,PASS,screenshots/AI0_X6a_base_lost_S2.jpeg
+X7a,Live I/O Trainer,S0,7/2/34,8/2/34,S0,ReadyLamp,37009,Fresh Exit while occupied in S7 remembered; clearing fixture alone at 36799 completed; no further count through 37009,PASS,screenshots/AI0_X7a_exit_remembered_while_occupied.jpeg; screenshots/AI0_X7a_clear_completes_once.jpeg
+X5_clamp_calibration,Live I/O Trainer,S0,8/2/34,8/2/35,SF,Alarm,37512,S2 entry 37011; S2 at 37511 (5000 ms); SF at 37512 (5010 ms),OBSERVED,screenshots/AI0_X5_clamp_calibration_nominal_5000ms_still_S2.jpeg; screenshots/AI0_X5_clamp_calibration_first_fault_5010ms.jpeg

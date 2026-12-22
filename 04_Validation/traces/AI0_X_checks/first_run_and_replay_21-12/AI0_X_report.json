@@ -1,0 +1,1084 @@
+{
+  "method": "LadderLab official runtime replay; physical inputs only; not live I/O Trainer",
+  "project_sha256": "85123f73aeb528a88a3c5378ac0b8d51c66a6da2b45e85b1c56ce23e26a3f037",
+  "scan_ms": 10,
+  "rungs": 96,
+  "compile_ok": true,
+  "diagnostics": [],
+  "summary": [
+    {
+      "id": "X1",
+      "passed": 2,
+      "total": 2,
+      "verdict": "PASS"
+    },
+    {
+      "id": "X2",
+      "passed": 2,
+      "total": 2,
+      "verdict": "PASS"
+    },
+    {
+      "id": "X3",
+      "passed": 5,
+      "total": 5,
+      "verdict": "PASS"
+    },
+    {
+      "id": "X4",
+      "passed": 2,
+      "total": 2,
+      "verdict": "PASS"
+    },
+    {
+      "id": "X5",
+      "passed": 7,
+      "total": 7,
+      "verdict": "PASS"
+    },
+    {
+      "id": "X6",
+      "passed": 4,
+      "total": 4,
+      "verdict": "PASS"
+    },
+    {
+      "id": "X7",
+      "passed": 2,
+      "total": 2,
+      "verdict": "PASS"
+    }
+  ],
+  "additional_subcases": 24,
+  "additional_subcases_passed": 24,
+  "diagnostics_count": 14,
+  "trace_rows": 26210,
+  "results": [
+    {
+      "case": "X1a",
+      "group": "X1",
+      "kind": "additional_check",
+      "expected": "LatheReady loss before S3: fault on entry attempt",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 6,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "fault_scan": 6
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X1b",
+      "group": "X1",
+      "kind": "additional_check",
+      "expected": "SteppeReady loss before S4: fault on entry attempt",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 206,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "fault_scan": 206
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X2a",
+      "group": "X2",
+      "kind": "additional_check",
+      "expected": "Own feeder drops during insertion; sequence continues to a single Good completion",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 413,
+      "final_state": "S0",
+      "final_outputs": "ReadyLamp",
+      "final_counts": "1/0/0",
+      "observation": {
+        "continued_to": "S4",
+        "completed": true
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X2b",
+      "group": "X2",
+      "kind": "additional_check",
+      "expected": "Own feeder drops during insertion; sequence continues to a single Good completion",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 414,
+      "final_state": "S0",
+      "final_outputs": "ReadyLamp",
+      "final_counts": "1/0/0",
+      "observation": {
+        "continued_to": "S5",
+        "completed": true
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X3a",
+      "group": "X3",
+      "kind": "additional_check",
+      "expected": "Premature LatheSeated in S1 causes immediate SF",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 4,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "fault_scan": 4
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X3b",
+      "group": "X3",
+      "kind": "additional_check",
+      "expected": "Premature LatheSeated in S2 causes immediate SF",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 5,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "fault_scan": 5
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X3c",
+      "group": "X3",
+      "kind": "additional_check",
+      "expected": "Premature SteppeSeated in S1 causes immediate SF",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 4,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "fault_scan": 4
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X3d",
+      "group": "X3",
+      "kind": "additional_check",
+      "expected": "Premature SteppeSeated in S2 causes immediate SF",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 5,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "fault_scan": 5
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X3e",
+      "group": "X3",
+      "kind": "additional_check",
+      "expected": "Premature SteppeSeated in S3 causes immediate SF",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 6,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "fault_scan": 6
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X4a",
+      "group": "X4",
+      "kind": "additional_check",
+      "expected": "Seating pulse released before dwell expiry: no advance; fresh present feedback can subsequently advance",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 227,
+      "final_state": "S4",
+      "final_outputs": "ClampCmd;InsertSteppe;BusyLamp",
+      "final_counts": "0/0/0",
+      "observation": {
+        "entry_scan": 5,
+        "hold_scan": 206,
+        "elapsed_ms": 2010,
+        "advanced_scan": 227
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X4b",
+      "group": "X4",
+      "kind": "additional_check",
+      "expected": "Seating pulse released before dwell expiry: no advance; fresh present feedback can subsequently advance",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 428,
+      "final_state": "S5",
+      "final_outputs": "ClampCmd;InspectCmd;BusyLamp",
+      "final_counts": "0/0/0",
+      "observation": {
+        "entry_scan": 206,
+        "hold_scan": 407,
+        "elapsed_ms": 2010,
+        "advanced_scan": 428
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_load_cal",
+      "group": "X5",
+      "kind": "diagnostic",
+      "expected": "Calibration: timeout with no completion feedback",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 1003,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 2,
+        "first_fault_scan": 1003,
+        "preset_ms": 10000,
+        "elapsed_ms": 10010,
+        "delta_ms": 10,
+        "timer_Q": true,
+        "timer_ET_ms": 10000
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_load_tie",
+      "group": "X5",
+      "kind": "additional_check",
+      "expected": "Normal completion feedback sampled in the calibrated fault scan: timeout must win, Abort +1 only",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 1003,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 2,
+        "feedback_scan": 1003,
+        "preset_ms": 10000,
+        "elapsed_ms": 10010,
+        "watchdog_Q": true,
+        "feedback": {
+          "HomeClear": false,
+          "BasePresent": true
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "F03_load_nominal",
+      "group": "F03",
+      "kind": "diagnostic",
+      "expected": "Strict nominal deadline diagnostic: completion signal sampled exactly PT ms from state entry; verify whether timeout already wins",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 1002,
+      "final_state": "S2",
+      "final_outputs": "ClampCmd;BusyLamp",
+      "final_counts": "0/0/0",
+      "observation": {
+        "entry_scan": 2,
+        "feedback_scan": 1002,
+        "preset_ms": 10000,
+        "elapsed_ms": 10000,
+        "watchdog_ET_ms": 9990,
+        "watchdog_Q": false,
+        "observed_state": "S2",
+        "normal_transition": true,
+        "strict_deadline_fault_met": false,
+        "feedback": {
+          "HomeClear": false,
+          "BasePresent": true
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_clamp_cal",
+      "group": "X5",
+      "kind": "diagnostic",
+      "expected": "Calibration: timeout with no completion feedback",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 505,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 4,
+        "first_fault_scan": 505,
+        "preset_ms": 5000,
+        "elapsed_ms": 5010,
+        "delta_ms": 10,
+        "timer_Q": true,
+        "timer_ET_ms": 5000
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_clamp_tie",
+      "group": "X5",
+      "kind": "additional_check",
+      "expected": "Normal completion feedback sampled in the calibrated fault scan: timeout must win, Abort +1 only",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 505,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 4,
+        "feedback_scan": 505,
+        "preset_ms": 5000,
+        "elapsed_ms": 5010,
+        "watchdog_Q": true,
+        "feedback": {
+          "ClampFB": true
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "F03_clamp_nominal",
+      "group": "F03",
+      "kind": "diagnostic",
+      "expected": "Strict nominal deadline diagnostic: completion signal sampled exactly PT ms from state entry; verify whether timeout already wins",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 504,
+      "final_state": "S3",
+      "final_outputs": "ClampCmd;InsertLathe;BusyLamp",
+      "final_counts": "0/0/0",
+      "observation": {
+        "entry_scan": 4,
+        "feedback_scan": 504,
+        "preset_ms": 5000,
+        "elapsed_ms": 5000,
+        "watchdog_ET_ms": 4990,
+        "watchdog_Q": false,
+        "observed_state": "S3",
+        "normal_transition": true,
+        "strict_deadline_fault_met": false,
+        "feedback": {
+          "ClampFB": true
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_lathe_cal",
+      "group": "X5",
+      "kind": "diagnostic",
+      "expected": "Calibration: timeout with no completion feedback",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 806,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 5,
+        "first_fault_scan": 806,
+        "preset_ms": 8000,
+        "elapsed_ms": 8010,
+        "delta_ms": 10,
+        "timer_Q": true,
+        "timer_ET_ms": 8000
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_lathe_tie",
+      "group": "X5",
+      "kind": "additional_check",
+      "expected": "Normal completion feedback sampled in the calibrated fault scan: timeout must win, Abort +1 only",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 806,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 5,
+        "feedback_scan": 806,
+        "preset_ms": 8000,
+        "elapsed_ms": 8010,
+        "watchdog_Q": true,
+        "feedback": {
+          "LatheSeated": true
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "F03_lathe_nominal",
+      "group": "F03",
+      "kind": "diagnostic",
+      "expected": "Strict nominal deadline diagnostic: completion signal sampled exactly PT ms from state entry; verify whether timeout already wins",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 805,
+      "final_state": "S4",
+      "final_outputs": "ClampCmd;InsertSteppe;BusyLamp",
+      "final_counts": "0/0/0",
+      "observation": {
+        "entry_scan": 5,
+        "feedback_scan": 805,
+        "preset_ms": 8000,
+        "elapsed_ms": 8000,
+        "watchdog_ET_ms": 7990,
+        "watchdog_Q": false,
+        "observed_state": "S4",
+        "normal_transition": true,
+        "strict_deadline_fault_met": false,
+        "feedback": {
+          "LatheSeated": true
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_steppe_cal",
+      "group": "X5",
+      "kind": "diagnostic",
+      "expected": "Calibration: timeout with no completion feedback",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 1007,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 206,
+        "first_fault_scan": 1007,
+        "preset_ms": 8000,
+        "elapsed_ms": 8010,
+        "delta_ms": 10,
+        "timer_Q": true,
+        "timer_ET_ms": 8000
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_steppe_tie",
+      "group": "X5",
+      "kind": "additional_check",
+      "expected": "Normal completion feedback sampled in the calibrated fault scan: timeout must win, Abort +1 only",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 1007,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 206,
+        "feedback_scan": 1007,
+        "preset_ms": 8000,
+        "elapsed_ms": 8010,
+        "watchdog_Q": true,
+        "feedback": {
+          "SteppeSeated": true
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "F03_steppe_nominal",
+      "group": "F03",
+      "kind": "diagnostic",
+      "expected": "Strict nominal deadline diagnostic: completion signal sampled exactly PT ms from state entry; verify whether timeout already wins",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 1006,
+      "final_state": "S5",
+      "final_outputs": "ClampCmd;InspectCmd;BusyLamp",
+      "final_counts": "0/0/0",
+      "observation": {
+        "entry_scan": 206,
+        "feedback_scan": 1006,
+        "preset_ms": 8000,
+        "elapsed_ms": 8000,
+        "watchdog_ET_ms": 7990,
+        "watchdog_Q": false,
+        "observed_state": "S5",
+        "normal_transition": true,
+        "strict_deadline_fault_met": false,
+        "feedback": {
+          "SteppeSeated": true
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_inspect_cal",
+      "group": "X5",
+      "kind": "diagnostic",
+      "expected": "Calibration: timeout with no completion feedback",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 1908,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 407,
+        "first_fault_scan": 1908,
+        "preset_ms": 15000,
+        "elapsed_ms": 15010,
+        "delta_ms": 10,
+        "timer_Q": true,
+        "timer_ET_ms": 15000
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_inspect_tie",
+      "group": "X5",
+      "kind": "additional_check",
+      "expected": "Normal completion feedback sampled in the calibrated fault scan: timeout must win, Abort +1 only",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 1908,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 407,
+        "feedback_scan": 1908,
+        "preset_ms": 15000,
+        "elapsed_ms": 15010,
+        "watchdog_Q": true,
+        "feedback": {
+          "PassPB": true
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "F03_inspect_nominal",
+      "group": "F03",
+      "kind": "diagnostic",
+      "expected": "Strict nominal deadline diagnostic: completion signal sampled exactly PT ms from state entry; verify whether timeout already wins",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 1907,
+      "final_state": "S6",
+      "final_outputs": "BusyLamp",
+      "final_counts": "0/0/0",
+      "observation": {
+        "entry_scan": 407,
+        "feedback_scan": 1907,
+        "preset_ms": 15000,
+        "elapsed_ms": 15000,
+        "watchdog_ET_ms": 14990,
+        "watchdog_Q": false,
+        "observed_state": "S6",
+        "normal_transition": true,
+        "strict_deadline_fault_met": false,
+        "feedback": {
+          "PassPB": true
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_release_cal",
+      "group": "X5",
+      "kind": "diagnostic",
+      "expected": "Calibration: timeout with no completion feedback",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 909,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 408,
+        "first_fault_scan": 909,
+        "preset_ms": 5000,
+        "elapsed_ms": 5010,
+        "delta_ms": 10,
+        "timer_Q": true,
+        "timer_ET_ms": 5000
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_release_tie",
+      "group": "X5",
+      "kind": "additional_check",
+      "expected": "Normal completion feedback sampled in the calibrated fault scan: timeout must win, Abort +1 only",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 909,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 408,
+        "feedback_scan": 909,
+        "preset_ms": 5000,
+        "elapsed_ms": 5010,
+        "watchdog_Q": true,
+        "feedback": {
+          "ClampFB": false
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "F03_release_nominal",
+      "group": "F03",
+      "kind": "diagnostic",
+      "expected": "Strict nominal deadline diagnostic: completion signal sampled exactly PT ms from state entry; verify whether timeout already wins",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 908,
+      "final_state": "S7",
+      "final_outputs": "GoodRoute;BusyLamp",
+      "final_counts": "0/0/0",
+      "observation": {
+        "entry_scan": 408,
+        "feedback_scan": 908,
+        "preset_ms": 5000,
+        "elapsed_ms": 5000,
+        "watchdog_ET_ms": 4990,
+        "watchdog_Q": false,
+        "observed_state": "S7",
+        "normal_transition": true,
+        "strict_deadline_fault_met": false,
+        "feedback": {
+          "ClampFB": false
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_route_cal",
+      "group": "X5",
+      "kind": "diagnostic",
+      "expected": "Calibration: timeout with no completion feedback",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 1411,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 410,
+        "first_fault_scan": 1411,
+        "preset_ms": 10000,
+        "elapsed_ms": 10010,
+        "delta_ms": 10,
+        "timer_Q": true,
+        "timer_ET_ms": 10000
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X5_route_tie",
+      "group": "X5",
+      "kind": "additional_check",
+      "expected": "Normal completion feedback sampled in the calibrated fault scan: timeout must win, Abort +1 only",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 1411,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "entry_scan": 410,
+        "feedback_scan": 1411,
+        "preset_ms": 10000,
+        "elapsed_ms": 10010,
+        "watchdog_Q": true,
+        "feedback": {
+          "ExitPB": true,
+          "BasePresent": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "F03_route_nominal",
+      "group": "F03",
+      "kind": "diagnostic",
+      "expected": "Strict nominal deadline diagnostic: completion signal sampled exactly PT ms from state entry; verify whether timeout already wins",
+      "verdict": "OBSERVED",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 1410,
+      "final_state": "S0",
+      "final_outputs": "ReadyLamp",
+      "final_counts": "1/0/0",
+      "observation": {
+        "entry_scan": 410,
+        "feedback_scan": 1410,
+        "preset_ms": 10000,
+        "elapsed_ms": 10000,
+        "watchdog_ET_ms": 9990,
+        "watchdog_Q": false,
+        "observed_state": "S0",
+        "normal_transition": true,
+        "strict_deadline_fault_met": false,
+        "feedback": {
+          "ExitPB": true,
+          "BasePresent": false,
+          "LatheSeated": false,
+          "SteppeSeated": false,
+          "HomeClear": true
+        }
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X6a",
+      "group": "X6",
+      "kind": "additional_check",
+      "expected": "BasePresent lost in S2: immediate fault",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 5,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "fault_scan": 5
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X6b",
+      "group": "X6",
+      "kind": "additional_check",
+      "expected": "BasePresent lost in S3: immediate fault",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 6,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "fault_scan": 6
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X6c",
+      "group": "X6",
+      "kind": "additional_check",
+      "expected": "BasePresent lost in S4: immediate fault",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 207,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "fault_scan": 207
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X6d",
+      "group": "X6",
+      "kind": "additional_check",
+      "expected": "BasePresent lost in S5: immediate fault",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 408,
+      "final_state": "SF",
+      "final_outputs": "Alarm",
+      "final_counts": "0/0/1",
+      "observation": {
+        "fault_scan": 408
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X7a",
+      "group": "X7",
+      "kind": "additional_check",
+      "expected": "Fresh Exit in S7 before fixture clear; delayed clear within 10 s completes Good once",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 613,
+      "final_state": "S0",
+      "final_outputs": "ReadyLamp",
+      "final_counts": "1/0/0",
+      "observation": {
+        "route_entry_scan": 410,
+        "complete_scan": 513,
+        "elapsed_ms": 1030
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    },
+    {
+      "case": "X7b",
+      "group": "X7",
+      "kind": "additional_check",
+      "expected": "Fresh Exit in S7 before fixture clear; delayed clear within 10 s completes Reject once",
+      "verdict": "PASS",
+      "initial_state": "S0",
+      "initial_counts": "0/0/0",
+      "final_scan": 613,
+      "final_state": "S0",
+      "final_outputs": "ReadyLamp",
+      "final_counts": "0/1/0",
+      "observation": {
+        "route_entry_scan": 410,
+        "complete_scan": 513,
+        "elapsed_ms": 1030
+      },
+      "violations": [],
+      "error": "",
+      "evidence": "AI0_X_scan_traces.csv; AI0_X_checkpoints.json"
+    }
+  ],
+  "boundary": [
+    {
+      "state": "S1",
+      "watchdog": "WatchLoad",
+      "preset_ms": 10000,
+      "entry_scan": 2,
+      "first_fault_scan": 1003,
+      "measured_elapsed_ms": 10010,
+      "delta_ms": 10,
+      "tie_case": "X5_load_tie",
+      "nominal_case": "F03_load_nominal",
+      "nominal_scan": 1002,
+      "nominal_ET_ms": 9990,
+      "nominal_Q": false,
+      "nominal_state": "S2",
+      "strict_deadline_fault_met": false
+    },
+    {
+      "state": "S2",
+      "watchdog": "WatchClamp",
+      "preset_ms": 5000,
+      "entry_scan": 4,
+      "first_fault_scan": 505,
+      "measured_elapsed_ms": 5010,
+      "delta_ms": 10,
+      "tie_case": "X5_clamp_tie",
+      "nominal_case": "F03_clamp_nominal",
+      "nominal_scan": 504,
+      "nominal_ET_ms": 4990,
+      "nominal_Q": false,
+      "nominal_state": "S3",
+      "strict_deadline_fault_met": false
+    },
+    {
+      "state": "S3",
+      "watchdog": "WatchLathe",
+      "preset_ms": 8000,
+      "entry_scan": 5,
+      "first_fault_scan": 806,
+      "measured_elapsed_ms": 8010,
+      "delta_ms": 10,
+      "tie_case": "X5_lathe_tie",
+      "nominal_case": "F03_lathe_nominal",
+      "nominal_scan": 805,
+      "nominal_ET_ms": 7990,
+      "nominal_Q": false,
+      "nominal_state": "S4",
+      "strict_deadline_fault_met": false
+    },
+    {
+      "state": "S4",
+      "watchdog": "WatchSteppe",
+      "preset_ms": 8000,
+      "entry_scan": 206,
+      "first_fault_scan": 1007,
+      "measured_elapsed_ms": 8010,
+      "delta_ms": 10,
+      "tie_case": "X5_steppe_tie",
+      "nominal_case": "F03_steppe_nominal",
+      "nominal_scan": 1006,
+      "nominal_ET_ms": 7990,
+      "nominal_Q": false,
+      "nominal_state": "S5",
+      "strict_deadline_fault_met": false
+    },
+    {
+      "state": "S5",
+      "watchdog": "WatchInspect",
+      "preset_ms": 15000,
+      "entry_scan": 407,
+      "first_fault_scan": 1908,
+      "measured_elapsed_ms": 15010,
+      "delta_ms": 10,
+      "tie_case": "X5_inspect_tie",
+      "nominal_case": "F03_inspect_nominal",
+      "nominal_scan": 1907,
+      "nominal_ET_ms": 14990,
+      "nominal_Q": false,
+      "nominal_state": "S6",
+      "strict_deadline_fault_met": false
+    },
+    {
+      "state": "S6",
+      "watchdog": "WatchRelease",
+      "preset_ms": 5000,
+      "entry_scan": 408,
+      "first_fault_scan": 909,
+      "measured_elapsed_ms": 5010,
+      "delta_ms": 10,
+      "tie_case": "X5_release_tie",
+      "nominal_case": "F03_release_nominal",
+      "nominal_scan": 908,
+      "nominal_ET_ms": 4990,
+      "nominal_Q": false,
+      "nominal_state": "S7",
+      "strict_deadline_fault_met": false
+    },
+    {
+      "state": "S7",
+      "watchdog": "WatchRoute",
+      "preset_ms": 10000,
+      "entry_scan": 410,
+      "first_fault_scan": 1411,
+      "measured_elapsed_ms": 10010,
+      "delta_ms": 10,
+      "tie_case": "X5_route_tie",
+      "nominal_case": "F03_route_nominal",
+      "nominal_scan": 1410,
+      "nominal_ET_ms": 9990,
+      "nominal_Q": false,
+      "nominal_state": "S0",
+      "strict_deadline_fault_met": false
+    }
+  ]
+}

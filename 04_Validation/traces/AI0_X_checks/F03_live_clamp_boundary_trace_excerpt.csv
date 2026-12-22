@@ -1,0 +1,7 @@
+Diagnostic,Date,S2 entry scan,Scan,Elapsed from entry ms,State,ClampFB,WatchClamp.ET_ms,WatchClamp.Q,GoodCount.CV,RejectCount.CV,AbortCount.CV,Active outputs,Observation,Screenshot
+X5 calibration,22.12.2026,41502,42002,5000,S2,FALSE,4990,FALSE,9,2,43,ClampCmd;BusyLamp,Last normal scan at nominal deadline,screenshots/AI0_X5_run1_last_scan_before_SF.jpeg
+X5 calibration,22.12.2026,41502,42003,5010,SF,FALSE,5000,TRUE,9,2,44,Alarm,First measured fault scan,screenshots/AI0_X5_run1_first_SF.jpeg
+X5 feedback tie,22.12.2026,42007,42507,5000,S2,FALSE,4990,FALSE,9,2,44,ClampCmd;BusyLamp,Before feedback arrives,screenshots/AI0_X5_run2_before_feedback.jpeg
+X5 feedback tie,22.12.2026,42007,42508,5010,SF,TRUE,5000,TRUE,9,2,45,Alarm,Fault wins when feedback arrives on timestamp of first actual timeout,screenshots/AI0_X5_feedback_in_timeout_scan.jpeg
+F03 nominal deadline,22.12.2026,44295,44794,4990,S2,FALSE,4980,FALSE,10,2,50,ClampCmd;BusyLamp,One scan before nominal deadline,screenshots/AI0_F03_clamp_one_scan_before_nominal_deadline.jpeg
+F03 nominal deadline,22.12.2026,44295,44795,5000,S3,TRUE,4990,FALSE,10,2,50,ClampCmd;InsertLathe;BusyLamp,Normal transition accepted at nominal deadline instead of fault,screenshots/AI0_F03_feedback_at_nominal_5000ms.jpeg

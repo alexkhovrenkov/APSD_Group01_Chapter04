@@ -1,0 +1,8 @@
+"state","watchdog","preset_ms","entry_scan","first_fault_scan","measured_elapsed_ms","delta_ms","tie_case","nominal_case","nominal_scan","nominal_ET_ms","nominal_Q","nominal_state","strict_deadline_fault_met"
+"S1","WatchLoad","10000","2","1003","10010","10","X5_load_tie","F03_load_nominal","1002","9990","false","S2","false"
+"S2","WatchClamp","5000","4","505","5010","10","X5_clamp_tie","F03_clamp_nominal","504","4990","false","S3","false"
+"S3","WatchLathe","8000","5","806","8010","10","X5_lathe_tie","F03_lathe_nominal","805","7990","false","S4","false"
+"S4","WatchSteppe","8000","206","1007","8010","10","X5_steppe_tie","F03_steppe_nominal","1006","7990","false","S5","false"
+"S5","WatchInspect","15000","407","1908","15010","10","X5_inspect_tie","F03_inspect_nominal","1907","14990","false","S6","false"
+"S6","WatchRelease","5000","408","909","5010","10","X5_release_tie","F03_release_nominal","908","4990","false","S7","false"
+"S7","WatchRoute","10000","410","1411","10010","10","X5_route_tie","F03_route_nominal","1410","9990","false","S0","false"

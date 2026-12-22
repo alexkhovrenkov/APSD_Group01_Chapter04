@@ -21,7 +21,7 @@
 | 3 Generate AI0 | DONE: 2026-12-21 13:45, Claude Opus 5.5 (Incognito) |
 | 4 Engineering review | DONE: `04_AI0_Engineering_Review.md`, AP-04 approved 21.12.2026 |
 | 5 Implementation and testing | DONE: `03_PLC/AI0.json` (AP-05); full suite run live on AI0, 23/23 PASS (`04_Validation/results_AI0.csv`); AP-06 pending |
-| 6 Evidence-based feedback | NOT STARTED |
+| 6 Evidence-based feedback | IN PROGRESS: additional checks X1–X7 live 13/13 PASS (`04_Validation/results_AI0_X_checks.csv`); F-02 and F-03 reproduced live; AP-06 proposal in `16_AI0_Defect_Analysis_AP06.md`, team confirmation pending |
 | 7 HAI implementation | NOT STARTED |
 | 8 Regression testing | NOT STARTED |
 | 9 Comparative analysis | NOT STARTED; Table 4.6 template prepared |

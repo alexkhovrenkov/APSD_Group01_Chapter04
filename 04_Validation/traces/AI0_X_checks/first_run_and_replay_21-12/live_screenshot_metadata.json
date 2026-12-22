@@ -1,0 +1,305 @@
+[
+  {
+    "id": "X1a",
+    "label": "missing_lathe_on_entry",
+    "scan": 34831,
+    "state": "SF",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "SteppeReady",
+      "ClampFB"
+    ],
+    "outputs": [
+      "Alarm"
+    ],
+    "counts": [
+      5,
+      2,
+      32
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X1a_missing_lathe_on_entry.jpeg"
+  },
+  {
+    "id": "X2a",
+    "label": "feeder_drop_continues",
+    "scan": 35162,
+    "state": "S4",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "SteppeReady",
+      "ClampFB",
+      "LatheSeated"
+    ],
+    "outputs": [
+      "ClampCmd",
+      "InsertSteppe",
+      "BusyLamp"
+    ],
+    "counts": [
+      5,
+      2,
+      32
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X2a_feeder_drop_continues.jpeg"
+  },
+  {
+    "id": "X2a",
+    "label": "completed_good",
+    "scan": 35375,
+    "state": "S0",
+    "inputs": [
+      "PermitOK",
+      "LatheReady",
+      "SteppeReady",
+      "HomeClear"
+    ],
+    "outputs": [
+      "ReadyLamp"
+    ],
+    "counts": [
+      6,
+      2,
+      32
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X2a_completed_good.jpeg"
+  },
+  {
+    "id": "X3e",
+    "label": "steppe_seated_prematurely",
+    "scan": 35379,
+    "state": "SF",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady",
+      "ClampFB",
+      "SteppeSeated"
+    ],
+    "outputs": [
+      "Alarm"
+    ],
+    "counts": [
+      6,
+      2,
+      33
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X3e_steppe_seated_prematurely.jpeg"
+  },
+  {
+    "id": "X4a",
+    "label": "pulse_does_not_advance",
+    "scan": 35718,
+    "state": "S3",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady",
+      "ClampFB"
+    ],
+    "outputs": [
+      "ClampCmd",
+      "InsertLathe",
+      "BusyLamp"
+    ],
+    "counts": [
+      6,
+      2,
+      33
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X4a_pulse_does_not_advance.jpeg"
+  },
+  {
+    "id": "X4a",
+    "label": "fresh_seat_advances",
+    "scan": 35719,
+    "state": "S4",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady",
+      "ClampFB",
+      "LatheSeated"
+    ],
+    "outputs": [
+      "ClampCmd",
+      "InsertSteppe",
+      "BusyLamp"
+    ],
+    "counts": [
+      6,
+      2,
+      33
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X4a_fresh_seat_advances.jpeg"
+  },
+  {
+    "id": "X6a",
+    "label": "base_lost_S2",
+    "scan": 36060,
+    "state": "SF",
+    "inputs": [
+      "PermitOK",
+      "LatheReady",
+      "SteppeReady"
+    ],
+    "outputs": [
+      "Alarm"
+    ],
+    "counts": [
+      7,
+      2,
+      34
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X6a_base_lost_S2.jpeg"
+  },
+  {
+    "id": "X7a",
+    "label": "exit_remembered_while_occupied",
+    "scan": 36798,
+    "state": "S7",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady",
+      "LatheSeated",
+      "SteppeSeated"
+    ],
+    "outputs": [
+      "GoodRoute",
+      "BusyLamp"
+    ],
+    "counts": [
+      7,
+      2,
+      34
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X7a_exit_remembered_while_occupied.jpeg"
+  },
+  {
+    "id": "X7a",
+    "label": "clear_completes_once",
+    "scan": 36799,
+    "state": "S0",
+    "inputs": [
+      "PermitOK",
+      "LatheReady",
+      "SteppeReady",
+      "HomeClear"
+    ],
+    "outputs": [
+      "ReadyLamp"
+    ],
+    "counts": [
+      8,
+      2,
+      34
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X7a_clear_completes_once.jpeg"
+  },
+  {
+    "id": "X5_clamp_calibration",
+    "label": "nominal_5000ms_still_S2",
+    "scan": 37511,
+    "state": "S2",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady"
+    ],
+    "outputs": [
+      "ClampCmd",
+      "BusyLamp"
+    ],
+    "counts": [
+      8,
+      2,
+      34
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X5_clamp_calibration_nominal_5000ms_still_S2.jpeg"
+  },
+  {
+    "id": "X5_clamp_calibration",
+    "label": "first_fault_5010ms",
+    "scan": 37512,
+    "state": "SF",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady"
+    ],
+    "outputs": [
+      "Alarm"
+    ],
+    "counts": [
+      8,
+      2,
+      35
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X5_clamp_calibration_first_fault_5010ms.jpeg"
+  },
+  {
+    "id": "X5_clamp",
+    "label": "before_tie",
+    "scan": 38016,
+    "state": "S2",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady"
+    ],
+    "outputs": [
+      "ClampCmd",
+      "BusyLamp"
+    ],
+    "counts": [
+      8,
+      2,
+      35
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X5_clamp_before_tie.jpeg"
+  },
+  {
+    "id": "X5_clamp",
+    "label": "feedback_fault_same_scan",
+    "scan": 38017,
+    "state": "SF",
+    "inputs": [
+      "PermitOK",
+      "BasePresent",
+      "LatheReady",
+      "SteppeReady",
+      "ClampFB"
+    ],
+    "outputs": [
+      "Alarm"
+    ],
+    "counts": [
+      8,
+      2,
+      36
+    ],
+    "paused": true,
+    "file": "screenshots/AI0_X5_clamp_feedback_fault_same_scan.jpeg"
+  }
+]

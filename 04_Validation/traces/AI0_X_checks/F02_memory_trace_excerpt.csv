@@ -1,0 +1,12 @@
+Test ID,Scan,Simulation time ms,Committed state,Active outputs,PermitOK,BasePresent,LatheReady,SteppeReady,ClampFB,LatheSeated,SteppeSeated,HomeClear,StartPB,StopPB,ResetPB,PassPB,FailPB,ExitPB,FeedBase,ClampCmd,InsertLathe,InsertSteppe,InspectCmd,GoodRoute,RejectRoute,Alarm,ReadyLamp,BusyLamp,GoodCount.CV,RejectCount.CV,AbortCount.CV,FaultLatched,FaultRequest,LatheSeen,SteppeSeen,ExitSeen,ValidPass,ValidFail,CompleteGood,CompleteReject,AbortEvent,FirstScan,WatchLoad.ET_ms,WatchLoad.Q,WatchClamp.ET_ms,WatchClamp.Q,WatchLathe.ET_ms,WatchLathe.Q,WatchSteppe.ET_ms,WatchSteppe.Q,WatchInspect.ET_ms,WatchInspect.Q,WatchRelease.ET_ms,WatchRelease.Q,WatchRoute.ET_ms,WatchRoute.Q,DwellLathe.ET_ms,DwellLathe.Q,DwellSteppe.ET_ms,DwellSteppe.Q
+T01,205,2050,S3,ClampCmd;InsertLathe;BusyLamp,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1990,0,0,0,0,0,0,0,0,0,1990,0,0,0
+T01,206,2060,S4,ClampCmd;InsertSteppe;BusyLamp,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2000,0,0,0,0,0,0,0,0,0,2000,1,0,0
+T01,207,2070,S4,ClampCmd;InsertSteppe;BusyLamp,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T01,208,2080,S4,ClampCmd;InsertSteppe;BusyLamp,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,10,0
+T01,406,4060,S4,ClampCmd;InsertSteppe;BusyLamp,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1990,0,0,0,0,0,0,0,0,0,1990,0
+T01,407,4070,S5,ClampCmd;InspectCmd;BusyLamp,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,2000,0,0,0,0,0,0,0,0,0,2000,1
+T01,408,4080,S6,BusyLamp,1,1,1,1,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T01,409,4090,S6,BusyLamp,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T01,411,4110,S7,GoodRoute;BusyLamp,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T01,412,4120,S0,ReadyLamp,1,0,1,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0
+T01,413,4130,S0,ReadyLamp,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

@@ -1,0 +1,8 @@
+Group,Check,Replay subcases passed,Replay subcases total,Replay verdict,Live representative,Live verdict,Evidence
+X1,Feeder readiness loss before insertion,2,2,PASS,X1a,PASS,screenshots/AI0_X1a_missing_lathe_on_entry.jpeg
+X2,Feeder readiness loss during own insertion,2,2,PASS,X2a,PASS,screenshots/AI0_X2a_feeder_drop_continues.jpeg; screenshots/AI0_X2a_completed_good.jpeg
+X3,Premature seating,5,5,PASS,X3e,PASS,screenshots/AI0_X3e_steppe_seated_prematurely.jpeg
+X4,Seating pulse before dwell expires,2,2,PASS,X4a,PASS,screenshots/AI0_X4a_pulse_does_not_advance.jpeg; screenshots/AI0_X4a_fresh_seat_advances.jpeg
+X5,Feedback at measured timeout scan,7,7,PASS,X5_clamp,PASS,screenshots/AI0_X5_clamp_before_tie.jpeg; screenshots/AI0_X5_clamp_feedback_fault_same_scan.jpeg
+X6,Base feedback loss in S2–S5,4,4,PASS,X6a,PASS,screenshots/AI0_X6a_base_lost_S2.jpeg
+X7,Fresh Exit before fixture clear,2,2,PASS,X7a,PASS,screenshots/AI0_X7a_exit_remembered_while_occupied.jpeg; screenshots/AI0_X7a_clear_completes_once.jpeg

@@ -1,0 +1,7 @@
+Diagnostic,Date,Scan,State,LatheSeated,StopPB,ExitPB,LatheSeen,ExitSeen,AbortEvent,CompleteGood,MemClear,GoodCount.CV,RejectCount.CV,AbortCount.CV,Active outputs,Observation,Screenshot
+Abort,22.12.2026,44289,S3,TRUE,FALSE,FALSE,TRUE,,FALSE,,,10,2,49,ClampCmd;InsertLathe;BusyLamp,Fresh lathe seat observed before abort,
+Abort,22.12.2026,44290,SF,TRUE,TRUE,FALSE,TRUE,,TRUE,,TRUE,10,2,50,Alarm,LatheSeen still TRUE on abort event scan,screenshots/AI0_F02_abort_event_scan.jpeg
+Abort,22.12.2026,44291,SF,TRUE,FALSE,FALSE,FALSE,,FALSE,,FALSE,10,2,50,Alarm,LatheSeen cleared one scan later,screenshots/AI0_F02_abort_memory_cleared_next_scan.jpeg
+Completion,22.12.2026,45354,S7,FALSE,FALSE,FALSE,,FALSE,,FALSE,,10,2,50,GoodRoute;BusyLamp,Fixture clear; no fresh Exit yet,
+Completion,22.12.2026,45355,S0,FALSE,FALSE,TRUE,,TRUE,,TRUE,TRUE,11,2,50,ReadyLamp,ExitSeen still TRUE on completion event scan,screenshots/AI0_F02_completion_event_scan.jpeg
+Completion,22.12.2026,45356,S0,FALSE,FALSE,FALSE,,FALSE,,FALSE,FALSE,11,2,50,ReadyLamp,ExitSeen cleared one scan later,screenshots/AI0_F02_completion_memory_cleared_next_scan.jpeg

@@ -1,0 +1,685 @@
+[
+ {
+  "id": "X1a",
+  "label": "X1a_lathe_ready_lost",
+  "scan": 38023,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "SteppeReady",
+   "ClampFB"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   8,
+   2,
+   37
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_X1a_lathe_ready_lost.jpeg"
+ },
+ {
+  "id": "X1b",
+  "label": "X1b_steppe_ready_lost",
+  "scan": 38345,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "ClampFB",
+   "LatheSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   8,
+   2,
+   38
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_X1b_steppe_ready_lost.jpeg"
+ },
+ {
+  "id": "X2",
+  "label": "X2_ready_lost_during_insertion",
+  "scan": 38870,
+  "state": "S5",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "ClampFB",
+   "LatheSeated",
+   "SteppeSeated"
+  ],
+  "outputs": [
+   "ClampCmd",
+   "InspectCmd",
+   "BusyLamp"
+  ],
+  "counts": [
+   8,
+   2,
+   38
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_X2_ready_lost_during_insertion.jpeg"
+ },
+ {
+  "id": "X2",
+  "label": "X2_completed_good",
+  "scan": 38875,
+  "state": "S0",
+  "inputs": [
+   "PermitOK",
+   "HomeClear"
+  ],
+  "outputs": [],
+  "counts": [
+   9,
+   2,
+   38
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_X2_completed_good.jpeg"
+ },
+ {
+  "id": "X3a",
+  "label": "X3a_lathe_seated_early",
+  "scan": 38879,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "LatheSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   9,
+   2,
+   39
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_X3a_lathe_seated_early.jpeg"
+ },
+ {
+  "id": "X3b",
+  "label": "X3b_steppe_seated_early",
+  "scan": 38885,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "SteppeSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   9,
+   2,
+   40
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_X3b_steppe_seated_early.jpeg"
+ },
+ {
+  "id": "X4a",
+  "label": "X4a_lathe_seat_pulse_no_advance",
+  "scan": 39334,
+  "state": "S3",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB"
+  ],
+  "outputs": [
+   "ClampCmd",
+   "InsertLathe",
+   "BusyLamp"
+  ],
+  "counts": [
+   9,
+   2,
+   40
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_X4a_lathe_seat_pulse_no_advance.jpeg"
+ },
+ {
+  "id": "X4a",
+  "label": "X4a_lathe_watchdog_fault",
+  "scan": 39790,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   9,
+   2,
+   41
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_X4a_lathe_watchdog_fault.jpeg"
+ },
+ {
+  "id": "X4b",
+  "label": "X4b_steppe_seat_pulse_no_advance",
+  "scan": 40579,
+  "state": "S4",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated"
+  ],
+  "outputs": [
+   "ClampCmd",
+   "InsertSteppe",
+   "BusyLamp"
+  ],
+  "counts": [
+   9,
+   2,
+   41
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_X4b_steppe_seat_pulse_no_advance.jpeg"
+ },
+ {
+  "id": "X4b",
+  "label": "X4b_steppe_watchdog_fault",
+  "scan": 40916,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   9,
+   2,
+   42
+  ],
+  "paused": true,
+  "file": "04_Validation/screenshots/AI0_X4b_steppe_watchdog_fault.jpeg"
+ },
+ {
+  "id": "X5_cal_setup",
+  "label": "X5_calibration_overshoot",
+  "scan": 41498,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   9,
+   2,
+   43
+  ],
+  "paused": true,
+  "ET": "T#0ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_X5_calibration_overshoot.jpeg"
+ },
+ {
+  "id": "X5 run 1",
+  "label": "X5_run1_last_scan_before_SF",
+  "scan": 42002,
+  "state": "S2",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady"
+  ],
+  "outputs": [
+   "ClampCmd",
+   "BusyLamp"
+  ],
+  "counts": [
+   9,
+   2,
+   43
+  ],
+  "paused": true,
+  "ET": "T#4s990ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_X5_run1_last_scan_before_SF.jpeg"
+ },
+ {
+  "id": "X5 run 1",
+  "label": "X5_run1_first_SF",
+  "scan": 42003,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   9,
+   2,
+   44
+  ],
+  "paused": true,
+  "ET": "T#5s",
+  "Q": true,
+  "file": "04_Validation/screenshots/AI0_X5_run1_first_SF.jpeg"
+ },
+ {
+  "id": "X5 run 2",
+  "label": "X5_run2_before_feedback",
+  "scan": 42507,
+  "state": "S2",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady"
+  ],
+  "outputs": [
+   "ClampCmd",
+   "BusyLamp"
+  ],
+  "counts": [
+   9,
+   2,
+   44
+  ],
+  "paused": true,
+  "ET": "T#4s990ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_X5_run2_before_feedback.jpeg"
+ },
+ {
+  "id": "X5 run 2",
+  "label": "X5_feedback_in_timeout_scan",
+  "scan": 42508,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   9,
+   2,
+   45
+  ],
+  "paused": true,
+  "ET": "T#5s",
+  "Q": true,
+  "file": "04_Validation/screenshots/AI0_X5_feedback_in_timeout_scan.jpeg"
+ },
+ {
+  "id": "X6a",
+  "label": "X6a_base_lost_S2",
+  "scan": 42513,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "LatheReady",
+   "SteppeReady"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   9,
+   2,
+   46
+  ],
+  "paused": true,
+  "ET": "T#0ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_X6a_base_lost_S2.jpeg"
+ },
+ {
+  "id": "X6b",
+  "label": "X6b_base_lost_S3",
+  "scan": 42519,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   9,
+   2,
+   47
+  ],
+  "paused": true,
+  "ET": "T#0ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_X6b_base_lost_S3.jpeg"
+ },
+ {
+  "id": "X6c",
+  "label": "X6c_base_lost_S4",
+  "scan": 42828,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   9,
+   2,
+   48
+  ],
+  "paused": true,
+  "ET": "T#0ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_X6c_base_lost_S4.jpeg"
+ },
+ {
+  "id": "X6d",
+  "label": "X6d_base_lost_S5",
+  "scan": 43355,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated",
+   "SteppeSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   9,
+   2,
+   49
+  ],
+  "paused": true,
+  "ET": "T#0ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_X6d_base_lost_S5.jpeg"
+ },
+ {
+  "id": "X7",
+  "label": "X7_exit_pulse_while_occupied",
+  "scan": 43933,
+  "state": "S7",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "LatheSeated",
+   "SteppeSeated"
+  ],
+  "outputs": [
+   "GoodRoute",
+   "BusyLamp"
+  ],
+  "counts": [
+   9,
+   2,
+   49
+  ],
+  "paused": true,
+  "ET": "T#0ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_X7_exit_pulse_while_occupied.jpeg"
+ },
+ {
+  "id": "X7",
+  "label": "X7_exit_before_clear_completes",
+  "scan": 43934,
+  "state": "S0",
+  "inputs": [
+   "PermitOK",
+   "LatheReady",
+   "SteppeReady",
+   "HomeClear"
+  ],
+  "outputs": [
+   "ReadyLamp"
+  ],
+  "counts": [
+   10,
+   2,
+   49
+  ],
+  "paused": true,
+  "ET": "T#0ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_X7_exit_before_clear_completes.jpeg"
+ },
+ {
+  "id": "X7",
+  "label": "X7_count_stable_after_2s",
+  "scan": 44285,
+  "state": "S0",
+  "inputs": [
+   "PermitOK",
+   "LatheReady",
+   "SteppeReady",
+   "HomeClear"
+  ],
+  "outputs": [
+   "ReadyLamp"
+  ],
+  "counts": [
+   10,
+   2,
+   49
+  ],
+  "paused": true,
+  "ET": "T#0ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_X7_count_stable_after_2s.jpeg"
+ },
+ {
+  "id": "F02_abort",
+  "label": "F02_abort_event_scan",
+  "scan": 44290,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated",
+   "StopPB"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   10,
+   2,
+   50
+  ],
+  "paused": true,
+  "ET": "T#0ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_F02_abort_event_scan.jpeg"
+ },
+ {
+  "id": "F02_abort",
+  "label": "F02_abort_memory_cleared_next_scan",
+  "scan": 44291,
+  "state": "SF",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB",
+   "LatheSeated"
+  ],
+  "outputs": [
+   "Alarm"
+  ],
+  "counts": [
+   10,
+   2,
+   50
+  ],
+  "paused": true,
+  "ET": "T#0ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_F02_abort_memory_cleared_next_scan.jpeg"
+ },
+ {
+  "id": "F03_nominal",
+  "label": "F03_clamp_one_scan_before_nominal_deadline",
+  "scan": 44794,
+  "state": "S2",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady"
+  ],
+  "outputs": [
+   "ClampCmd",
+   "BusyLamp"
+  ],
+  "counts": [
+   10,
+   2,
+   50
+  ],
+  "paused": true,
+  "ET": "T#4s980ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_F03_clamp_one_scan_before_nominal_deadline.jpeg"
+ },
+ {
+  "id": "F03_nominal",
+  "label": "F03_feedback_at_nominal_5000ms",
+  "scan": 44795,
+  "state": "S3",
+  "inputs": [
+   "PermitOK",
+   "BasePresent",
+   "LatheReady",
+   "SteppeReady",
+   "ClampFB"
+  ],
+  "outputs": [
+   "ClampCmd",
+   "InsertLathe",
+   "BusyLamp"
+  ],
+  "counts": [
+   10,
+   2,
+   50
+  ],
+  "paused": true,
+  "ET": "T#4s990ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_F03_feedback_at_nominal_5000ms.jpeg"
+ },
+ {
+  "id": "F02_completion",
+  "label": "F02_completion_event_scan",
+  "scan": 45355,
+  "state": "S0",
+  "inputs": [
+   "PermitOK",
+   "LatheReady",
+   "SteppeReady",
+   "HomeClear",
+   "ExitPB"
+  ],
+  "outputs": [
+   "ReadyLamp"
+  ],
+  "counts": [
+   11,
+   2,
+   50
+  ],
+  "paused": true,
+  "ET": "T#0ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_F02_completion_event_scan.jpeg"
+ },
+ {
+  "id": "F02_completion",
+  "label": "F02_completion_memory_cleared_next_scan",
+  "scan": 45356,
+  "state": "S0",
+  "inputs": [
+   "PermitOK",
+   "LatheReady",
+   "SteppeReady",
+   "HomeClear"
+  ],
+  "outputs": [
+   "ReadyLamp"
+  ],
+  "counts": [
+   11,
+   2,
+   50
+  ],
+  "paused": true,
+  "ET": "T#0ms",
+  "Q": false,
+  "file": "04_Validation/screenshots/AI0_F02_completion_memory_cleared_next_scan.jpeg"
+ }
+]
