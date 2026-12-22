@@ -50,3 +50,21 @@ again: the original prompt (01_Original_AI_Prompt.md) with the same
 three attachments, the unedited AI0 response (02_AI0_Raw_Response.md),
 and the feedback with its trace evidence. Like the original, it must not
 see H0, results_H0.csv or EVALUATION.md.
+
+E3 round 1 (R1)
+Model / version:  Claude Opus 5.5 (Anthropic)
+Interface:        Claude desktop app, NEW Incognito chat
+Settings:         Effort "High"; mode "Auto"
+Date and time:    2026-12-22, prompt sent 10:59, response finished 11:04
+Sent by:          Julissa Barahona
+Approved first:   AP-06 (Alexei Khovrenkov, Julissa Barahona, 22.12.2026)
+Context given:    02_AI0_Raw_Response.md pasted as text (549 lines),
+                  Frozen_Test_Suite.csv, the "Problems to send for E3"
+                  table (image) and further attachments (full list to be
+                  confirmed; see the note in the prompt file).
+Evidence:         07_Feedback_Prompts/E3_Prompt_Screenshot.png (prompt box
+                  before sending: Incognito, Opus 5.5 High, Auto,
+                  22 Dec 10:59)
+Prompt file:      07_Feedback_Prompts/E3_Feedback_Prompt_R1.md
+Response file:    08_Revised_AI_Raw_Responses/E3_R1_Raw_Response.md
+                  (saved unedited; the AI calls the revision "AI0-R1")

@@ -1,6 +1,6 @@
 # AP-06 — AI0 defect analysis
 
-**Status: PROPOSAL drafted with ChatGPT 6.2 Sol (AI-use disclosure #24). Not approved until the team confirms it in `05_AI/13_Human_Approval_Log.csv` (AP-06).**
+**Status: APPROVED (AP-06) by Alexei Khovrenkov and Julissa Barahona on 22.12.2026; see `05_AI/13_Human_Approval_Log.csv`. Drafted with ChatGPT 6.2 Sol (AI-use disclosure #24).**
 
 Date of live checks: 22.12.2026  
 Program: unchanged AI0, 96 rungs, I/O Trainer, 10 ms PLC scan.  
@@ -89,4 +89,4 @@ Select F-02 and F-03 for E3 targeted corrections using the actual scan evidence.
 
 After a revised response, assess each proposal, record accept/reject and justification in the correction log, implement the accepted changes in HAI, and run all frozen tests plus F-02/F-03 regressions.
 
-Decision/approval: pending team confirmation.
+Decision/approval: approved as proposed (AP-06, Alexei Khovrenkov and Julissa Barahona, 22.12.2026). F-02 and F-03 were sent as E3 feedback on 22.12.2026; see `05_AI/07_Feedback_Prompts/E3_Feedback_Prompt_R1.md`.

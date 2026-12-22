@@ -20,8 +20,8 @@
 | 2 Freeze experimental inputs | DONE: tag `h0-freeze`; frozen inputs listed in `03_Input_Specification/Frozen_Requirements.md` |
 | 3 Generate AI0 | DONE: 2026-12-21 13:45, Claude Opus 5.5 (Incognito) |
 | 4 Engineering review | DONE: `04_AI0_Engineering_Review.md`, AP-04 approved 21.12.2026 |
-| 5 Implementation and testing | DONE: `03_PLC/AI0.json` (AP-05); full suite run live on AI0, 23/23 PASS (`04_Validation/results_AI0.csv`); AP-06 pending |
-| 6 Evidence-based feedback | IN PROGRESS: additional checks X1–X7 live 13/13 PASS (`04_Validation/results_AI0_X_checks.csv`); F-02 and F-03 reproduced live; AP-06 proposal in `16_AI0_Defect_Analysis_AP06.md`, team confirmation pending |
+| 5 Implementation and testing | DONE: `03_PLC/AI0.json` (AP-05); full suite run live on AI0, 23/23 PASS (`04_Validation/results_AI0.csv`); defect analysis approved (AP-06, 22.12.2026) |
+| 6 Evidence-based feedback | IN PROGRESS: additional checks X1–X7 live 13/13 PASS (`04_Validation/results_AI0_X_checks.csv`); F-02 and F-03 reproduced live; AP-06 approved 22.12.2026; E3 feedback sent 22.12.2026 10:59 and revised response AI0-R1 saved; team assessment of AI0-R1 (AP-07) pending |
 | 7 HAI implementation | NOT STARTED |
 | 8 Regression testing | NOT STARTED |
 | 9 Comparative analysis | NOT STARTED; Table 4.6 template prepared |
@@ -40,7 +40,7 @@
 | | | Compatibility assessed | PROPOSED: platform column verified; AI0 and translation columns drafted, team to confirm | `05_LadderLab_Compatibility.csv` |
 | | | Translations/corrections logged separately | DONE: 98 translations, 0 corrections (confirmed AP-05, 21.12.2026) | `06_Translation_Revision_Log.csv` |
 | | | Same test suite on AI0 | DONE: all 23 rows run live in the I/O Trainer, 23/23 PASS (Ezgi Ceren Kutlu, Alexei Khovrenkov, Mario Enrique Iraheta Lopez, Julissa Barahona); supplemental replay 23/23 | `04_Validation/results_AI0.csv` |
-| | | Actual failing traces fed back; revised output preserved | PENDING | `07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/` |
+| | | Actual failing traces fed back; revised output preserved | DONE: F-02 and F-03 with scan numbers and trace CSVs sent 22.12.2026; response saved unedited (exact prompt text and attachment list to be confirmed) | `07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/` |
 | | | Q9: two or more findings with evidence | PENDING | `12_Q9_Q10_Report_Section.md` |
 | E.3 Comparison and approval | 5 | HAI retested on full suite | PENDING | `04_Validation/` |
 | | | Table 4.6 complete, N/A justified | PENDING (template) | `10_H0_AI0_HAI_Comparison.csv` |
@@ -49,7 +49,7 @@
 
 ## 4. Missing Part E files (to be created only when real content exists)
 
-`07_Feedback_Prompts/`, `08_Revised_AI_Raw_Responses/`, `11_Comparative_Analysis.md`, `12_Q9_Q10_Report_Section.md`.
+`11_Comparative_Analysis.md`, `12_Q9_Q10_Report_Section.md`.
 
 ## 5. Next human actions, in order
 
