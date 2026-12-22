@@ -40,3 +40,13 @@ C. Follow-up sessions (E3 feedback prompts)
 -------------------------------------------
 Record model, date and file names for each feedback prompt in
 07_Feedback_Prompts/ and each response in 08_Revised_AI_Raw_Responses/.
+
+Original AI0 session: not available. The Incognito chat from section B
+was closed after AI0 was saved, and Incognito chats are not kept
+(reported by Julissa Barahona, 22.12.2026). The E3 feedback is therefore
+sent in a NEW Incognito chat with the same model and settings (Claude
+Opus 5.5, effort "High", mode "Auto"). The new chat receives the context
+again: the original prompt (01_Original_AI_Prompt.md) with the same
+three attachments, the unedited AI0 response (02_AI0_Raw_Response.md),
+and the feedback with its trace evidence. Like the original, it must not
+see H0, results_H0.csv or EVALUATION.md.
