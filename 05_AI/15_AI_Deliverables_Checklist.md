@@ -1,6 +1,6 @@
 # Part E deliverables checklist — status on 2026-12-21 (H0 frozen and tested)
 
-**Release status: NOT READY FOR SIMULATED DEMONSTRATION** (H0 frozen and tested; AI0 implemented and tested, 23/23 PASS; HAI and the final approvals do not exist yet).
+**Release status: RELEASED FOR SIMULATED DEMONSTRATION (AP-10, 22.12.2026)**: FINAL = HAI (`03_PLC/FINAL.json`), 23/23 PASS live, regression checks 13/13 PASS. Part E approvals AP-04 to AP-10 recorded. Still open outside Part E: report (Q1–Q10), README, team contributions.
 
 ## 1. Blockers
 
@@ -25,7 +25,7 @@
 | 7 HAI implementation | PREPARED: correction log rows C-01 to C-07 (`09_Human_Correction_Log.csv`) and `04_Validation/HAI_runsheet.md`; AP-07 approved 22.12.2026 (C-01 to C-06 accepted, C-07 rejected); `03_PLC/HAI.json` built (104 rungs; SHA-256 ce9bca84…), checked by script against AI0 and AI0-R1; AP-08 approved 22.12.2026 |
 | 8 Regression testing | DONE: all 23 tests run live on HAI by the team, 23/23 PASS (`04_Validation/results_HAI.csv`); F-02/F-03 regression checks 13/13 PASS (RC-F02a–c, RC-F03b–c live; RC-F03a and W1–W7 by replay) (`results_HAI_regression_checks.csv`); AP-09 approved 22.12.2026 |
 | 9 Comparative analysis | DONE: `10_H0_AI0_HAI_Comparison.csv` and `11_Comparative_Analysis.md` (checked by the team 22.12.2026); Q9/Q10 answers written by the team in the report |
-| 10 Release and packaging | IN PROGRESS: final choice HAI (proposed by Julissa Barahona); `03_PLC/FINAL.json` = `HAI.json` (SHA-256 ce9bca84…); AP-10 approval pending |
+| 10 Release and packaging | DONE for Part E: final choice HAI; `03_PLC/FINAL.json` = `HAI.json` (SHA-256 ce9bca84…); AP-10 approved by the team 22.12.2026. Report, README and contributions still open |
 
 ## 3. Part E rubric (book Table 4.8 / EVALUATION.md §3)
 
@@ -44,7 +44,7 @@
 | | | Q9: two or more findings with evidence | PENDING (written by the team in the report) | Report |
 | E.3 Comparison and approval | 5 | HAI retested on full suite | DONE: 23/23 PASS live (AP-09 approved 22.12.2026) | `04_Validation/` |
 | | | Table 4.6 complete, N/A justified | DONE (human time for H0 and AI0 are estimates made afterwards, marked as such) | `10_H0_AI0_HAI_Comparison.csv` |
-| | | Four approvals with named student and evidence | PENDING (template) | `13_Human_Approval_Log.csv` |
+| | | Four approvals with named student and evidence | DONE: specification AP-01, proposed logic AP-04/AP-05/AP-07/AP-08, simulation results AP-06/AP-09, final release AP-10, each with names and evidence | `13_Human_Approval_Log.csv` |
 | | | Q10: evidence-based choice of H0 or HAI; limits outside simulation | PENDING (written by the team in the report; choice: HAI) | Report |
 
 ## 4. Missing Part E files (to be created only when real content exists)
