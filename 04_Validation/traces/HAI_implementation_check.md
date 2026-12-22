@@ -1,6 +1,6 @@
 # HAI implementation check (AP-08)
 
-**Written with ChatGPT 6.2 Sol (AI-use disclosure #28). Re-checked independently by Claude Code by script (disclosure #29): HAI.json = AI0.json with exactly the rung changes of C-01 to C-06 and 8 new tags; ST view matches HAI.json (104 rungs, same order and comments). AP-08 approval pending until the team confirms it in `05_AI/13_Human_Approval_Log.csv`.**
+**Written with ChatGPT 6.2 Sol (AI-use disclosure #28). Re-checked independently by Claude Code by script (disclosure #29): HAI.json = AI0.json with exactly the rung changes of C-01 to C-06 and 8 new tags; ST view matches HAI.json (104 rungs, same order and comments). AP-08 approved by Julissa Barahona and Alexei Khovrenkov on 22.12.2026; see `05_AI/13_Human_Approval_Log.csv`.**
 
 Date: 22.12.2026
 
